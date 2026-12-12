@@ -1,0 +1,72 @@
+{
+ "nav": "What changes in 2027?",
+ "title": "What changes in Germany in 2027? 10 key changes",
+ "desc": "From January 2027: minimum wage €14.60, Deutschlandticket €66.80, postage €1.15, child benefit, switching health insurance – explained simply.",
+ "h1": "What changes in 2027? The most important changes from January",
+ "intro": "From 1 January 2027, amounts, prices and deadlines change. Here is a short overview of what matters to you, what has been decided and what is only planned – with a source and a matching template.",
+ "lab": {
+  "src": "Source",
+  "go": "Related help",
+  "note": "This page is not legal advice. Planned changes may still change – we update this page.",
+  "stand": "As of",
+  "st": {
+   "ok": "Decided",
+   "plan": "Planned",
+   "ann": "Announced"
+  }
+ },
+ "cards": [
+  [
+   "Minimum wage: €14.60 per hour",
+   "From 1 January 2027 the statutory minimum wage is €14.60 gross per hour (2026: €13.90). It also applies to minijobs and casual work. Check your January payslip."
+  ],
+  [
+   "Minijob limit: €633 a month",
+   "With the minimum wage, the earnings limit for minijobs rises from €603 to €633 a month. Anyone receiving Grundsicherungsgeld must report every change in income to the Jobcenter."
+  ],
+  [
+   "Family insurance: limit €590",
+   "Spouses and children stay insured free of charge if their own income is at most €590 a month (2026: €565). For a minijob the limit is €633."
+  ],
+  [
+   "Child benefit: €267 per child",
+   "€267 instead of €259 per child per month is planned from January 2027. The law has not been finally passed yet. You do not need to apply – the Familienkasse pays a new amount automatically."
+  ],
+  [
+   "Child benefit without an application",
+   "For newborns, the Familienkasse is to pay child benefit step by step from 2027 without an application; it gets the data from other authorities. If no letter from the Familienkasse arrives after the birth, ask or apply yourself."
+  ],
+  [
+   "Deutschlandticket: €66.80 a month",
+   "From 1 January 2027 the Deutschlandticket costs €66.80 instead of €63 (as a Jobticket €63.46). You can cancel in text form by the 10th of a month for the end of that month. Cancel by 10 January and you only pay for January."
+  ],
+  [
+   "Postage: €1.15 for a standard letter",
+   "Deutsche Post plans to charge €1.15 instead of €0.95 for a standard letter from 1 January 2027, and €1.45 abroad. The Bundesnetzagentur still has to give final approval. You can keep using old stamps with top-up stamps."
+  ],
+  [
+   "Health insurance: additional contribution and switching",
+   "The average additional contribution stays at 2.9 % in 2027, but each fund sets its own. If your fund raises it, you can cancel until the end of the month from which it applies – for an increase on 1 January, by 31 January 2027."
+  ],
+  [
+   "Grundsicherungsgeld: standard rate stays €563",
+   "The standard rates for Grundsicherungsgeld (formerly Bürgergeld) do not rise in 2027: single people still get €563 a month. Your decision (Bescheid) remains valid; still check it for mistakes."
+  ],
+  [
+   "Driving licence: exchange by 19 January 2027",
+   "Card licences issued from 2002 to 2004 must be exchanged for the new EU licence by 19 January 2027. The issue date is in field 4a. People born before 1953 have until 2033."
+  ]
+ ],
+ "st": [
+  "ok",
+  "ok",
+  "ok",
+  "plan",
+  "ok",
+  "ok",
+  "ann",
+  "ok",
+  "ok",
+  "ok"
+ ]
+}

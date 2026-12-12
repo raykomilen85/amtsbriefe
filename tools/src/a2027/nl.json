@@ -1,0 +1,72 @@
+{
+ "nav": "Wat verandert er in 2027?",
+ "title": "Wat verandert er in Duitsland in 2027? 10 wijzigingen",
+ "desc": "Vanaf januari 2027: minimumloon € 14,60, Deutschlandticket € 66,80, porto € 1,15, kinderbijslag, van Krankenkasse wisselen – eenvoudig uitgelegd.",
+ "h1": "Wat verandert er in 2027? De belangrijkste wijzigingen vanaf januari",
+ "intro": "Vanaf 1 januari 2027 veranderen bedragen, prijzen en termijnen. Hier kort wat voor u belangrijk is, wat al besloten is en wat nog maar gepland is – met bron en passend sjabloon.",
+ "lab": {
+  "src": "Bron",
+  "go": "Passende hulp",
+  "note": "Deze pagina is geen juridisch advies. Geplande wijzigingen kunnen nog veranderen – wij werken de pagina bij.",
+  "stand": "Stand",
+  "st": {
+   "ok": "Besloten",
+   "plan": "Gepland",
+   "ann": "Aangekondigd"
+  }
+ },
+ "cards": [
+  [
+   "Minimumloon: € 14,60 per uur",
+   "Vanaf 1 januari 2027 is het wettelijk minimumloon € 14,60 bruto per uur (2026: € 13,90). Het geldt ook voor minijobs en bijbaantjes. Controleer uw loonstrook van januari."
+  ],
+  [
+   "Minijobgrens: € 633 per maand",
+   "Met het minimumloon stijgt de verdiengrens voor minijobs van € 603 naar € 633 per maand. Wie Grundsicherungsgeld krijgt, moet elke inkomenswijziging aan het Jobcenter melden."
+  ],
+  [
+   "Gezinsverzekering: grens € 590",
+   "Echtgenoten en kinderen blijven gratis meeverzekerd als hun eigen inkomen hoogstens € 590 per maand is (2026: € 565). Bij een minijob geldt € 633."
+  ],
+  [
+   "Kinderbijslag: € 267 per kind",
+   "Gepland is € 267 in plaats van € 259 per kind per maand vanaf januari 2027. De wet is nog niet definitief aangenomen. U hoeft niets aan te vragen – de Familienkasse betaalt het nieuwe bedrag automatisch."
+  ],
+  [
+   "Kinderbijslag zonder aanvraag",
+   "Voor pasgeborenen gaat de Familienkasse vanaf 2027 stap voor stap kinderbijslag zonder aanvraag betalen; zij krijgt de gegevens van andere instanties. Komt er na de geboorte geen brief van de Familienkasse, vraag het na of dien zelf een aanvraag in."
+  ],
+  [
+   "Deutschlandticket: € 66,80 per maand",
+   "Vanaf 1 januari 2027 kost het Deutschlandticket € 66,80 in plaats van € 63 (als Jobticket € 63,46). Opzeggen kan schriftelijk tot de 10e van de maand tegen het einde van die maand. Wie vóór 10 januari opzegt, betaalt alleen januari nog."
+  ],
+  [
+   "Porto: € 1,15 voor een standaardbrief",
+   "Deutsche Post wil vanaf 1 januari 2027 € 1,15 in plaats van € 0,95 vragen voor een standaardbrief, naar het buitenland € 1,45. De Bundesnetzagentur moet nog definitief goedkeuren. Oude postzegels kunt u met bijplakzegels blijven gebruiken."
+  ],
+  [
+   "Krankenkasse: aanvullende premie en overstappen",
+   "De gemiddelde aanvullende premie blijft in 2027 2,9 %, maar elke kas stelt zijn eigen premie vast. Verhoogt uw kas die, dan kunt u opzeggen tot het einde van de maand waarin de verhoging ingaat – bij een verhoging per 1 januari tot 31 januari 2027."
+  ],
+  [
+   "Grundsicherungsgeld: basisbedrag blijft € 563",
+   "De basisbedragen van het Grundsicherungsgeld (voorheen Bürgergeld) stijgen in 2027 niet: alleenstaanden krijgen nog steeds € 563 per maand. Uw besluit (Bescheid) blijft geldig; controleer het toch op fouten."
+  ],
+  [
+   "Rijbewijs: omwisselen vóór 19 januari 2027",
+   "Pasjesrijbewijzen die van 2002 tot 2004 zijn afgegeven, moeten vóór 19 januari 2027 worden omgewisseld voor het nieuwe EU-rijbewijs. De afgiftedatum staat in veld 4a. Wie vóór 1953 is geboren, heeft tot 2033."
+  ]
+ ],
+ "st": [
+  "ok",
+  "ok",
+  "ok",
+  "plan",
+  "ok",
+  "ok",
+  "ann",
+  "ok",
+  "ok",
+  "ok"
+ ]
+}

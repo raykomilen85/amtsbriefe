@@ -1,0 +1,72 @@
+{
+ "nav": "Co się zmienia w 2027?",
+ "title": "Co się zmienia w Niemczech w 2027? 10 zmian",
+ "desc": "Od stycznia 2027: płaca minimalna 14,60 €, Deutschlandticket 66,80 €, znaczek 1,15 €, Kindergeld, zmiana kasy chorych – prosto wyjaśnione.",
+ "h1": "Co się zmienia w 2027? Najważniejsze zmiany od stycznia",
+ "intro": "Od 1 stycznia 2027 zmieniają się kwoty, ceny i terminy. Tu krótko: co jest dla Ciebie ważne, co już uchwalono, a co dopiero planowane – ze źródłem i pasującym wzorem.",
+ "lab": {
+  "src": "Źródło",
+  "go": "Pasująca pomoc",
+  "note": "Ta strona nie jest poradą prawną. Planowane zmiany mogą się jeszcze zmienić – aktualizujemy stronę.",
+  "stand": "Stan na",
+  "st": {
+   "ok": "Uchwalone",
+   "plan": "Planowane",
+   "ann": "Zapowiedziane"
+  }
+ },
+ "cards": [
+  [
+   "Płaca minimalna: 14,60 € za godzinę",
+   "Od 1 stycznia 2027 ustawowa płaca minimalna wynosi 14,60 € brutto za godzinę (2026: 13,90 €). Dotyczy też minijobów i prac dorywczych. Sprawdź pasek wypłaty za styczeń."
+  ],
+  [
+   "Limit minijobu: 633 € miesięcznie",
+   "Wraz z płacą minimalną limit zarobków w minijobie rośnie z 603 € do 633 € miesięcznie. Kto pobiera Grundsicherungsgeld, musi zgłaszać Jobcenter każdą zmianę dochodu."
+  ],
+  [
+   "Ubezpieczenie rodzinne: limit 590 €",
+   "Małżonek i dzieci pozostają bezpłatnie ubezpieczeni, jeśli ich własny dochód wynosi najwyżej 590 € miesięcznie (2026: 565 €). Przy minijobie limit to 633 €."
+  ],
+  [
+   "Kindergeld: 267 € na dziecko",
+   "Planowane jest 267 € zamiast 259 € na dziecko miesięcznie od stycznia 2027. Ustawa nie jest jeszcze ostatecznie uchwalona. Nie trzeba składać wniosku – Familienkasse wypłaci nową kwotę automatycznie."
+  ],
+  [
+   "Kindergeld bez wniosku",
+   "Dla noworodków Familienkasse od 2027 będzie stopniowo wypłacać Kindergeld bez wniosku; dane dostaje od innych urzędów. Jeśli po porodzie nie przyjdzie list z Familienkasse, zapytaj lub złóż wniosek samodzielnie."
+  ],
+  [
+   "Deutschlandticket: 66,80 € miesięcznie",
+   "Od 1 stycznia 2027 Deutschlandticket kosztuje 66,80 € zamiast 63 € (jako Jobticket 63,46 €). Wypowiedzenie w formie tekstowej do 10. dnia miesiąca na koniec miesiąca. Kto wypowie do 10 stycznia, płaci już tylko za styczeń."
+  ],
+  [
+   "Porto: 1,15 € za list standardowy",
+   "Deutsche Post chce od 1 stycznia 2027 pobierać 1,15 € zamiast 0,95 € za list standardowy, za granicę 1,45 €. Bundesnetzagentur musi to jeszcze ostatecznie zatwierdzić. Stare znaczki można dalej używać z dopłatą."
+  ],
+  [
+   "Kasa chorych: składka dodatkowa i zmiana",
+   "Średnia składka dodatkowa w 2027 zostaje na poziomie 2,9 %, ale każda kasa ustala własną. Jeśli Twoja kasa ją podniesie, możesz wypowiedzieć do końca miesiąca, od którego obowiązuje – przy podwyżce od 1 stycznia do 31 stycznia 2027."
+  ],
+  [
+   "Grundsicherungsgeld: stawka zostaje 563 €",
+   "Stawki podstawowe Grundsicherungsgeld (dawniej Bürgergeld) w 2027 nie rosną: osoby samotne nadal dostają 563 € miesięcznie. Twoja decyzja (Bescheid) obowiązuje; mimo to sprawdź ją pod kątem błędów."
+  ],
+  [
+   "Prawo jazdy: wymiana do 19 stycznia 2027",
+   "Prawa jazdy w formie karty wydane w latach 2002–2004 trzeba wymienić na nowe prawo jazdy UE do 19 stycznia 2027. Data wydania jest w polu 4a. Urodzeni przed 1953 r. mają czas do 2033."
+  ]
+ ],
+ "st": [
+  "ok",
+  "ok",
+  "ok",
+  "plan",
+  "ok",
+  "ok",
+  "ann",
+  "ok",
+  "ok",
+  "ok"
+ ]
+}

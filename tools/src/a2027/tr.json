@@ -1,0 +1,72 @@
+{
+ "nav": "2027'de neler değişiyor?",
+ "title": "2027'de Almanya'da neler değişiyor? 10 değişiklik",
+ "desc": "Ocak 2027'den itibaren: asgari ücret 14,60 €, Deutschlandticket 66,80 €, posta 1,15 €, Kindergeld, sağlık sigortası değiştirme – kolay anlatım.",
+ "h1": "2027'de neler değişiyor? Ocak ayından itibaren en önemli değişiklikler",
+ "intro": "1 Ocak 2027'den itibaren tutarlar, fiyatlar ve süreler değişiyor. Burada sizin için önemli olanı, nelerin kesinleştiğini ve nelerin henüz planlandığını kısaca bulursunuz – kaynak ve uygun şablonla.",
+ "lab": {
+  "src": "Kaynak",
+  "go": "İlgili yardım",
+  "note": "Bu sayfa hukuki danışmanlık değildir. Planlanan değişiklikler hâlâ değişebilir – sayfayı güncelliyoruz.",
+  "stand": "Güncelleme",
+  "st": {
+   "ok": "Kesinleşti",
+   "plan": "Planlanıyor",
+   "ann": "Duyuruldu"
+  }
+ },
+ "cards": [
+  [
+   "Asgari ücret: saatte 14,60 €",
+   "1 Ocak 2027'den itibaren yasal asgari ücret saatte brüt 14,60 €'dur (2026: 13,90 €). Minijob ve geçici işler için de geçerlidir. Ocak ayı maaş bordronuzu kontrol edin."
+  ],
+  [
+   "Minijob sınırı: ayda 633 €",
+   "Asgari ücretle birlikte Minijob kazanç sınırı ayda 603 €'dan 633 €'ya çıkıyor. Grundsicherungsgeld alan herkes gelirdeki her değişikliği Jobcenter'a bildirmek zorundadır."
+  ],
+  [
+   "Aile sigortası: sınır 590 €",
+   "Eş ve çocuklar, kendi gelirleri ayda en fazla 590 € ise (2026: 565 €) sağlık sigortasında ücretsiz sigortalı kalır. Minijob'da sınır 633 €'dur."
+  ],
+  [
+   "Kindergeld: çocuk başına 267 €",
+   "Ocak 2027'den itibaren çocuk başına ayda 259 € yerine 267 € planlanıyor. Yasa henüz kesinleşmedi. Başvurmanız gerekmez – Familienkasse yeni tutarı otomatik öder."
+  ],
+  [
+   "Başvurusuz Kindergeld",
+   "Yeni doğan çocuklar için Familienkasse 2027'den itibaren adım adım başvurusuz Kindergeld ödeyecek; bilgileri diğer kurumlardan alıyor. Doğumdan sonra Familienkasse'den mektup gelmezse sorun veya başvuruyu kendiniz yapın."
+  ],
+  [
+   "Deutschlandticket: ayda 66,80 €",
+   "1 Ocak 2027'den itibaren Deutschlandticket 63 € yerine 66,80 € (Jobticket olarak 63,46 €). Ayın 10'una kadar yazılı olarak ay sonu için iptal edebilirsiniz. 10 Ocak'a kadar iptal eden sadece Ocak'ı öder."
+  ],
+  [
+   "Posta: standart mektup 1,15 €",
+   "Deutsche Post standart mektubu 1 Ocak 2027'den itibaren 0,95 € yerine 1,15 €'ya, yurt dışına 1,45 €'ya göndermek istiyor. Bundesnetzagentur'un son onayı bekleniyor. Eski pulları ek pullarla kullanmaya devam edebilirsiniz."
+  ],
+  [
+   "Sağlık sigortası: ek prim ve değiştirme",
+   "Ortalama ek prim 2027'de %2,9'da kalıyor, ama her sigorta kendi primini belirliyor. Sigortanız primi artırırsa, artışın geçerli olduğu ayın sonuna kadar feshedebilirsiniz – 1 Ocak artışında 31 Ocak 2027'ye kadar."
+  ],
+  [
+   "Grundsicherungsgeld: Regelsatz 563 € kalıyor",
+   "Grundsicherungsgeld'de (eski Bürgergeld) temel ihtiyaç tutarları 2027'de artmıyor: yalnız yaşayanlar ayda 563 € almaya devam ediyor. Kararınız (Bescheid) geçerli; yine de hata olup olmadığını kontrol edin."
+  ],
+  [
+   "Ehliyet: 19 Ocak 2027'ye kadar değiştirme",
+   "2002–2004 yıllarında verilen kart ehliyetler 19 Ocak 2027'ye kadar yeni AB ehliyetiyle değiştirilmeli. Veriliş tarihi 4a alanında yazar. 1953'ten önce doğanların 2033'e kadar süresi var."
+  ]
+ ],
+ "st": [
+  "ok",
+  "ok",
+  "ok",
+  "plan",
+  "ok",
+  "ok",
+  "ann",
+  "ok",
+  "ok",
+  "ok"
+ ]
+}

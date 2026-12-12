@@ -1,0 +1,72 @@
+{
+ "nav": "Was ändert sich 2027?",
+ "title": "Was ändert sich 2027? 10 Änderungen einfach erklärt",
+ "desc": "Ab Januar 2027: Mindestlohn 14,60 €, Deutschlandticket 66,80 €, Porto 1,15 €, Kindergeld, Krankenkasse wechseln – einfach erklärt, in 13 Sprachen.",
+ "h1": "Was ändert sich 2027? Die wichtigsten Änderungen ab Januar",
+ "intro": "Ab 1. Januar 2027 ändern sich Beträge, Preise und Fristen. Hier steht kurz, was für Sie wichtig ist, was schon beschlossen und was erst geplant ist – mit Quelle und passender Vorlage.",
+ "lab": {
+  "src": "Quelle",
+  "go": "Passende Hilfe",
+  "note": "Diese Seite ist keine Rechtsberatung. Geplante Änderungen können sich noch ändern – wir aktualisieren die Seite.",
+  "stand": "Stand",
+  "st": {
+   "ok": "Beschlossen",
+   "plan": "Geplant",
+   "ann": "Angekündigt"
+  }
+ },
+ "cards": [
+  [
+   "Mindestlohn: 14,60 € pro Stunde",
+   "Ab 1. Januar 2027 beträgt der gesetzliche Mindestlohn 14,60 € brutto pro Stunde (2026: 13,90 €). Er gilt auch für Minijobs und Aushilfen. Prüfen Sie Ihre Lohnabrechnung für Januar."
+  ],
+  [
+   "Minijob-Grenze: 633 € im Monat",
+   "Mit dem Mindestlohn steigt die Verdienstgrenze für Minijobs von 603 € auf 633 € im Monat. Wer Grundsicherungsgeld bekommt, muss jede Änderung beim Einkommen dem Jobcenter melden."
+  ],
+  [
+   "Familienversicherung: Grenze 590 €",
+   "Ehepartner und Kinder bleiben kostenlos in der Krankenkasse mitversichert, wenn ihr eigenes Einkommen höchstens 590 € im Monat beträgt (2026: 565 €). Bei einem Minijob gilt die Grenze von 633 €."
+  ],
+  [
+   "Kindergeld: 267 € pro Kind",
+   "Geplant sind 267 € statt 259 € pro Kind und Monat ab Januar 2027. Das Gesetz ist noch nicht endgültig beschlossen. Sie müssen nichts beantragen – die Familienkasse zahlt einen neuen Betrag automatisch."
+  ],
+  [
+   "Kindergeld ohne Antrag",
+   "Für neugeborene Kinder soll die Familienkasse das Kindergeld ab 2027 schrittweise ohne Antrag zahlen; sie bekommt die Daten von anderen Behörden. Kommt nach der Geburt kein Brief der Familienkasse, fragen Sie nach oder stellen Sie den Antrag selbst."
+  ],
+  [
+   "Deutschlandticket: 66,80 € im Monat",
+   "Ab 1. Januar 2027 kostet das Deutschlandticket 66,80 € statt 63 € (als Jobticket 63,46 €). Kündigen können Sie in Textform bis zum 10. eines Monats zum Monatsende. Wer bis 10. Januar kündigt, zahlt nur noch den Januar."
+  ],
+  [
+   "Briefporto: 1,15 € für den Standardbrief",
+   "Die Deutsche Post will den Standardbrief ab 1. Januar 2027 für 1,15 € statt 0,95 € anbieten, ins Ausland für 1,45 €. Die Bundesnetzagentur muss noch endgültig zustimmen. Alte Briefmarken können Sie mit Ergänzungsmarken weiter nutzen."
+  ],
+  [
+   "Krankenkasse: Zusatzbeitrag und Wechsel",
+   "Der durchschnittliche Zusatzbeitrag bleibt 2027 bei 2,9 %, aber jede Kasse legt ihren eigenen fest. Erhöht Ihre Kasse den Beitrag, können Sie bis zum Ende des Monats kündigen, ab dem er gilt – bei einer Erhöhung zum 1. Januar also bis 31. Januar 2027."
+  ],
+  [
+   "Grundsicherungsgeld: Regelsatz bleibt 563 €",
+   "Die Regelbedarfe beim Grundsicherungsgeld (früher Bürgergeld) steigen 2027 nicht: Alleinstehende bekommen weiter 563 € im Monat. Ihr Bescheid gilt weiter; prüfen Sie ihn trotzdem auf Fehler."
+  ],
+  [
+   "Führerschein: Umtausch bis 19. Januar 2027",
+   "Kartenführerscheine, die 2002 bis 2004 ausgestellt wurden, müssen bis 19. Januar 2027 in den neuen EU-Führerschein umgetauscht werden. Das Ausstellungsdatum steht im Feld 4a. Wer vor 1953 geboren ist, hat bis 2033 Zeit."
+  ]
+ ],
+ "st": [
+  "ok",
+  "ok",
+  "ok",
+  "plan",
+  "ok",
+  "ok",
+  "ann",
+  "ok",
+  "ok",
+  "ok"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "nav": "Ce qui change en 2027",
+ "title": "Ce qui change en Allemagne en 2027 : 10 changements",
+ "desc": "Dès janvier 2027 : salaire minimum 14,60 €, Deutschlandticket 66,80 €, timbre 1,15 €, Kindergeld, changer de caisse maladie – expliqué simplement.",
+ "h1": "Ce qui change en 2027 : les changements les plus importants dès janvier",
+ "intro": "À partir du 1er janvier 2027, des montants, des prix et des délais changent. Voici en bref ce qui compte pour vous, ce qui est décidé et ce qui n'est que prévu – avec la source et le modèle adapté.",
+ "lab": {
+  "src": "Source",
+  "go": "Aide adaptée",
+  "note": "Cette page n'est pas un conseil juridique. Les changements prévus peuvent encore évoluer – nous mettons la page à jour.",
+  "stand": "Mise à jour",
+  "st": {
+   "ok": "Décidé",
+   "plan": "Prévu",
+   "ann": "Annoncé"
+  }
+ },
+ "cards": [
+  [
+   "Salaire minimum : 14,60 € de l'heure",
+   "À partir du 1er janvier 2027, le salaire minimum légal est de 14,60 € brut de l'heure (2026 : 13,90 €). Il s'applique aussi aux minijobs et aux emplois d'appoint. Vérifiez votre fiche de paie de janvier."
+  ],
+  [
+   "Plafond minijob : 633 € par mois",
+   "Avec le salaire minimum, le plafond de revenus des minijobs passe de 603 € à 633 € par mois. Si vous touchez le Grundsicherungsgeld, signalez chaque changement de revenu au Jobcenter."
+  ],
+  [
+   "Assurance familiale : plafond 590 €",
+   "Le conjoint et les enfants restent assurés gratuitement si leur propre revenu ne dépasse pas 590 € par mois (2026 : 565 €). Pour un minijob, le plafond est de 633 €."
+  ],
+  [
+   "Kindergeld : 267 € par enfant",
+   "Il est prévu 267 € au lieu de 259 € par enfant et par mois à partir de janvier 2027. La loi n'est pas encore définitivement adoptée. Aucune demande n'est nécessaire – la Familienkasse verse le nouveau montant automatiquement."
+  ],
+  [
+   "Kindergeld sans demande",
+   "Pour les nouveau-nés, la Familienkasse doit verser le Kindergeld progressivement sans demande à partir de 2027 ; elle reçoit les données d'autres administrations. Si aucune lettre de la Familienkasse n'arrive après la naissance, renseignez-vous ou faites la demande vous-même."
+  ],
+  [
+   "Deutschlandticket : 66,80 € par mois",
+   "À partir du 1er janvier 2027, le Deutschlandticket coûte 66,80 € au lieu de 63 € (en Jobticket 63,46 €). La résiliation se fait par écrit au plus tard le 10 du mois pour la fin du mois. En résiliant avant le 10 janvier, vous ne payez que janvier."
+  ],
+  [
+   "Affranchissement : 1,15 € la lettre standard",
+   "La Deutsche Post veut facturer la lettre standard 1,15 € au lieu de 0,95 € à partir du 1er janvier 2027, et 1,45 € vers l'étranger. La Bundesnetzagentur doit encore donner son accord final. Vos anciens timbres restent utilisables avec des timbres complémentaires."
+  ],
+  [
+   "Caisse maladie : cotisation complémentaire et changement",
+   "La cotisation complémentaire moyenne reste à 2,9 % en 2027, mais chaque caisse fixe la sienne. Si votre caisse l'augmente, vous pouvez résilier jusqu'à la fin du mois où elle s'applique – pour une hausse au 1er janvier, jusqu'au 31 janvier 2027."
+  ],
+  [
+   "Grundsicherungsgeld : le montant de base reste 563 €",
+   "Les montants de base du Grundsicherungsgeld (anciennement Bürgergeld) n'augmentent pas en 2027 : une personne seule reçoit toujours 563 € par mois. Votre décision (Bescheid) reste valable ; vérifiez-la quand même."
+  ],
+  [
+   "Permis de conduire : échange avant le 19 janvier 2027",
+   "Les permis au format carte délivrés de 2002 à 2004 doivent être échangés contre le nouveau permis UE avant le 19 janvier 2027. La date de délivrance figure au champ 4a. Les personnes nées avant 1953 ont jusqu'en 2033."
+  ]
+ ],
+ "st": [
+  "ok",
+  "ok",
+  "ok",
+  "plan",
+  "ok",
+  "ok",
+  "ann",
+  "ok",
+  "ok",
+  "ok"
+ ]
+}

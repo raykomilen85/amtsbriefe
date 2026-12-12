@@ -1,0 +1,72 @@
+{
+ "nav": "Ce se schimbă în 2027?",
+ "title": "Ce se schimbă în Germania în 2027? 10 schimbări",
+ "desc": "Din ianuarie 2027: salariu minim 14,60 €, Deutschlandticket 66,80 €, timbru 1,15 €, Kindergeld, schimbarea casei de asigurări – explicat simplu.",
+ "h1": "Ce se schimbă în 2027? Cele mai importante schimbări din ianuarie",
+ "intro": "De la 1 ianuarie 2027 se schimbă sume, prețuri și termene. Aici pe scurt: ce e important pentru dvs., ce s-a decis deja și ce este doar planificat – cu sursă și model potrivit.",
+ "lab": {
+  "src": "Sursă",
+  "go": "Ajutor potrivit",
+  "note": "Această pagină nu este consultanță juridică. Schimbările planificate se pot încă modifica – actualizăm pagina.",
+  "stand": "Actualizat",
+  "st": {
+   "ok": "Decis",
+   "plan": "Planificat",
+   "ann": "Anunțat"
+  }
+ },
+ "cards": [
+  [
+   "Salariul minim: 14,60 € pe oră",
+   "De la 1 ianuarie 2027 salariul minim legal este 14,60 € brut pe oră (2026: 13,90 €). Se aplică și pentru minijob și munca ocazională. Verificați fluturașul de salariu din ianuarie."
+  ],
+  [
+   "Limita minijob: 633 € pe lună",
+   "Odată cu salariul minim, limita de câștig pentru minijob crește de la 603 € la 633 € pe lună. Cine primește Grundsicherungsgeld trebuie să anunțe la Jobcenter orice schimbare de venit."
+  ],
+  [
+   "Asigurarea de familie: limita 590 €",
+   "Soțul/soția și copiii rămân asigurați gratuit dacă venitul lor propriu este de cel mult 590 € pe lună (2026: 565 €). La minijob limita este 633 €."
+  ],
+  [
+   "Kindergeld: 267 € pe copil",
+   "Sunt planificați 267 € în loc de 259 € pe copil pe lună din ianuarie 2027. Legea nu este încă adoptată definitiv. Nu trebuie cerere – Familienkasse plătește automat noua sumă."
+  ],
+  [
+   "Kindergeld fără cerere",
+   "Pentru nou-născuți, Familienkasse va plăti din 2027 treptat Kindergeld fără cerere; primește datele de la alte instituții. Dacă după naștere nu vine nicio scrisoare de la Familienkasse, întrebați sau depuneți singuri cererea."
+  ],
+  [
+   "Deutschlandticket: 66,80 € pe lună",
+   "De la 1 ianuarie 2027 Deutschlandticket costă 66,80 € în loc de 63 € (ca Jobticket 63,46 €). Se reziliază în scris până pe 10 ale lunii, pentru sfârșitul lunii. Cine reziliază până la 10 ianuarie plătește doar ianuarie."
+  ],
+  [
+   "Poștă: 1,15 € pentru scrisoarea standard",
+   "Deutsche Post vrea ca de la 1 ianuarie 2027 scrisoarea standard să coste 1,15 € în loc de 0,95 €, în străinătate 1,45 €. Bundesnetzagentur trebuie încă să aprobe definitiv. Timbrele vechi rămân utilizabile cu timbre suplimentare."
+  ],
+  [
+   "Casa de asigurări: contribuția suplimentară și schimbarea",
+   "Contribuția suplimentară medie rămâne 2,9 % în 2027, dar fiecare casă o stabilește pe a sa. Dacă a dvs. o mărește, puteți rezilia până la sfârșitul lunii din care se aplică – la o majorare de la 1 ianuarie, până la 31 ianuarie 2027."
+  ],
+  [
+   "Grundsicherungsgeld: suma de bază rămâne 563 €",
+   "Sumele de bază pentru Grundsicherungsgeld (fost Bürgergeld) nu cresc în 2027: persoanele singure primesc în continuare 563 € pe lună. Decizia dvs. (Bescheid) rămâne valabilă; verificați-o totuși de greșeli."
+  ],
+  [
+   "Permisul de conducere: schimb până la 19 ianuarie 2027",
+   "Permisele tip card emise în 2002–2004 trebuie schimbate cu noul permis UE până la 19 ianuarie 2027. Data emiterii este în câmpul 4a. Cei născuți înainte de 1953 au timp până în 2033."
+  ]
+ ],
+ "st": [
+  "ok",
+  "ok",
+  "ok",
+  "plan",
+  "ok",
+  "ok",
+  "ann",
+  "ok",
+  "ok",
+  "ok"
+ ]
+}

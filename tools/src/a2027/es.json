@@ -1,0 +1,72 @@
+{
+ "nav": "¿Qué cambia en 2027?",
+ "title": "¿Qué cambia en Alemania en 2027? 10 cambios clave",
+ "desc": "Desde enero de 2027: salario mínimo 14,60 €, Deutschlandticket 66,80 €, franqueo 1,15 €, Kindergeld y cambiar de seguro médico, explicado fácil.",
+ "h1": "¿Qué cambia en 2027? Los cambios más importantes desde enero",
+ "intro": "Desde el 1 de enero de 2027 cambian importes, precios y plazos. Aquí tiene en breve lo que le importa, lo que ya está decidido y lo que solo está previsto, con fuente y modelo adecuado.",
+ "lab": {
+  "src": "Fuente",
+  "go": "Ayuda relacionada",
+  "note": "Esta página no es asesoramiento jurídico. Los cambios previstos aún pueden variar; actualizamos la página.",
+  "stand": "Actualizado",
+  "st": {
+   "ok": "Decidido",
+   "plan": "Previsto",
+   "ann": "Anunciado"
+  }
+ },
+ "cards": [
+  [
+   "Salario mínimo: 14,60 € por hora",
+   "Desde el 1 de enero de 2027 el salario mínimo legal es de 14,60 € brutos por hora (2026: 13,90 €). También rige para minijobs y trabajos ocasionales. Revise su nómina de enero."
+  ],
+  [
+   "Límite de minijob: 633 € al mes",
+   "Con el salario mínimo, el límite de ingresos de los minijobs sube de 603 € a 633 € al mes. Quien recibe Grundsicherungsgeld debe comunicar al Jobcenter cada cambio de ingresos."
+  ],
+  [
+   "Seguro familiar: límite 590 €",
+   "El cónyuge y los hijos siguen asegurados gratis si sus propios ingresos no superan 590 € al mes (2026: 565 €). Con un minijob el límite es de 633 €."
+  ],
+  [
+   "Kindergeld: 267 € por hijo",
+   "Se prevén 267 € en lugar de 259 € por hijo y mes desde enero de 2027. La ley aún no está aprobada definitivamente. No hace falta solicitarlo: la Familienkasse paga el nuevo importe automáticamente."
+  ],
+  [
+   "Kindergeld sin solicitud",
+   "Para los recién nacidos, la Familienkasse pagará el Kindergeld de forma gradual sin solicitud desde 2027; recibe los datos de otras oficinas. Si tras el nacimiento no llega una carta de la Familienkasse, pregunte o presente la solicitud usted."
+  ],
+  [
+   "Deutschlandticket: 66,80 € al mes",
+   "Desde el 1 de enero de 2027 el Deutschlandticket cuesta 66,80 € en lugar de 63 € (como Jobticket, 63,46 €). Se cancela por escrito hasta el día 10 del mes para final de mes. Si cancela antes del 10 de enero, solo paga enero."
+  ],
+  [
+   "Franqueo: 1,15 € la carta estándar",
+   "Deutsche Post quiere cobrar 1,15 € en lugar de 0,95 € por la carta estándar desde el 1 de enero de 2027, y 1,45 € al extranjero. La Bundesnetzagentur aún debe aprobarlo definitivamente. Puede seguir usando sellos antiguos con sellos complementarios."
+  ],
+  [
+   "Seguro médico: cotización adicional y cambio",
+   "La cotización adicional media sigue en el 2,9 % en 2027, pero cada caja fija la suya. Si la suya la sube, puede darse de baja hasta el final del mes en que se aplica; con una subida el 1 de enero, hasta el 31 de enero de 2027."
+  ],
+  [
+   "Grundsicherungsgeld: la cuantía básica sigue en 563 €",
+   "Las cuantías básicas del Grundsicherungsgeld (antes Bürgergeld) no suben en 2027: las personas solas siguen recibiendo 563 € al mes. Su resolución (Bescheid) sigue siendo válida; aun así, revísela."
+  ],
+  [
+   "Carné de conducir: canje hasta el 19 de enero de 2027",
+   "Los carnés en formato tarjeta expedidos de 2002 a 2004 deben canjearse por el nuevo carné de la UE antes del 19 de enero de 2027. La fecha de expedición figura en el campo 4a. Quienes nacieron antes de 1953 tienen hasta 2033."
+  ]
+ ],
+ "st": [
+  "ok",
+  "ok",
+  "ok",
+  "plan",
+  "ok",
+  "ok",
+  "ann",
+  "ok",
+  "ok",
+  "ok"
+ ]
+}

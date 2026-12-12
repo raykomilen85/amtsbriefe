@@ -44,7 +44,7 @@ const WEGZUG_URLS = ["https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/fo
 // SGB II §§ 7b (Erreichbarkeit, Zustimmung, i. d. R. max. 3 Wochen), 32, 37 (Antrag wirkt auf den Monatsersten zurück), 39, 41 Abs. 3 (1 Jahr / 6 Monate), 59 mit § 309 SGB III; SGB I § 66 Abs. 3; SGG § 84.
 const JCB_URLS = ["https://www.arbeitsagentur.de/grundsicherung", "https://www.arbeitsagentur.de/grundsicherung-loest-buergergeld-ab", "https://bamf-navi.bamf.de/de/Themen/Migrationsberatung/"];
 // "Krankenkasse" page (/krankenkasse.html). Facts checked 22.11.2026 on gesetze-im-internet.de: SGB V §§ 5 Abs. 1 Nr. 1, 2, 13; 10 Abs. 1, 2; 62 Abs. 1; 175 Abs. 1–4;
-// SVBezGrV 2026 § 1 (Bezugsgröße 3 955 €/Monat → 1/7 = 565 €); SGB IV § 8 Abs. 1a (Geringfügigkeitsgrenze = Mindestlohn 13,90 € × 130 / 3, aufgerundet = 603 €); SGG § 84.
+// 12.12.2026: 2027-Werte ergänzt (Bezugsgröße 4.130 € → Familienversicherung 590 €; Minijob 633 € bei Mindestlohn 14,60 €), Quelle: Rechengrößen 2027 (BMAS-Verordnung). SVBezGrV 2026 § 1 (Bezugsgröße 3 955 €/Monat → 1/7 = 565 €); SGB IV § 8 Abs. 1a (Geringfügigkeitsgrenze = Mindestlohn 13,90 € × 130 / 3, aufgerundet = 603 €); SGG § 84.
 const KK_URLS = ["https://patientenberatung.de/", "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung", "https://bamf-navi.bamf.de/de/Themen/Migrationsberatung/"];
 for (const [dir, key, urls] of [["familie", "familie", FAM_URLS], ["auto", "auto", AUTO_URLS], ["integ", "integ", INTEG_URLS], ["gsg", "gsg", GSG_URLS], ["wegzug", "wegzug", WEGZUG_URLS], ["jcb", "jcb", JCB_URLS], ["kk", "kk", KK_URLS]]) for (const l of Object.keys(C)) {
   const f = JSON.parse(fs.readFileSync(path.join(__dirname, "src", dir, l + ".json"), "utf8"));
@@ -58,7 +58,7 @@ const SITE = "https://amtsbriefe.de";
 // Rechtsstand je Seite. 16.11.2026: Normen der Seiten aufenthalt, abschiebung, sozial (AufenthG §§ 11, 23a, 59, 60a, 81, 84;
 // VwGO §§ 58, 75, 81; AsylG § 74; BerHG § 1; WoGG §§ 7, 25; BKGG § 6a; BEEG §§ 7, 13; UVG § 4; SGB XII § 44; SGG § 88)
 // auf gesetze-im-internet.de geprüft: Aussagen weiterhin zutreffend. Übrige Seiten zuletzt geprüft am 12.11.2026.
-const STAND_BY = { jcb: "22.11.2026", kk: "25.11.2026", wegzug: "19.11.2026", gsg: "19.11.2026", aufenthalt: "16.11.2026", abschiebung: "25.11.2026", sozial: "16.11.2026", integ: "22.11.2026" };
+const STAND_BY = { jcb: "22.11.2026", kk: "12.12.2026", wegzug: "19.11.2026", gsg: "19.11.2026", aufenthalt: "16.11.2026", abschiebung: "25.11.2026", sozial: "16.11.2026", integ: "22.11.2026" };
 const STAND = "12.11.2026";
 const LANGS = [["de","Deutsch"],["tr","Türkçe"],["bg","Български"],["ar","العربية"],["uk","Українська"],["pl","Polski"],["en","English"],["el","Ελληνικά"],["fr","Français"],["nl","Nederlands"],["ro","Română"],["es","Español"],["ku","Kurdî"]];
 const STEP = { de: "Schritt für Schritt", tr: "Adım adım", bg: "Стъпка по стъпка", ar: "خطوة بخطوة", uk: "Крок за кроком", pl: "Krok po kroku", en: "Step by step", el: "Βήμα προς βήμα", fr: "Étape par étape", nl: "Stap voor stap", ro: "Pas cu pas", es: "Paso a paso", ku: "Gav bi gav" };

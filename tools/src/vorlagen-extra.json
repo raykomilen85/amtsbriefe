@@ -189,6 +189,7 @@
   "de": {
    "tips": [
     "Rechtsgrundlage: § 84 SGG – 1 Monat ab Bekanntgabe. Fehlt im Bescheid die Rechtsbehelfsbelehrung oder ist sie falsch, gilt 1 Jahr (§ 66 SGG).",
+    "Per Post gilt der Bescheid am 4. Tag nach Aufgabe zur Post als bekannt gegeben (§ 37 Abs. 2 SGB X) – ab dann läuft der Monat. Endet die Frist an einem Samstag, Sonntag oder Feiertag, zählt der nächste Werktag (§ 64 Abs. 3 SGG).",
     "Wurde Ihnen der Bescheid im Ausland bekanntgegeben, haben Sie 3 Monate Zeit (§ 84 Abs. 1 SGG).",
     "Der Widerspruch ist kostenlos. Eine Begründung ist nicht Pflicht, hilft aber – Sie können sie nachreichen.",
     "Ein Widerspruch stoppt die Entscheidung im Jobcenter meist nicht (§ 39 SGB II). Wenn es eilt (z. B. kein Geld für Miete), können Sie beim Sozialgericht einen Eilantrag stellen.",
@@ -198,12 +199,17 @@
     "Kann ich die Akte des Jobcenters einsehen?",
     "Ja. Nach § 25 SGB X dürfen Sie Ihre Akte einsehen. Das hilft oft, den Widerspruch zu begründen. Schreiben Sie dazu einen kurzen Satz in den Widerspruch.",
     "Was kann ich tun, wenn mein Widerspruch abgelehnt wird?",
-    "Sie bekommen dann einen Widerspruchsbescheid. Dagegen können Sie innerhalb von 1 Monat Klage beim Sozialgericht erheben (§ 87 SGG). Für Leistungsbeziehende kostet das Verfahren keine Gerichtskosten (§ 183 SGG). Kostenlose Hilfe gibt es bei Sozialverbänden oder mit einem Beratungshilfeschein vom Amtsgericht."
+    "Sie bekommen dann einen Widerspruchsbescheid. Dagegen können Sie innerhalb von 1 Monat Klage beim Sozialgericht erheben (§ 87 SGG). Für Leistungsbeziehende kostet das Verfahren keine Gerichtskosten (§ 183 SGG). Kostenlose Hilfe gibt es bei Sozialverbänden oder mit einem Beratungshilfeschein vom Amtsgericht.",
+    "Was tun, wenn das Jobcenter nicht über meinen Widerspruch entscheidet?",
+    "Fragen Sie zuerst schriftlich nach dem Stand. Gibt es 3 Monate nach Ihrem Widerspruch noch keine Entscheidung, können Sie beim Sozialgericht Untätigkeitsklage erheben (§ 88 Abs. 2 SGG).",
+    "Ich konnte die Frist ohne eigene Schuld nicht einhalten – was nun?",
+    "Waren Sie ohne Verschulden verhindert (z. B. im Krankenhaus), können Sie Wiedereinsetzung in den vorigen Stand beantragen – innerhalb von 1 Monat, nachdem das Hindernis weggefallen ist (§ 84 Abs. 2, § 67 SGG). Legen Sie den Widerspruch gleichzeitig ein und fügen Sie einen Nachweis bei, z. B. eine Bescheinigung des Krankenhauses."
    ]
   },
   "tr": {
    "tips": [
     "Yasal dayanak: § 84 SGG – tebliğden itibaren 1 ay. Kararda itiraz yolu açıklaması (Rechtsbehelfsbelehrung) yoksa veya yanlışsa süre 1 yıldır (§ 66 SGG).",
+    "Postayla gelen karar, postaya verildikten sonraki 4. gün tebliğ edilmiş sayılır (§ 37 Abs. 2 SGB X) – 1 aylık süre o günden başlar. Süre cumartesi, pazar veya resmî tatile denk gelirse bir sonraki iş günü geçerlidir (§ 64 Abs. 3 SGG).",
     "Karar size yurt dışında tebliğ edildiyse itiraz süresi 3 aydır (§ 84 Abs. 1 SGG).",
     "İtiraz ücretsizdir. Gerekçe zorunlu değildir ama işe yarar – sonradan da gönderebilirsiniz.",
     "İtiraz, Jobcenter kararını genellikle durdurmaz (§ 39 SGB II). Acil durumda (ör. kira için para yok) Sosyal Mahkemeye (Sozialgericht) acil başvuru yapabilirsiniz.",
@@ -213,12 +219,17 @@
     "Jobcenter'daki dosyamı görebilir miyim?",
     "Evet. § 25 SGB X'e göre dosyanızı inceleyebilirsiniz. Bu, itirazınızı gerekçelendirmenize çoğu zaman yardımcı olur. İtiraz mektubuna kısa bir cümle ekleyin.",
     "İtirazım reddedilirse ne yapabilirim?",
-    "Bu durumda size bir itiraz kararı (Widerspruchsbescheid) gönderilir. Buna karşı 1 ay içinde sosyal mahkemede (Sozialgericht) dava açabilirsiniz (§ 87 SGG). Yardım alan kişiler için mahkeme masrafı yoktur (§ 183 SGG). Ücretsiz destek sosyal derneklerde veya sulh mahkemesinden (Amtsgericht) alınan danışma yardımı belgesiyle (Beratungshilfeschein) mümkündür."
+    "Bu durumda size bir itiraz kararı (Widerspruchsbescheid) gönderilir. Buna karşı 1 ay içinde sosyal mahkemede (Sozialgericht) dava açabilirsiniz (§ 87 SGG). Yardım alan kişiler için mahkeme masrafı yoktur (§ 183 SGG). Ücretsiz destek sosyal derneklerde veya sulh mahkemesinden (Amtsgericht) alınan danışma yardımı belgesiyle (Beratungshilfeschein) mümkündür.",
+    "Jobcenter itirazım hakkında karar vermezse ne yapabilirim?",
+    "Önce yazılı olarak durumu sorun. İtirazınızdan 3 ay sonra hâlâ karar yoksa sosyal mahkemede (Sozialgericht) hareketsizlik davası (Untätigkeitsklage) açabilirsiniz (§ 88 Abs. 2 SGG).",
+    "Süreyi kendi kusurum olmadan kaçırdım – şimdi ne olacak?",
+    "Kusurunuz olmadan engellendiyseniz (ör. hastanede yattıysanız), engel ortadan kalktıktan sonraki 1 ay içinde eski hâle getirme (Wiedereinsetzung in den vorigen Stand) talep edebilirsiniz (§ 84 Abs. 2, § 67 SGG). İtirazı aynı anda yapın ve bir belge ekleyin, ör. hastaneden alınan yazı."
    ]
   },
   "en": {
    "tips": [
     "Legal basis: § 84 SGG – 1 month from notification. If the notice about legal remedies (Rechtsbehelfsbelehrung) is missing or wrong, you have 1 year (§ 66 SGG).",
+    "A decision sent by post counts as delivered on the 4th day after posting (§ 37 Abs. 2 SGB X) – the one month starts then. If the deadline ends on a Saturday, Sunday or public holiday, the next working day counts (§ 64 Abs. 3 SGG).",
     "If the decision was delivered to you abroad, you have 3 months (§ 84 (1) SGG).",
     "The objection is free. A reason is not required but helps – you can send it later.",
     "An objection usually does not stop the Jobcenter's decision (§ 39 SGB II). If it is urgent (e.g. no money for rent), you can apply to the social court (Sozialgericht) for urgent relief.",
@@ -228,12 +239,17 @@
     "Can I see my Jobcenter file?",
     "Yes. Under § 25 SGB X you may inspect your file. This often helps you explain your objection. Add a short sentence asking for it in your letter.",
     "What can I do if my objection is rejected?",
-    "You then receive a decision on the objection (Widerspruchsbescheid). You can take it to the social court (Sozialgericht) within 1 month (§ 87 SGG). For benefit recipients there are no court fees (§ 183 SGG). Free help is available from social welfare associations or with a legal advice voucher (Beratungshilfeschein) from the local court (Amtsgericht)."
+    "You then receive a decision on the objection (Widerspruchsbescheid). You can take it to the social court (Sozialgericht) within 1 month (§ 87 SGG). For benefit recipients there are no court fees (§ 183 SGG). Free help is available from social welfare associations or with a legal advice voucher (Beratungshilfeschein) from the local court (Amtsgericht).",
+    "What if the Jobcenter does not decide on my appeal?",
+    "First ask in writing about the status. If there is still no decision 3 months after your appeal, you can bring an action for failure to act (Untätigkeitsklage) at the social court (§ 88 Abs. 2 SGG).",
+    "I missed the deadline through no fault of my own – what now?",
+    "If you were prevented without fault (e.g. in hospital), you can apply for reinstatement (Wiedereinsetzung in den vorigen Stand) within 1 month after the obstacle ended (§ 84 Abs. 2, § 67 SGG). Submit the appeal at the same time and attach proof, e.g. a letter from the hospital."
    ]
   },
   "ar": {
    "tips": [
     "الأساس القانوني: § 84 SGG – شهر واحد من تاريخ التبليغ. إذا كان بيان طرق الطعن (Rechtsbehelfsbelehrung) ناقصًا أو خاطئًا، تكون المهلة سنة (§ 66 SGG).",
+    "القرار المرسل بالبريد يُعتبر مُبلَّغًا في اليوم الرابع بعد تسليمه للبريد (§ 37 Abs. 2 SGB X) – ومن هنا يبدأ الشهر. إذا انتهت المهلة يوم سبت أو أحد أو عطلة رسمية، فالعبرة بيوم العمل التالي (§ 64 Abs. 3 SGG).",
     "إذا تم تبليغك بالقرار خارج ألمانيا، فلديك 3 أشهر (§ 84 Abs. 1 SGG).",
     "الاعتراض مجاني. التعليل ليس إلزاميًا لكنه مفيد – يمكنك إرساله لاحقًا.",
     "الاعتراض لا يوقف قرار الجوب سنتر عادةً (§ 39 SGB II). في الحالات العاجلة (مثل عدم وجود مال للإيجار) يمكنك تقديم طلب مستعجل إلى المحكمة الاجتماعية (Sozialgericht).",
@@ -243,12 +259,17 @@
     "هل يمكنني الاطلاع على ملفي في الجوب سنتر؟",
     "نعم. حسب § 25 SGB X يحق لك الاطلاع على ملفك. هذا يساعد غالبًا في تعليل الاعتراض. أضف جملة قصيرة في رسالتك تطلب ذلك.",
     "ماذا أفعل إذا رُفض اعتراضي؟",
-    "ستتلقى عندها قرارًا بشأن الاعتراض (Widerspruchsbescheid). يمكنك رفع دعوى أمام المحكمة الاجتماعية (Sozialgericht) خلال شهر واحد (§ 87 SGG). لا توجد رسوم محكمة على المستفيدين من الإعانات (§ 183 SGG). يمكنك الحصول على مساعدة مجانية لدى الجمعيات الاجتماعية أو بقسيمة استشارة (Beratungshilfeschein) من محكمة الصلح (Amtsgericht)."
+    "ستتلقى عندها قرارًا بشأن الاعتراض (Widerspruchsbescheid). يمكنك رفع دعوى أمام المحكمة الاجتماعية (Sozialgericht) خلال شهر واحد (§ 87 SGG). لا توجد رسوم محكمة على المستفيدين من الإعانات (§ 183 SGG). يمكنك الحصول على مساعدة مجانية لدى الجمعيات الاجتماعية أو بقسيمة استشارة (Beratungshilfeschein) من محكمة الصلح (Amtsgericht).",
+    "ماذا أفعل إذا لم يقرر الجوب سنتر بشأن اعتراضي؟",
+    "اسأل أولًا كتابيًا عن حالة الطلب. إذا لم يصدر قرار بعد 3 أشهر من اعتراضك، يمكنك رفع دعوى تقاعس (Untätigkeitsklage) أمام المحكمة الاجتماعية (§ 88 Abs. 2 SGG).",
+    "فاتتني المهلة دون تقصير مني – ماذا الآن؟",
+    "إذا مُنعت دون خطأ منك (مثلًا بسبب وجودك في المستشفى)، يمكنك طلب إعادة الحال إلى ما كان عليه (Wiedereinsetzung in den vorigen Stand) خلال شهر واحد بعد زوال المانع (§ 84 Abs. 2, § 67 SGG). قدّم الاعتراض في الوقت نفسه وأرفق إثباتًا، مثل شهادة من المستشفى."
    ]
   },
   "bg": {
    "tips": [
     "Правно основание: § 84 SGG – 1 месец от връчването. Ако указанието за обжалване (Rechtsbehelfsbelehrung) липсва или е грешно, срокът е 1 година (§ 66 SGG).",
+    "Решение, изпратено по пощата, се смята за връчено на 4-тия ден след подаването му в пощата (§ 37 Abs. 2 SGB X) – оттогава тече едномесечният срок. Ако срокът изтича в събота, неделя или празник, важи следващият работен ден (§ 64 Abs. 3 SGG).",
     "Ако решението ви е връчено в чужбина, срокът е 3 месеца (§ 84 Abs. 1 SGG).",
     "Възражението е безплатно. Обосновката не е задължителна, но помага – може да я изпратите по-късно.",
     "Възражението обикновено не спира решението на джобцентъра (§ 39 SGB II). При спешност (напр. няма пари за наем) може да подадете спешна молба до социалния съд (Sozialgericht).",
@@ -258,12 +279,17 @@
     "Мога ли да видя преписката си в джобцентъра?",
     "Да. Според § 25 SGB X имате право да прегледате преписката. Това често помага да обосновете възражението. Добавете кратко изречение в писмото.",
     "Какво мога да направя, ако възражението ми бъде отхвърлено?",
-    "Тогава получавате решение по възражението (Widerspruchsbescheid). Срещу него можете да подадете иск в социалния съд (Sozialgericht) в срок от 1 месец (§ 87 SGG). За получателите на помощи няма съдебни такси (§ 183 SGG). Безплатна помощ има в социалните сдружения или с удостоверение за правна консултация (Beratungshilfeschein) от районния съд (Amtsgericht)."
+    "Тогава получавате решение по възражението (Widerspruchsbescheid). Срещу него можете да подадете иск в социалния съд (Sozialgericht) в срок от 1 месец (§ 87 SGG). За получателите на помощи няма съдебни такси (§ 183 SGG). Безплатна помощ има в социалните сдружения или с удостоверение за правна консултация (Beratungshilfeschein) от районния съд (Amtsgericht).",
+    "Какво да направя, ако Jobcenter не се произнесе по възражението ми?",
+    "Първо попитайте писмено докъде е стигнало. Ако 3 месеца след възражението още няма решение, можете да заведете иск за бездействие (Untätigkeitsklage) пред социалния съд (§ 88 Abs. 2 SGG).",
+    "Пропуснах срока не по моя вина – какво сега?",
+    "Ако сте били възпрепятствани без вина (напр. в болница), можете да поискате възстановяване на срока (Wiedereinsetzung in den vorigen Stand) до 1 месец след отпадане на пречката (§ 84 Abs. 2, § 67 SGG). Подайте възражението едновременно и приложете доказателство, напр. бележка от болницата."
    ]
   },
   "el": {
    "tips": [
     "Νομική βάση: § 84 SGG – 1 μήνας από την κοινοποίηση. Αν λείπει ή είναι λάθος η ενημέρωση για τα ένδικα μέσα (Rechtsbehelfsbelehrung), η προθεσμία είναι 1 έτος (§ 66 SGG).",
+    "Μια απόφαση που στέλνεται ταχυδρομικά θεωρείται ότι κοινοποιήθηκε την 4η ημέρα μετά την ταχυδρόμηση (§ 37 Abs. 2 SGB X) – από τότε τρέχει ο μήνας. Αν η προθεσμία λήγει Σάββατο, Κυριακή ή αργία, ισχύει η επόμενη εργάσιμη (§ 64 Abs. 3 SGG).",
     "Αν η απόφαση σάς κοινοποιήθηκε στο εξωτερικό, έχετε 3 μήνες (§ 84 Abs. 1 SGG).",
     "Η ένσταση είναι δωρεάν. Η αιτιολόγηση δεν είναι υποχρεωτική αλλά βοηθά – μπορείτε να τη στείλετε αργότερα.",
     "Η ένσταση συνήθως δεν αναστέλλει την απόφαση του Jobcenter (§ 39 SGB II). Σε επείγουσα περίπτωση (π.χ. δεν υπάρχουν χρήματα για ενοίκιο), μπορείτε να κάνετε επείγουσα αίτηση στο κοινωνικό δικαστήριο (Sozialgericht).",
@@ -273,12 +299,17 @@
     "Μπορώ να δω τον φάκελό μου στο Jobcenter;",
     "Ναι. Κατά § 25 SGB X έχετε δικαίωμα να δείτε τον φάκελό σας. Συχνά βοηθά στην αιτιολόγηση της ένστασης. Προσθέστε μια σύντομη πρόταση στην επιστολή.",
     "Τι μπορώ να κάνω αν η ένστασή μου απορριφθεί;",
-    "Τότε λαμβάνετε απόφαση επί της ένστασης (Widerspruchsbescheid). Μπορείτε να προσφύγετε στο κοινωνικό δικαστήριο (Sozialgericht) μέσα σε 1 μήνα (§ 87 SGG). Για όσους λαμβάνουν επιδόματα δεν υπάρχουν δικαστικά έξοδα (§ 183 SGG). Δωρεάν βοήθεια παρέχουν κοινωνικοί σύλλογοι ή με βεβαίωση νομικής συμβουλής (Beratungshilfeschein) από το ειρηνοδικείο (Amtsgericht)."
+    "Τότε λαμβάνετε απόφαση επί της ένστασης (Widerspruchsbescheid). Μπορείτε να προσφύγετε στο κοινωνικό δικαστήριο (Sozialgericht) μέσα σε 1 μήνα (§ 87 SGG). Για όσους λαμβάνουν επιδόματα δεν υπάρχουν δικαστικά έξοδα (§ 183 SGG). Δωρεάν βοήθεια παρέχουν κοινωνικοί σύλλογοι ή με βεβαίωση νομικής συμβουλής (Beratungshilfeschein) από το ειρηνοδικείο (Amtsgericht).",
+    "Τι κάνω αν το Jobcenter δεν αποφασίζει για την ένστασή μου;",
+    "Ρωτήστε πρώτα γραπτώς για την πορεία. Αν 3 μήνες μετά την ένσταση δεν υπάρχει ακόμη απόφαση, μπορείτε να ασκήσετε αγωγή αδράνειας (Untätigkeitsklage) στο κοινωνικό δικαστήριο (§ 88 Abs. 2 SGG).",
+    "Έχασα την προθεσμία χωρίς δική μου υπαιτιότητα – τι κάνω;",
+    "Αν εμποδιστήκατε χωρίς υπαιτιότητα (π.χ. στο νοσοκομείο), μπορείτε να ζητήσετε επαναφορά στην προτέρα κατάσταση (Wiedereinsetzung in den vorigen Stand) εντός 1 μήνα αφότου έπαψε το εμπόδιο (§ 84 Abs. 2, § 67 SGG). Καταθέστε ταυτόχρονα την ένσταση και επισυνάψτε αποδεικτικό, π.χ. βεβαίωση νοσοκομείου."
    ]
   },
   "es": {
    "tips": [
     "Base legal: § 84 SGG – 1 mes desde la notificación. Si falta la información sobre recursos (Rechtsbehelfsbelehrung) o es errónea, el plazo es de 1 año (§ 66 SGG).",
+    "Una resolución enviada por correo se considera notificada el 4.º día después de su envío (§ 37 Abs. 2 SGB X): desde entonces corre el mes. Si el plazo termina en sábado, domingo o festivo, cuenta el siguiente día hábil (§ 64 Abs. 3 SGG).",
     "Si la resolución se le notificó en el extranjero, tiene 3 meses (§ 84 Abs. 1 SGG).",
     "El recurso es gratuito. La justificación no es obligatoria pero ayuda – puedes enviarla después.",
     "El recurso normalmente no detiene la decisión del Jobcenter (§ 39 SGB II). Si es urgente (p. ej. no hay dinero para el alquiler), puedes pedir medidas urgentes al tribunal social (Sozialgericht).",
@@ -288,12 +319,17 @@
     "¿Puedo ver mi expediente en el Jobcenter?",
     "Sí. Según el § 25 SGB X puedes consultar tu expediente. Suele ayudar a fundamentar el recurso. Añade una frase corta pidiéndolo en tu carta.",
     "¿Qué puedo hacer si rechazan mi recurso?",
-    "Recibirá una resolución sobre el recurso (Widerspruchsbescheid). Puede demandar ante el tribunal social (Sozialgericht) en el plazo de 1 mes (§ 87 SGG). Para quienes reciben prestaciones no hay costas judiciales (§ 183 SGG). Hay ayuda gratuita en asociaciones sociales o con un vale de asesoramiento (Beratungshilfeschein) del juzgado local (Amtsgericht)."
+    "Recibirá una resolución sobre el recurso (Widerspruchsbescheid). Puede demandar ante el tribunal social (Sozialgericht) en el plazo de 1 mes (§ 87 SGG). Para quienes reciben prestaciones no hay costas judiciales (§ 183 SGG). Hay ayuda gratuita en asociaciones sociales o con un vale de asesoramiento (Beratungshilfeschein) del juzgado local (Amtsgericht).",
+    "¿Qué hago si el Jobcenter no resuelve mi recurso?",
+    "Pregunte primero por escrito por el estado. Si 3 meses después del recurso aún no hay decisión, puede presentar una demanda por inactividad (Untätigkeitsklage) ante el tribunal social (§ 88 Abs. 2 SGG).",
+    "No pude cumplir el plazo sin culpa mía, ¿y ahora?",
+    "Si estuvo impedido sin culpa (p. ej., en el hospital), puede solicitar la restitución del plazo (Wiedereinsetzung in den vorigen Stand) dentro de 1 mes tras desaparecer el impedimento (§ 84 Abs. 2, § 67 SGG). Presente el recurso al mismo tiempo y adjunte una prueba, p. ej., un certificado del hospital."
    ]
   },
   "fr": {
    "tips": [
     "Base légale : § 84 SGG – 1 mois à compter de la notification. Si l'indication des voies de recours (Rechtsbehelfsbelehrung) manque ou est fausse, le délai est d'1 an (§ 66 SGG).",
+    "Une décision envoyée par la poste est réputée notifiée le 4e jour après son envoi (§ 37 Abs. 2 SGB X) : le délai d'un mois court à partir de là. S'il se termine un samedi, un dimanche ou un jour férié, c'est le jour ouvrable suivant qui compte (§ 64 Abs. 3 SGG).",
     "Si la décision vous a été notifiée à l’étranger, vous avez 3 mois (§ 84 Abs. 1 SGG).",
     "Le recours est gratuit. La motivation n'est pas obligatoire mais aide – vous pouvez l'envoyer plus tard.",
     "Un recours ne suspend généralement pas la décision du Jobcenter (§ 39 SGB II). En cas d'urgence (p. ex. pas d'argent pour le loyer), vous pouvez saisir le tribunal social (Sozialgericht) en référé.",
@@ -303,12 +339,17 @@
     "Puis-je consulter mon dossier au Jobcenter ?",
     "Oui. Selon le § 25 SGB X, vous pouvez consulter votre dossier. Cela aide souvent à motiver le recours. Ajoutez une courte phrase dans votre lettre.",
     "Que faire si mon opposition est rejetée ?",
-    "Vous recevez alors une décision sur l’opposition (Widerspruchsbescheid). Vous pouvez saisir le tribunal social (Sozialgericht) dans un délai d’1 mois (§ 87 SGG). Pour les bénéficiaires de prestations, il n’y a pas de frais de justice (§ 183 SGG). Une aide gratuite existe auprès des associations sociales ou avec un bon d’aide juridique (Beratungshilfeschein) du tribunal local (Amtsgericht)."
+    "Vous recevez alors une décision sur l’opposition (Widerspruchsbescheid). Vous pouvez saisir le tribunal social (Sozialgericht) dans un délai d’1 mois (§ 87 SGG). Pour les bénéficiaires de prestations, il n’y a pas de frais de justice (§ 183 SGG). Une aide gratuite existe auprès des associations sociales ou avec un bon d’aide juridique (Beratungshilfeschein) du tribunal local (Amtsgericht).",
+    "Que faire si le Jobcenter ne statue pas sur mon recours ?",
+    "Demandez d'abord par écrit où en est le dossier. Si, 3 mois après votre recours, il n'y a toujours pas de décision, vous pouvez saisir le tribunal social d'un recours en carence (Untätigkeitsklage) (§ 88 Abs. 2 SGG).",
+    "J'ai manqué le délai sans faute de ma part – que faire ?",
+    "Si vous en avez été empêché sans faute (p. ex. hospitalisation), vous pouvez demander un relevé de forclusion (Wiedereinsetzung in den vorigen Stand) dans le mois qui suit la fin de l'empêchement (§ 84 Abs. 2, § 67 SGG). Déposez le recours en même temps et joignez un justificatif, p. ex. une attestation de l'hôpital."
    ]
   },
   "ku": {
    "tips": [
     "Bingeha qanûnî: § 84 SGG – 1 meh ji roja ragihandinê. Heke agahiya li ser rêyên îtirazê (Rechtsbehelfsbelehrung) tune be an şaş be, dem 1 sal e (§ 66 SGG).",
+    "Biryara bi postê tê şandin, roja 4. piştî radestkirina postê wekî ragihandî tê hesibandin (§ 37 Abs. 2 SGB X) – meh ji wê rojê dest pê dike. Heke dawiya demê bikeve şemî, yekşem an betlaneyeke fermî, roja karê ya din derbasdar e (§ 64 Abs. 3 SGG).",
     "Heke biryar li derveyî welêt ji we re hatibe ragihandin, 3 mehên we hene (§ 84 Abs. 1 SGG).",
     "Îtiraz belaş e. Sedem ne mecbûrî ye lê alîkar e – hûn dikarin paşê bişînin.",
     "Îtiraz bi gelemperî biryara Jobcenter ranawestîne (§ 39 SGB II). Di rewşa lezgîn de (mînak pere ji bo kirê tune), hûn dikarin serlêdana lezgîn li dadgeha civakî (Sozialgericht) bikin.",
@@ -318,12 +359,17 @@
     "Ma ez dikarim dosyaya xwe li Jobcenter bibînim?",
     "Erê. Li gorî § 25 SGB X hûn dikarin dosyaya xwe bibînin. Ev pir caran ji bo îtirazê alîkar e. Di nameyê de hevokek kurt lê zêde bikin.",
     "Heke îtiraza min were redkirin ez dikarim çi bikim?",
-    "Wê demê hûn biryareke li ser îtirazê (Widerspruchsbescheid) distînin. Hûn dikarin di nav 1 mehê de li dadgeha civakî (Sozialgericht) doz vekin (§ 87 SGG). Ji bo kesên alîkarî distînin lêçûnên dadgehê tune ne (§ 183 SGG). Alîkariya belaş li komeleyên civakî an bi belgeya şêwirmendiyê (Beratungshilfeschein) ji dadgeha herêmî (Amtsgericht) heye."
+    "Wê demê hûn biryareke li ser îtirazê (Widerspruchsbescheid) distînin. Hûn dikarin di nav 1 mehê de li dadgeha civakî (Sozialgericht) doz vekin (§ 87 SGG). Ji bo kesên alîkarî distînin lêçûnên dadgehê tune ne (§ 183 SGG). Alîkariya belaş li komeleyên civakî an bi belgeya şêwirmendiyê (Beratungshilfeschein) ji dadgeha herêmî (Amtsgericht) heye.",
+    "Heke Jobcenter li ser îtiraza min biryar nede, ez çi bikim?",
+    "Pêşî bi nivîskî rewşê bipirsin. Heke 3 meh piştî îtiraza we hîn biryar tune be, hûn dikarin li dadgeha civakî (Sozialgericht) doza bêkariyê (Untätigkeitsklage) vekin (§ 88 Abs. 2 SGG).",
+    "Min dem bê sûcê xwe winda kir – niha çi?",
+    "Heke hûn bê sûc hatibin astengkirin (mînak li nexweşxaneyê), hûn dikarin di nav 1 mehê de piştî ku asteng rabû vegerandina rewşa berê (Wiedereinsetzung in den vorigen Stand) bixwazin (§ 84 Abs. 2, § 67 SGG). Îtirazê di heman demê de bikin û belgeyekê pê ve bikin, mînak nameyeke nexweşxaneyê."
    ]
   },
   "nl": {
    "tips": [
     "Wettelijke basis: § 84 SGG – 1 maand na bekendmaking. Ontbreekt de rechtsmiddelenclausule (Rechtsbehelfsbelehrung) of is die onjuist, dan geldt 1 jaar (§ 66 SGG).",
+    "Een besluit dat per post is verstuurd, geldt als bekendgemaakt op de 4e dag na verzending (§ 37 Abs. 2 SGB X) – vanaf dan loopt de maand. Eindigt de termijn op een zaterdag, zondag of feestdag, dan telt de volgende werkdag (§ 64 Abs. 3 SGG).",
     "Is het besluit u in het buitenland bekendgemaakt, dan heeft u 3 maanden (§ 84 Abs. 1 SGG).",
     "Bezwaar is gratis. Een motivering is niet verplicht maar helpt – u kunt die later nasturen.",
     "Bezwaar schort het besluit van het Jobcenter meestal niet op (§ 39 SGB II). Bij spoed (bijv. geen geld voor huur) kunt u bij de sociale rechtbank (Sozialgericht) een spoedverzoek indienen.",
@@ -333,12 +379,17 @@
     "Mag ik mijn dossier bij het Jobcenter inzien?",
     "Ja. Volgens § 25 SGB X mag u uw dossier inzien. Dat helpt vaak om het bezwaar te onderbouwen. Voeg er een korte zin over toe in uw brief.",
     "Wat kan ik doen als mijn bezwaar wordt afgewezen?",
-    "U krijgt dan een beslissing op bezwaar (Widerspruchsbescheid). Daartegen kunt u binnen 1 maand in beroep gaan bij de sociale rechtbank (Sozialgericht) (§ 87 SGG). Voor uitkeringsontvangers zijn er geen griffiekosten (§ 183 SGG). Gratis hulp krijgt u bij sociale verenigingen of met een bewijs voor rechtsbijstand (Beratungshilfeschein) van het kantongerecht (Amtsgericht)."
+    "U krijgt dan een beslissing op bezwaar (Widerspruchsbescheid). Daartegen kunt u binnen 1 maand in beroep gaan bij de sociale rechtbank (Sozialgericht) (§ 87 SGG). Voor uitkeringsontvangers zijn er geen griffiekosten (§ 183 SGG). Gratis hulp krijgt u bij sociale verenigingen of met een bewijs voor rechtsbijstand (Beratungshilfeschein) van het kantongerecht (Amtsgericht).",
+    "Wat als het Jobcenter niet beslist over mijn bezwaar?",
+    "Vraag eerst schriftelijk naar de stand van zaken. Is er 3 maanden na uw bezwaar nog geen besluit, dan kunt u bij de sociale rechtbank een beroep wegens niet tijdig beslissen (Untätigkeitsklage) instellen (§ 88 Abs. 2 SGG).",
+    "Ik heb de termijn buiten mijn schuld gemist – wat nu?",
+    "Was u zonder eigen schuld verhinderd (bijv. in het ziekenhuis), dan kunt u binnen 1 maand nadat de belemmering is weggevallen herstel van de termijn (Wiedereinsetzung in den vorigen Stand) aanvragen (§ 84 Abs. 2, § 67 SGG). Dien het bezwaar tegelijk in en voeg een bewijs toe, bijv. een verklaring van het ziekenhuis."
    ]
   },
   "pl": {
    "tips": [
     "Podstawa prawna: § 84 SGG – 1 miesiąc od doręczenia. Jeśli brak pouczenia o środkach odwoławczych (Rechtsbehelfsbelehrung) lub jest błędne, termin wynosi 1 rok (§ 66 SGG).",
+    "Decyzja wysłana pocztą uważana jest za doręczoną 4. dnia po nadaniu (§ 37 Abs. 2 SGB X) – od tego dnia biegnie miesiąc. Jeśli termin kończy się w sobotę, niedzielę lub święto, liczy się następny dzień roboczy (§ 64 Abs. 3 SGG).",
     "Jeśli decyzję doręczono Ci za granicą, masz 3 miesiące (§ 84 Abs. 1 SGG).",
     "Sprzeciw jest bezpłatny. Uzasadnienie nie jest obowiązkowe, ale pomaga – możesz je dosłać.",
     "Sprzeciw zwykle nie wstrzymuje decyzji Jobcenter (§ 39 SGB II). W pilnych sprawach (np. brak pieniędzy na czynsz) możesz złożyć wniosek o zabezpieczenie w sądzie socjalnym (Sozialgericht).",
@@ -348,12 +399,17 @@
     "Czy mogę zajrzeć do swoich akt w Jobcenter?",
     "Tak. Według § 25 SGB X masz prawo wglądu w akta. To często pomaga uzasadnić sprzeciw. Dodaj o to krótkie zdanie w liście.",
     "Co mogę zrobić, jeśli mój sprzeciw zostanie odrzucony?",
-    "Otrzymasz wtedy decyzję w sprawie sprzeciwu (Widerspruchsbescheid). Możesz w ciągu 1 miesiąca wnieść skargę do sądu socjalnego (Sozialgericht) (§ 87 SGG). Dla osób pobierających świadczenia postępowanie jest wolne od kosztów sądowych (§ 183 SGG). Bezpłatną pomoc oferują organizacje socjalne lub można ją uzyskać z zaświadczeniem o pomocy prawnej (Beratungshilfeschein) z sądu rejonowego (Amtsgericht)."
+    "Otrzymasz wtedy decyzję w sprawie sprzeciwu (Widerspruchsbescheid). Możesz w ciągu 1 miesiąca wnieść skargę do sądu socjalnego (Sozialgericht) (§ 87 SGG). Dla osób pobierających świadczenia postępowanie jest wolne od kosztów sądowych (§ 183 SGG). Bezpłatną pomoc oferują organizacje socjalne lub można ją uzyskać z zaświadczeniem o pomocy prawnej (Beratungshilfeschein) z sądu rejonowego (Amtsgericht).",
+    "Co zrobić, jeśli Jobcenter nie rozpatruje mojego sprzeciwu?",
+    "Najpierw zapytaj pisemnie o stan sprawy. Jeśli 3 miesiące po sprzeciwie nadal nie ma decyzji, możesz wnieść do sądu socjalnego skargę na bezczynność (Untätigkeitsklage) (§ 88 Abs. 2 SGG).",
+    "Nie dotrzymałem terminu bez własnej winy – co teraz?",
+    "Jeśli bez winy nie mogłeś działać (np. pobyt w szpitalu), możesz w ciągu 1 miesiąca od ustania przeszkody złożyć wniosek o przywrócenie terminu (Wiedereinsetzung in den vorigen Stand) (§ 84 Abs. 2, § 67 SGG). Złóż jednocześnie sprzeciw i dołącz dowód, np. zaświadczenie ze szpitala."
    ]
   },
   "ro": {
    "tips": [
     "Baza legală: § 84 SGG – 1 lună de la comunicare. Dacă lipsește indicația privind căile de atac (Rechtsbehelfsbelehrung) sau este greșită, termenul este de 1 an (§ 66 SGG).",
+    "O decizie trimisă prin poștă se consideră comunicată în a 4-a zi după predarea la poștă (§ 37 Abs. 2 SGB X) – de atunci curge luna. Dacă termenul se încheie sâmbătă, duminică sau într-o zi de sărbătoare legală, contează următoarea zi lucrătoare (§ 64 Abs. 3 SGG).",
     "Dacă decizia v-a fost comunicată în străinătate, aveți 3 luni (§ 84 Abs. 1 SGG).",
     "Contestația este gratuită. Motivarea nu este obligatorie, dar ajută – o puteți trimite ulterior.",
     "Contestația de obicei nu oprește decizia Jobcenterului (§ 39 SGB II). În caz de urgență (de ex. nu aveți bani de chirie), puteți depune o cerere urgentă la instanța socială (Sozialgericht).",
@@ -363,12 +419,17 @@
     "Pot vedea dosarul meu de la Jobcenter?",
     "Da. Conform § 25 SGB X aveți dreptul să consultați dosarul. Asta ajută adesea la motivarea contestației. Adăugați o propoziție scurtă în scrisoare.",
     "Ce pot face dacă opoziția mea este respinsă?",
-    "Veți primi o decizie asupra opoziției (Widerspruchsbescheid). Împotriva ei puteți face plângere la tribunalul social (Sozialgericht) în termen de 1 lună (§ 87 SGG). Pentru beneficiarii de prestații nu există taxe de judecată (§ 183 SGG). Ajutor gratuit găsiți la asociațiile sociale sau cu un bon de consiliere juridică (Beratungshilfeschein) de la judecătoria locală (Amtsgericht)."
+    "Veți primi o decizie asupra opoziției (Widerspruchsbescheid). Împotriva ei puteți face plângere la tribunalul social (Sozialgericht) în termen de 1 lună (§ 87 SGG). Pentru beneficiarii de prestații nu există taxe de judecată (§ 183 SGG). Ajutor gratuit găsiți la asociațiile sociale sau cu un bon de consiliere juridică (Beratungshilfeschein) de la judecătoria locală (Amtsgericht).",
+    "Ce fac dacă Jobcenter nu decide asupra contestației mele?",
+    "Întrebați mai întâi în scris care este stadiul. Dacă la 3 luni după contestație tot nu există o decizie, puteți depune la tribunalul social o acțiune pentru inactivitate (Untätigkeitsklage) (§ 88 Abs. 2 SGG).",
+    "Am ratat termenul fără vina mea – ce fac acum?",
+    "Dacă ați fost împiedicat fără vină (de ex. în spital), puteți cere repunerea în termen (Wiedereinsetzung in den vorigen Stand) în cel mult 1 lună după ce a dispărut piedica (§ 84 Abs. 2, § 67 SGG). Depuneți contestația în același timp și atașați o dovadă, de ex. o adeverință de la spital."
    ]
   },
   "uk": {
    "tips": [
     "Правова основа: § 84 SGG – 1 місяць з дня повідомлення. Якщо роз'яснення про оскарження (Rechtsbehelfsbelehrung) відсутнє або неправильне, строк – 1 рік (§ 66 SGG).",
+    "Рішення, надіслане поштою, вважається врученим на 4-й день після відправлення (§ 37 Abs. 2 SGB X) – з цього дня рахується місяць. Якщо строк закінчується в суботу, неділю чи святковий день, діє наступний робочий день (§ 64 Abs. 3 SGG).",
     "Якщо рішення вам вручили за кордоном, строк становить 3 місяці (§ 84 Abs. 1 SGG).",
     "Заперечення безкоштовне. Обґрунтування не обов'язкове, але допомагає – його можна надіслати пізніше.",
     "Заперечення зазвичай не зупиняє рішення джобцентру (§ 39 SGB II). Якщо терміново (наприклад, немає грошей на оренду), можна подати термінову заяву до соціального суду (Sozialgericht).",
@@ -378,7 +439,11 @@
     "Чи можу я ознайомитися зі своєю справою в джобцентрі?",
     "Так. За § 25 SGB X ви маєте право переглянути справу. Це часто допомагає обґрунтувати заперечення. Додайте про це коротке речення в лист.",
     "Що робити, якщо моє заперечення відхилили?",
-    "Тоді ви отримаєте рішення щодо заперечення (Widerspruchsbescheid). Його можна оскаржити до соціального суду (Sozialgericht) протягом 1 місяця (§ 87 SGG). Для отримувачів допомоги судових зборів немає (§ 183 SGG). Безкоштовну допомогу надають соціальні об'єднання або за довідкою на правову консультацію (Beratungshilfeschein) з дільничного суду (Amtsgericht)."
+    "Тоді ви отримаєте рішення щодо заперечення (Widerspruchsbescheid). Його можна оскаржити до соціального суду (Sozialgericht) протягом 1 місяця (§ 87 SGG). Для отримувачів допомоги судових зборів немає (§ 183 SGG). Безкоштовну допомогу надають соціальні об'єднання або за довідкою на правову консультацію (Beratungshilfeschein) з дільничного суду (Amtsgericht).",
+    "Що робити, якщо Jobcenter не ухвалює рішення щодо мого заперечення?",
+    "Спершу письмово запитайте про стан розгляду. Якщо через 3 місяці після заперечення рішення досі немає, можна подати до соціального суду позов про бездіяльність (Untätigkeitsklage) (§ 88 Abs. 2 SGG).",
+    "Я пропустив строк не з власної вини – що тепер?",
+    "Якщо вам щось завадило без вашої вини (наприклад, лікарня), можна протягом 1 місяця після зникнення перешкоди подати заяву про поновлення строку (Wiedereinsetzung in den vorigen Stand) (§ 84 Abs. 2, § 67 SGG). Одночасно подайте заперечення й додайте доказ, наприклад довідку з лікарні."
    ]
   }
  },
@@ -3083,12 +3148,15 @@
   "de": {
    "tips": [
     "Der Vermieter ist nach § 19 BMG verpflichtet, die Bestätigung auszustellen. Tut er es nicht, droht ihm ein Bußgeld. (bis zu 1.000 €, § 54 BMG)",
+    "Der Wohnungsgeber muss den Einzug innerhalb von 2 Wochen bestätigen – auf Papier oder elektronisch direkt an die Meldebehörde (§ 19 Abs. 1 BMG). Geben Sie ihm dafür die nötigen Angaben (Namen, Einzugsdatum).",
     "Fordern Sie die Bestätigung zuerst schriftlich beim Vermieter an und setzen Sie eine kurze Frist.",
     "Informieren Sie dann die Meldebehörde mit diesem Brief – so ist Ihre eigene Anmeldefrist geschützt."
    ],
    "faq": [
     "Kann ich mich ohne Wohnungsgeberbestätigung anmelden?",
     "Meist nicht vollständig. Aber wenn Sie dem Amt mitteilen, dass der Vermieter sich weigert, kümmert sich die Behörde darum.",
+    "Wer muss die Bestätigung ausstellen – bei Untermiete oder in der WG?",
+    "Der Wohnungsgeber, also wer Ihnen die Wohnung überlässt. Bei Untermiete ist das in der Regel der Hauptmieter. Er oder eine von ihm beauftragte Person, z. B. die Hausverwaltung, darf bestätigen (§ 19 Abs. 1 BMG). Ist er nicht Eigentümer, steht auch der Name des Eigentümers darin (§ 19 Abs. 3 BMG). Eine Bestätigung für eine Adresse, in der niemand wirklich wohnt, ist verboten (§ 19 Abs. 6 BMG).",
     "Was muss in der Wohnungsgeberbestätigung stehen?",
     "Name und Anschrift des Vermieters (und des Eigentümers, wenn der Vermieter nicht Eigentümer ist), das Einzugsdatum, die Anschrift der Wohnung und die Namen der Personen, die einziehen (§ 19 Abs. 3 BMG). Der Vermieter kann die Bestätigung auch elektronisch an die Meldebehörde schicken. Dann gibt er Ihnen eine Nummer (Zuordnungsmerkmal) für Ihre Anmeldung (§ 19 Abs. 4 BMG).",
     "Gilt meine 2-Wochen-Frist für die Anmeldung trotzdem?",
@@ -3098,12 +3166,15 @@
   "tr": {
    "tips": [
     "Ev sahibi § 19 BMG'ye göre bu onayı vermekle yükümlüdür. Vermezse para cezası alabilir. (max. 1.000 €, § 54 BMG)",
+    "Konut veren (Wohnungsgeber), taşınmayı 2 hafta içinde onaylamak zorundadır – kâğıt üzerinde ya da elektronik olarak doğrudan nüfus dairesine (§ 19 Abs. 1 BMG). Bunun için ona gerekli bilgileri (isimler, taşınma tarihi) verin.",
     "Önce ev sahibinden yazılı olarak isteyin ve kısa bir süre verin.",
     "Sonra bu mektupla nüfus dairesini bilgilendirin – böylece kendi kayıt süreniz korunur."
    ],
    "faq": [
     "Wohnungsgeberbestätigung olmadan kayıt olabilir miyim?",
     "Genellikle tam olarak hayır. Ama ev sahibinin reddettiğini bildirirseniz daire bununla ilgilenir.",
+    "Onayı kim vermeli – alt kirada veya WG'de?",
+    "Konut veren, yani daireyi size kullanıma veren kişi. Alt kirada bu genellikle ana kiracıdır. O ya da onun yetkilendirdiği biri, ör. bina yönetimi (Hausverwaltung), onay verebilir (§ 19 Abs. 1 BMG). Konut veren malik değilse, belgede malikin adı da yer alır (§ 19 Abs. 3 BMG). Gerçekte kimsenin oturmadığı bir adres için onay vermek yasaktır (§ 19 Abs. 6 BMG).",
     "Wohnungsgeberbestätigung'da neler yazmalı?",
     "Ev sahibinin adı ve adresi (ev sahibi mülk sahibi değilse mülk sahibinin adı da), taşınma tarihi, dairenin adresi ve taşınan kişilerin adları (§ 19 Abs. 3 BMG). Ev sahibi onayı elektronik olarak da kayıt dairesine gönderebilir. O zaman size kayıt için bir numara (Zuordnungsmerkmal) verir (§ 19 Abs. 4 BMG).",
     "Kayıt için 2 haftalık sürem yine de geçerli mi?",
@@ -3113,12 +3184,15 @@
   "en": {
    "tips": [
     "Under § 19 BMG the landlord must issue the confirmation. If not, the landlord risks a fine. (max. 1.000 €, § 54 BMG)",
+    "The housing provider (Wohnungsgeber) must confirm your move-in within 2 weeks – on paper or electronically directly to the registration office (§ 19 Abs. 1 BMG). Give them the details they need (names, move-in date).",
     "First ask the landlord in writing and set a short deadline.",
     "Then inform the registration office with this letter – this protects your own registration deadline."
    ],
    "faq": [
     "Can I register without the landlord's confirmation?",
     "Usually not completely. But if you tell the office the landlord refuses, the authority will deal with it.",
+    "Who has to issue the confirmation – when subletting or in a shared flat?",
+    "The housing provider, i.e. whoever lets you use the flat. When subletting, this is usually the main tenant. They or a person they authorise, e.g. the property management, may confirm (§ 19 Abs. 1 BMG). If they are not the owner, the owner's name must also be included (§ 19 Abs. 3 BMG). Confirming an address where nobody actually lives is prohibited (§ 19 Abs. 6 BMG).",
     "What must the Wohnungsgeberbestätigung contain?",
     "Name and address of the landlord (and of the owner, if the landlord is not the owner), the move-in date, the address of the flat and the names of the people moving in (§ 19 (3) BMG). The landlord can also send the confirmation electronically to the registration office. Then he gives you a number (Zuordnungsmerkmal) for your registration (§ 19 (4) BMG).",
     "Does my 2-week deadline for registration still apply?",
@@ -3128,12 +3202,15 @@
   "ar": {
    "tips": [
     "حسب § 19 BMG يجب على المؤجّر إصدار التأكيد. إذا لم يفعل، قد يتعرض لغرامة. (max. 1.000 €, § 54 BMG)",
+    "يجب على مؤجر السكن (Wohnungsgeber) تأكيد انتقالك خلال أسبوعين – ورقيًا أو إلكترونيًا مباشرة لدى مكتب التسجيل (§ 19 Abs. 1 BMG). أعطه المعلومات اللازمة لذلك (الأسماء، تاريخ الانتقال).",
     "اطلب التأكيد من المؤجّر كتابيًا أولًا وحدد مهلة قصيرة.",
     "ثم أبلغ دائرة التسجيل بهذه الرسالة – فهذا يحمي مهلة تسجيلك."
    ],
    "faq": [
     "هل يمكنني التسجيل دون تأكيد المؤجّر؟",
     "عادةً ليس بشكل كامل. لكن إذا أبلغت الدائرة أن المؤجّر يرفض، تتولى الدائرة الأمر.",
+    "من عليه إصدار التأكيد – في حالة الإيجار من الباطن أو السكن المشترك (WG)؟",
+    "مؤجر السكن، أي من يسلّمك الشقة للاستخدام. في الإيجار من الباطن يكون عادةً المستأجر الرئيسي. يجوز له أو لشخص يفوّضه، مثل إدارة العقار (Hausverwaltung)، إصدار التأكيد (§ 19 Abs. 1 BMG). إذا لم يكن هو المالك، يُذكر اسم المالك أيضًا (§ 19 Abs. 3 BMG). يُمنع إصدار تأكيد لعنوان لا يسكنه أحد فعلًا (§ 19 Abs. 6 BMG).",
     "ماذا يجب أن يُكتب في Wohnungsgeberbestätigung؟",
     "اسم المؤجر وعنوانه (واسم المالك إذا لم يكن المؤجر هو المالك)، وتاريخ الانتقال، وعنوان المسكن، وأسماء الأشخاص الذين ينتقلون إليه (§ 19 الفقرة 3 BMG). يمكن للمؤجر أيضاً إرسال التأكيد إلكترونياً إلى دائرة التسجيل. عندها يعطيك رقماً (Zuordnungsmerkmal) لتسجيلك (§ 19 الفقرة 4 BMG).",
     "هل تبقى مهلة الأسبوعين للتسجيل سارية؟",
@@ -3143,12 +3220,15 @@
   "bg": {
    "tips": [
     "Според § 19 BMG наемодателят е длъжен да издаде потвърждението. Ако не го направи, рискува глоба. (max. 1.000 €, § 54 BMG)",
+    "Наемодателят (Wohnungsgeber) трябва да потвърди нанасянето до 2 седмици – на хартия или електронно директно пред адресната служба (§ 19 Abs. 1 BMG). Дайте му нужните данни (имена, дата на нанасяне).",
     "Първо го поискайте писмено от наемодателя с кратък срок.",
     "След това уведомете службата по регистрация с това писмо – така собственият ви срок е защитен."
    ],
    "faq": [
     "Мога ли да се регистрирам без потвърждение от наемодателя?",
     "Обикновено не напълно. Но ако съобщите, че наемодателят отказва, службата ще се заеме.",
+    "Кой трябва да издаде потвърждението – при пренаемане или в общо жилище (WG)?",
+    "Wohnungsgeber, т.е. този, който ви предоставя жилището. При пренаемане това обикновено е основният наемател. Той или упълномощено от него лице, напр. домоуправителят (Hausverwaltung), може да потвърди (§ 19 Abs. 1 BMG). Ако не е собственик, в документа се вписва и името на собственика (§ 19 Abs. 3 BMG). Забранено е потвърждение за адрес, на който никой реално не живее (§ 19 Abs. 6 BMG).",
     "Какво трябва да пише в Wohnungsgeberbestätigung?",
     "Име и адрес на наемодателя (и на собственика, ако наемодателят не е собственик), датата на нанасяне, адресът на жилището и имената на хората, които се нанасят (§ 19, ал. 3 BMG). Наемодателят може да изпрати потвърждението и електронно до службата. Тогава ви дава номер (Zuordnungsmerkmal) за регистрацията (§ 19, ал. 4 BMG).",
     "Важи ли все пак срокът ми от 2 седмици за регистрация?",
@@ -3158,12 +3238,15 @@
   "el": {
    "tips": [
     "Κατά § 19 BMG ο ιδιοκτήτης υποχρεούται να εκδώσει τη βεβαίωση. Αν δεν το κάνει, κινδυνεύει με πρόστιμο. (max. 1.000 €, § 54 BMG)",
+    "Ο εκμισθωτής (Wohnungsgeber) πρέπει να βεβαιώσει τη μετακόμιση εντός 2 εβδομάδων – σε χαρτί ή ηλεκτρονικά απευθείας στην υπηρεσία δημοτολογίου (§ 19 Abs. 1 BMG). Δώστε του τα απαραίτητα στοιχεία (ονόματα, ημερομηνία μετακόμισης).",
     "Ζητήστε πρώτα τη βεβαίωση γραπτώς από τον ιδιοκτήτη με σύντομη προθεσμία.",
     "Μετά ενημερώστε την υπηρεσία δημοτολογίου με αυτή την επιστολή – έτσι προστατεύεται η δική σας προθεσμία."
    ],
    "faq": [
     "Μπορώ να εγγραφώ χωρίς τη βεβαίωση του ιδιοκτήτη;",
     "Συνήθως όχι πλήρως. Αλλά αν ενημερώσετε ότι ο ιδιοκτήτης αρνείται, η υπηρεσία θα το αναλάβει.",
+    "Ποιος πρέπει να εκδώσει τη βεβαίωση – σε υπεκμίσθωση ή σε κοινόχρηστο διαμέρισμα (WG);",
+    "Ο Wohnungsgeber, δηλαδή όποιος σας παραχωρεί το διαμέρισμα. Σε υπεκμίσθωση είναι συνήθως ο κύριος μισθωτής. Αυτός ή ένα εξουσιοδοτημένο πρόσωπο, π.χ. η διαχείριση (Hausverwaltung), μπορεί να βεβαιώσει (§ 19 Abs. 1 BMG). Αν δεν είναι ιδιοκτήτης, αναγράφεται και το όνομα του ιδιοκτήτη (§ 19 Abs. 3 BMG). Απαγορεύεται βεβαίωση για διεύθυνση όπου στην πραγματικότητα δεν μένει κανείς (§ 19 Abs. 6 BMG).",
     "Τι πρέπει να γράφει η Wohnungsgeberbestätigung;",
     "Όνομα και διεύθυνση του εκμισθωτή (και του ιδιοκτήτη, αν ο εκμισθωτής δεν είναι ιδιοκτήτης), την ημερομηνία εγκατάστασης, τη διεύθυνση της κατοικίας και τα ονόματα όσων μετακομίζουν (§ 19 παρ. 3 BMG). Ο εκμισθωτής μπορεί να στείλει τη βεβαίωση και ηλεκτρονικά στην υπηρεσία. Τότε σας δίνει έναν αριθμό (Zuordnungsmerkmal) για τη δήλωση (§ 19 παρ. 4 BMG).",
     "Ισχύει η προθεσμία των 2 εβδομάδων για τη δήλωση;",
@@ -3173,12 +3256,15 @@
   "es": {
    "tips": [
     "Según el § 19 BMG, el arrendador está obligado a emitir la confirmación. Si no lo hace, se arriesga a una multa. (max. 1.000 €, § 54 BMG)",
+    "El arrendador (Wohnungsgeber) debe confirmar la mudanza en un plazo de 2 semanas, en papel o electrónicamente directamente ante la oficina de empadronamiento (§ 19 Abs. 1 BMG). Facilítele los datos necesarios (nombres, fecha de entrada).",
     "Pídela primero por escrito al arrendador con un plazo corto.",
     "Después informa a la oficina de empadronamiento con esta carta – así proteges tu propio plazo."
    ],
    "faq": [
     "¿Puedo empadronarme sin la confirmación del arrendador?",
     "Normalmente no del todo. Pero si informas de que el arrendador se niega, la oficina se encargará.",
+    "¿Quién debe emitir la confirmación si subalquilo o vivo en un piso compartido (WG)?",
+    "El Wohnungsgeber, es decir, quien le cede la vivienda. En un subarriendo suele ser el inquilino principal. Él o una persona autorizada, p. ej., la administración de la finca (Hausverwaltung), puede confirmar (§ 19 Abs. 1 BMG). Si no es el propietario, también debe figurar el nombre del propietario (§ 19 Abs. 3 BMG). Está prohibido confirmar una dirección donde en realidad no vive nadie (§ 19 Abs. 6 BMG).",
     "¿Qué debe contener la Wohnungsgeberbestätigung?",
     "Nombre y dirección del arrendador (y del propietario, si el arrendador no lo es), la fecha de entrada, la dirección de la vivienda y los nombres de las personas que se mudan (§ 19 apdo. 3 BMG). El arrendador también puede enviar la confirmación por vía electrónica a la oficina de empadronamiento. Entonces le da un número (Zuordnungsmerkmal) para su empadronamiento (§ 19 apdo. 4 BMG).",
     "¿Sigue valiendo mi plazo de 2 semanas para empadronarme?",
@@ -3188,12 +3274,15 @@
   "fr": {
    "tips": [
     "Selon le § 19 BMG, le bailleur doit délivrer l'attestation. Sinon, il risque une amende. (max. 1.000 €, § 54 BMG)",
+    "Le logeur (Wohnungsgeber) doit confirmer l'emménagement dans les 2 semaines – sur papier ou par voie électronique directement auprès du bureau des déclarations (§ 19 Abs. 1 BMG). Donnez-lui les informations nécessaires (noms, date d'emménagement).",
     "Demandez d'abord l'attestation au bailleur par écrit avec un court délai.",
     "Informez ensuite le bureau des déclarations avec cette lettre – cela protège votre propre délai d'inscription."
    ],
    "faq": [
     "Puis-je m'inscrire sans l'attestation du bailleur ?",
     "En général pas complètement. Mais si vous informez l'administration que le bailleur refuse, elle s'en occupe.",
+    "Qui doit délivrer l'attestation – en sous-location ou en colocation (WG) ?",
+    "Le Wohnungsgeber, c'est-à-dire la personne qui vous met le logement à disposition. En sous-location, c'est en général le locataire principal. Lui ou une personne mandatée, p. ex. le gestionnaire (Hausverwaltung), peut attester (§ 19 Abs. 1 BMG). S'il n'est pas propriétaire, le nom du propriétaire doit aussi figurer (§ 19 Abs. 3 BMG). Il est interdit d'attester une adresse où personne n'habite réellement (§ 19 Abs. 6 BMG).",
     "Que doit contenir la Wohnungsgeberbestätigung ?",
     "Le nom et l'adresse du bailleur (et du propriétaire, si le bailleur n'est pas propriétaire), la date d'emménagement, l'adresse du logement et les noms des personnes qui emménagent (§ 19 al. 3 BMG). Le bailleur peut aussi envoyer la confirmation par voie électronique au bureau d'enregistrement. Il vous donne alors un numéro (Zuordnungsmerkmal) pour votre inscription (§ 19 al. 4 BMG).",
     "Mon délai de 2 semaines pour l'inscription reste-t-il valable ?",
@@ -3203,12 +3292,15 @@
   "ku": {
    "tips": [
     "Li gorî § 19 BMG xwediyê malê mecbûr e piştrastkirinê bide. Heke nede, dibe ku ceza bixwe. (max. 1.000 €, § 54 BMG)",
+    "Xwediyê xaniyê (Wohnungsgeber) divê di nav 2 hefteyan de koçbûnê piştrast bike – li ser kaxezê an bi elektronîkî rasterast ji fermangeha tomarkirinê re (§ 19 Abs. 1 BMG). Agahiyên pêwîst (nav, dîroka koçbûnê) bidin wî.",
     "Pêşî bi nivîskî ji xwediyê malê bixwazin û demeke kurt bidin.",
     "Paşê bi vê nameyê daîreya qeydê agahdar bikin – bi vî awayî dema qeydkirina we tê parastin."
    ],
    "faq": [
     "Ma bê piştrastkirina xwediyê malê ez dikarim qeyd bibim?",
     "Bi gelemperî ne bi tevahî. Lê heke hûn ragihînin ku xwediyê malê red dike, daîre bi vê re mijûl dibe.",
+    "Kî divê piştrastkirinê bide – di kirêya binî de an di WG de?",
+    "Wohnungsgeber, ango kesê ku xaniyê dide we. Di kirêya binî de ev bi gelemperî kirêdarê sereke ye. Ew an kesekî ku wî wezîfedar kiriye, mînak rêveberiya avahiyê (Hausverwaltung), dikare piştrast bike (§ 19 Abs. 1 BMG). Heke ew ne xwedî be, navê xwediyê jî tê de tê nivîsandin (§ 19 Abs. 3 BMG). Piştrastkirin ji bo navnîşaneke ku bi rastî kes lê najî qedexe ye (§ 19 Abs. 6 BMG).",
     "Di Wohnungsgeberbestätigung de divê çi hebe?",
     "Nav û navnîşana xwediyê kirê (û ya xwediyê malê, heke ew ne yek kes bin), dîroka barkirinê, navnîşana malê û navên kesên ku bar dikin (§ 19 Abs. 3 BMG). Xwediyê kirê dikare pejirandinê bi elektronîkî jî ji daîreya qeydê re bişîne. Wê demê ew ji bo qeyda te hejmarekê (Zuordnungsmerkmal) dide te (§ 19 Abs. 4 BMG).",
     "Ma dema min a 2 hefteyan ji bo qeydê dîsa jî derbasdar e?",
@@ -3218,12 +3310,15 @@
   "nl": {
    "tips": [
     "Volgens § 19 BMG moet de verhuurder de verklaring afgeven. Doet hij dat niet, dan riskeert hij een boete. (max. 1.000 €, § 54 BMG)",
+    "De woninggever (Wohnungsgeber) moet de verhuizing binnen 2 weken bevestigen – op papier of elektronisch rechtstreeks aan de burgerzaken (§ 19 Abs. 1 BMG). Geef hem de nodige gegevens (namen, datum van intrek).",
     "Vraag de verklaring eerst schriftelijk bij de verhuurder en stel een korte termijn.",
     "Informeer daarna de burgerzaken met deze brief – zo is uw eigen inschrijftermijn beschermd."
    ],
    "faq": [
     "Kan ik me inschrijven zonder verklaring van de verhuurder?",
     "Meestal niet volledig. Maar als u meldt dat de verhuurder weigert, pakt de gemeente het op.",
+    "Wie moet de bevestiging afgeven – bij onderhuur of in een studentenhuis (WG)?",
+    "De Wohnungsgeber, dus degene die u de woning ter beschikking stelt. Bij onderhuur is dat meestal de hoofdhuurder. Hij of iemand die hij machtigt, bijv. de beheerder (Hausverwaltung), mag bevestigen (§ 19 Abs. 1 BMG). Is hij geen eigenaar, dan staat ook de naam van de eigenaar erin (§ 19 Abs. 3 BMG). Een bevestiging voor een adres waar niemand echt woont is verboden (§ 19 Abs. 6 BMG).",
     "Wat moet er in de Wohnungsgeberbestätigung staan?",
     "Naam en adres van de verhuurder (en van de eigenaar, als de verhuurder geen eigenaar is), de datum van intrek, het adres van de woning en de namen van de mensen die er komen wonen (§ 19 lid 3 BMG). De verhuurder kan de bevestiging ook elektronisch naar de gemeente sturen. Dan geeft hij u een nummer (Zuordnungsmerkmal) voor uw inschrijving (§ 19 lid 4 BMG).",
     "Geldt mijn termijn van 2 weken voor de inschrijving nog?",
@@ -3233,12 +3328,15 @@
   "pl": {
    "tips": [
     "Według § 19 BMG wynajmujący musi wydać potwierdzenie. Jeśli nie, grozi mu grzywna. (max. 1.000 €, § 54 BMG)",
+    "Wynajmujący (Wohnungsgeber) musi potwierdzić wprowadzenie się w ciągu 2 tygodni – na papierze lub elektronicznie bezpośrednio w urzędzie meldunkowym (§ 19 Abs. 1 BMG). Przekaż mu potrzebne dane (nazwiska, datę wprowadzenia się).",
     "Najpierw poproś wynajmującego na piśmie i wyznacz krótki termin.",
     "Potem poinformuj urząd meldunkowy tym listem – tak chronisz swój termin zameldowania."
    ],
    "faq": [
     "Czy mogę się zameldować bez potwierdzenia wynajmującego?",
     "Zwykle nie w pełni. Ale jeśli poinformujesz urząd, że wynajmujący odmawia, urząd się tym zajmie.",
+    "Kto musi wystawić potwierdzenie – przy podnajmie lub w mieszkaniu współdzielonym (WG)?",
+    "Wohnungsgeber, czyli osoba, która udostępnia Ci mieszkanie. Przy podnajmie jest to zwykle główny najemca. On lub osoba przez niego upoważniona, np. zarządca (Hausverwaltung), może potwierdzić (§ 19 Abs. 1 BMG). Jeśli nie jest właścicielem, w potwierdzeniu podaje się też nazwisko właściciela (§ 19 Abs. 3 BMG). Zabronione jest potwierdzanie adresu, pod którym nikt faktycznie nie mieszka (§ 19 Abs. 6 BMG).",
     "Co musi być w Wohnungsgeberbestätigung?",
     "Imię, nazwisko i adres wynajmującego (oraz właściciela, jeśli wynajmujący nim nie jest), data wprowadzenia się, adres mieszkania i nazwiska osób, które się wprowadzają (§ 19 ust. 3 BMG). Wynajmujący może też wysłać potwierdzenie elektronicznie do urzędu. Wtedy daje Ci numer (Zuordnungsmerkmal) do zameldowania (§ 19 ust. 4 BMG).",
     "Czy mój 2-tygodniowy termin na zameldowanie nadal obowiązuje?",
@@ -3248,12 +3346,15 @@
   "ro": {
    "tips": [
     "Conform § 19 BMG, proprietarul trebuie să emită confirmarea. Dacă nu o face, riscă o amendă. (max. 1.000 €, § 54 BMG)",
+    "Proprietarul (Wohnungsgeber) trebuie să confirme mutarea în 2 săptămâni – pe hârtie sau electronic direct la biroul de evidență (§ 19 Abs. 1 BMG). Dați-i datele necesare (nume, data mutării).",
     "Cereți întâi confirmarea în scris de la proprietar, cu un termen scurt.",
     "Apoi informați biroul de evidență cu această scrisoare – astfel termenul dumneavoastră de înregistrare e protejat."
    ],
    "faq": [
     "Mă pot înregistra fără confirmarea proprietarului?",
     "De obicei nu complet. Dar dacă anunțați că proprietarul refuză, autoritatea se ocupă.",
+    "Cine trebuie să emită confirmarea – la subînchiriere sau într-un apartament comun (WG)?",
+    "Wohnungsgeber, adică cel care vă pune locuința la dispoziție. La subînchiriere este de regulă chiriașul principal. El sau o persoană împuternicită, de ex. administrația clădirii (Hausverwaltung), poate confirma (§ 19 Abs. 1 BMG). Dacă nu este proprietar, se trece și numele proprietarului (§ 19 Abs. 3 BMG). Este interzisă confirmarea pentru o adresă la care nu locuiește nimeni în realitate (§ 19 Abs. 6 BMG).",
     "Ce trebuie să conțină Wohnungsgeberbestätigung?",
     "Numele și adresa proprietarului care închiriază (și ale proprietarului real, dacă nu e aceeași persoană), data mutării, adresa locuinței și numele persoanelor care se mută (§ 19 alin. 3 BMG). Proprietarul poate trimite confirmarea și electronic la biroul de evidență. Atunci vă dă un număr (Zuordnungsmerkmal) pentru înregistrare (§ 19 alin. 4 BMG).",
     "Termenul meu de 2 săptămâni pentru înregistrare rămâne valabil?",
@@ -3263,12 +3364,15 @@
   "uk": {
    "tips": [
     "За § 19 BMG орендодавець зобов'язаний видати підтвердження. Якщо ні – йому загрожує штраф. (max. 1.000 €, § 54 BMG)",
+    "Надавач житла (Wohnungsgeber) має підтвердити заселення протягом 2 тижнів – на папері або електронно безпосередньо в реєстраційному органі (§ 19 Abs. 1 BMG). Надайте йому потрібні дані (імена, дату заселення).",
     "Спочатку письмово попросіть підтвердження в орендодавця й дайте короткий строк.",
     "Потім повідомте реєстраційне відомство цим листом – так ваш власний строк реєстрації захищений."
    ],
    "faq": [
     "Чи можна зареєструватися без підтвердження орендодавця?",
     "Зазвичай не повністю. Але якщо повідомите, що орендодавець відмовляє, відомство цим займеться.",
+    "Хто має видати підтвердження – при суборенді чи в спільному житлі (WG)?",
+    "Wohnungsgeber, тобто той, хто надає вам житло. При суборенді це зазвичай основний орендар. Він або уповноважена ним особа, наприклад керуюча компанія (Hausverwaltung), може підтвердити (§ 19 Abs. 1 BMG). Якщо він не власник, у документі вказують і ім’я власника (§ 19 Abs. 3 BMG). Заборонено підтверджувати адресу, за якою насправді ніхто не живе (§ 19 Abs. 6 BMG).",
     "Що має бути в Wohnungsgeberbestätigung?",
     "Ім'я та адреса орендодавця (і власника, якщо орендодавець не власник), дата заселення, адреса житла та імена людей, які заселяються (§ 19 абз. 3 BMG). Орендодавець може надіслати підтвердження й електронно до служби реєстрації. Тоді він дає вам номер (Zuordnungsmerkmal) для реєстрації (§ 19 абз. 4 BMG).",
     "Чи діє мій 2-тижневий строк для реєстрації?",
@@ -3433,7 +3537,9 @@
     "Welche Steuerklasse bekommen wir nach der Heirat?",
     "In der Regel bekommen beide automatisch Klasse IV (§ 39e Abs. 3 EStG). Sie müssen dafür nichts tun. Wollen Sie III/V oder das Faktorverfahren, stellen Sie den Antrag beim Finanzamt. Ehepaare dürfen die Steuerklassen im Jahr auch mehrmals wechseln (§ 39 Abs. 6 EStG).",
     "Kann ich die Steuerklasse auch online wechseln?",
-    "Ja, über ELSTER mit dem Formular „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern“."
+    "Ja, über ELSTER mit dem Formular „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern“.",
+    "Mein Ehepartner lebt in einem anderen EU-Land – bekomme ich Steuerklasse III?",
+    "Das ist möglich. Sind Sie Bürger eines EU- oder EWR-Staats und lebt Ihr Ehepartner in einem EU- oder EWR-Staat, können Sie beantragen, dass er steuerlich wie in Deutschland lebend behandelt wird (§ 1a Abs. 1 Nr. 2 EStG). Voraussetzung: Die Einkünfte von Ihnen beiden unterliegen zu mindestens 90 % der deutschen Steuer, oder die übrigen Einkünfte liegen nicht über dem doppelten Grundfreibetrag. Die Einkünfte im Ausland muss die dortige Steuerbehörde bescheinigen (§ 1 Abs. 3 EStG). Ohne Antrag bleibt es meist bei Klasse I."
    ]
   },
   "tr": {
@@ -3447,7 +3553,9 @@
     "Evlendikten sonra hangi vergi sınıfına geçeriz?",
     "Genellikle ikiniz de otomatik olarak IV. sınıfa geçersiniz (§ 39e Abs. 3 EStG); bunun için bir şey yapmanız gerekmez. III/V veya faktör yöntemi istiyorsanız Finanzamt'a başvurun. Evli çiftler vergi sınıfını yılda birden fazla kez değiştirebilir (§ 39 Abs. 6 EStG).",
     "Vergi sınıfını çevrimiçi değiştirebilir miyim?",
-    "Evet, ELSTER'de „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern“ formuyla."
+    "Evet, ELSTER'de „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern“ formuyla.",
+    "Eşim başka bir AB ülkesinde yaşıyor – 3. vergi sınıfını alabilir miyim?",
+    "Mümkündür. AB veya AEA ülkesi vatandaşıysanız ve eşiniz bir AB veya AEA ülkesinde yaşıyorsa, eşinizin vergi açısından Almanya'da yaşıyormuş gibi değerlendirilmesini talep edebilirsiniz (§ 1a Abs. 1 Nr. 2 EStG). Şart: İkinizin gelirlerinin en az %90'ı Alman vergisine tabi olmalı ya da geri kalan gelirler iki katı temel muafiyet tutarını (Grundfreibetrag) aşmamalıdır. Yurt dışındaki gelirleri oradaki vergi dairesi belgelemelidir (§ 1 Abs. 3 EStG). Başvuru yapılmazsa genellikle 1. sınıfta kalırsınız. Not: Türkiye AB üyesi değildir; bu kural Türk vatandaşları için geçerli değildir."
    ]
   },
   "en": {
@@ -3461,7 +3569,9 @@
     "Which tax class do we get after marriage?",
     "As a rule, both of you automatically get class IV (§ 39e (3) EStG) – you do not have to do anything. If you want III/V or the factor method, apply at the tax office. Married couples may change tax classes more than once a year (§ 39 (6) EStG).",
     "Can I change my tax class online?",
-    "Yes, via ELSTER with the form “Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern”."
+    "Yes, via ELSTER with the form “Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern”.",
+    "My spouse lives in another EU country – can I get tax class III?",
+    "It is possible. If you are a citizen of an EU or EEA state and your spouse lives in an EU or EEA state, you can apply for your spouse to be treated for tax purposes as if living in Germany (§ 1a Abs. 1 Nr. 2 EStG). Condition: at least 90% of your joint income is subject to German tax, or the remaining income does not exceed twice the basic tax-free allowance (Grundfreibetrag). The foreign tax authority must certify the income abroad (§ 1 Abs. 3 EStG). Without this application you usually stay in class I."
    ]
   },
   "ar": {
@@ -3475,7 +3585,9 @@
     "ما الفئة الضريبية التي نحصل عليها بعد الزواج؟",
     "عادةً يحصل كلاكما تلقائيًا على الفئة IV (§ 39e Abs. 3 EStG) دون أن تفعلا شيئًا. إذا أردتما III/V أو طريقة المعامل (Faktorverfahren) فقدّما طلبًا إلى مكتب الضرائب. يحق للأزواج تغيير الفئات الضريبية أكثر من مرة في السنة (§ 39 Abs. 6 EStG).",
     "هل يمكنني تغيير الفئة الضريبية عبر الإنترنت؟",
-    "نعم، عبر ELSTER بنموذج «Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern»."
+    "نعم، عبر ELSTER بنموذج «Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern».",
+    "زوجي/زوجتي يعيش في دولة أخرى من الاتحاد الأوروبي – هل أحصل على الفئة الضريبية III؟",
+    "هذا ممكن. إذا كنت مواطنًا في دولة من الاتحاد الأوروبي أو المنطقة الاقتصادية الأوروبية ويعيش شريكك في دولة منها، يمكنك أن تطلب معاملته ضريبيًا كأنه يعيش في ألمانيا (§ 1a Abs. 1 Nr. 2 EStG). الشرط: أن يخضع 90% على الأقل من دخلكما معًا للضريبة الألمانية، أو ألا يتجاوز باقي الدخل ضعف الحد الأساسي المعفى (Grundfreibetrag). ويجب أن تُصدّق مصلحة الضرائب في الخارج على الدخل هناك (§ 1 Abs. 3 EStG). بدون هذا الطلب تبقى عادةً في الفئة I."
    ]
   },
   "bg": {
@@ -3489,7 +3601,9 @@
     "Какъв данъчен клас получаваме след сватбата?",
     "По правило и двамата автоматично получавате клас IV (§ 39e Abs. 3 EStG) – не е нужно да правите нищо. Ако искате III/V или метода с коефициент, подайте заявление във Finanzamt. Съпрузите могат да сменят класовете повече от веднъж годишно (§ 39 Abs. 6 EStG).",
     "Мога ли да сменя данъчния клас онлайн?",
-    "Да, през ELSTER с формуляра „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern“."
+    "Да, през ELSTER с формуляра „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern“.",
+    "Съпругът/съпругата ми живее в друга държава от ЕС – мога ли да получа данъчен клас III?",
+    "Възможно е. Ако сте гражданин на държава от ЕС или ЕИП и съпругът ви живее в държава от ЕС или ЕИП, можете да поискате той да бъде третиран данъчно като живеещ в Германия (§ 1a Abs. 1 Nr. 2 EStG). Условие: поне 90 % от общите ви доходи се облагат в Германия или останалите доходи не надхвърлят двойния необлагаем минимум (Grundfreibetrag). Доходите в чужбина трябва да се удостоверят от тамошната данъчна служба (§ 1 Abs. 3 EStG). Без такова заявление обикновено оставате в клас I."
    ]
   },
   "el": {
@@ -3503,7 +3617,9 @@
     "Ποια φορολογική κλάση παίρνουμε μετά τον γάμο;",
     "Κατά κανόνα παίρνετε και οι δύο αυτόματα την κλάση IV (§ 39e Abs. 3 EStG) – δεν χρειάζεται να κάνετε κάτι. Αν θέλετε III/V ή τη μέθοδο συντελεστή, υποβάλετε αίτηση στην εφορία. Οι σύζυγοι μπορούν να αλλάζουν κλάση και περισσότερες φορές τον χρόνο (§ 39 Abs. 6 EStG).",
     "Μπορώ να αλλάξω φορολογική κατηγορία online;",
-    "Ναι, μέσω ELSTER με το έντυπο «Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern»."
+    "Ναι, μέσω ELSTER με το έντυπο «Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern».",
+    "Ο/Η σύζυγός μου ζει σε άλλη χώρα της ΕΕ – μπορώ να πάρω φορολογική κλάση III;",
+    "Είναι δυνατό. Αν είστε πολίτης κράτους της ΕΕ ή του ΕΟΧ και ο/η σύζυγός σας ζει σε κράτος της ΕΕ ή του ΕΟΧ, μπορείτε να ζητήσετε να αντιμετωπίζεται φορολογικά σαν να ζει στη Γερμανία (§ 1a Abs. 1 Nr. 2 EStG). Προϋπόθεση: τουλάχιστον το 90% των κοινών σας εισοδημάτων φορολογείται στη Γερμανία ή τα υπόλοιπα εισοδήματα δεν ξεπερνούν το διπλάσιο του αφορολόγητου (Grundfreibetrag). Τα εισοδήματα του εξωτερικού πρέπει να βεβαιωθούν από την εκεί εφορία (§ 1 Abs. 3 EStG). Χωρίς αίτηση μένετε συνήθως στην κλάση I."
    ]
   },
   "es": {
@@ -3517,7 +3633,9 @@
     "¿Qué clase fiscal tenemos después de casarnos?",
     "Por regla general, ambos reciben automáticamente la clase IV (§ 39e Abs. 3 EStG); no tienen que hacer nada. Si quieren III/V o el método del factor, solicítenlo en la oficina de Hacienda (Finanzamt). Los matrimonios pueden cambiar de clase varias veces al año (§ 39 Abs. 6 EStG).",
     "¿Puedo cambiar la clase fiscal online?",
-    "Sí, en ELSTER con el formulario «Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern»."
+    "Sí, en ELSTER con el formulario «Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern».",
+    "Mi cónyuge vive en otro país de la UE, ¿puedo obtener la clase fiscal III?",
+    "Es posible. Si es ciudadano de un Estado de la UE o del EEE y su cónyuge vive en un Estado de la UE o del EEE, puede solicitar que se le trate fiscalmente como si viviera en Alemania (§ 1a Abs. 1 Nr. 2 EStG). Requisito: al menos el 90 % de los ingresos de ambos tributa en Alemania, o los demás ingresos no superan el doble del mínimo exento (Grundfreibetrag). La autoridad fiscal extranjera debe certificar los ingresos en el extranjero (§ 1 Abs. 3 EStG). Sin la solicitud, normalmente se queda en la clase I."
    ]
   },
   "fr": {
@@ -3531,7 +3649,9 @@
     "Quelle classe d’imposition après le mariage ?",
     "En règle générale, vous recevez tous les deux automatiquement la classe IV (§ 39e Abs. 3 EStG) – sans démarche. Pour III/V ou la méthode du facteur, faites la demande au Finanzamt. Les couples mariés peuvent changer de classe plusieurs fois par an (§ 39 Abs. 6 EStG).",
     "Puis-je changer de classe d'imposition en ligne ?",
-    "Oui, via ELSTER avec le formulaire « Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern »."
+    "Oui, via ELSTER avec le formulaire « Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern ».",
+    "Mon conjoint vit dans un autre pays de l'UE – puis-je obtenir la classe d'impôt III ?",
+    "C'est possible. Si vous êtes ressortissant d'un État de l'UE ou de l'EEE et que votre conjoint vit dans un État de l'UE ou de l'EEE, vous pouvez demander qu'il soit traité fiscalement comme s'il vivait en Allemagne (§ 1a Abs. 1 Nr. 2 EStG). Condition : au moins 90 % de vos revenus communs sont imposables en Allemagne, ou les autres revenus ne dépassent pas le double de l'abattement de base (Grundfreibetrag). L'administration fiscale étrangère doit attester les revenus perçus à l'étranger (§ 1 Abs. 3 EStG). Sans cette demande, vous restez en général en classe I."
    ]
   },
   "ku": {
@@ -3545,7 +3665,9 @@
     "Piştî zewacê em kîjan çîna bacê distînin?",
     "Bi gelemperî her du jî bixweber çîna IV distînin (§ 39e Abs. 3 EStG) – ne hewce ye hûn tiştekî bikin. Heke hûn III/V an rêbaza faktorê dixwazin, serlêdanê li Finanzamtê bikin. Hevjîn dikarin çîna bacê di salê de çend caran biguherînin (§ 39 Abs. 6 EStG).",
     "Ma ez dikarim çîna bacê online biguherînim?",
-    "Erê, bi ELSTER bi forma „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern“."
+    "Erê, bi ELSTER bi forma „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern“.",
+    "Hevjîna/hevjînê min li welatekî din ê YE dijî – ez dikarim çîna bacê III bistînim?",
+    "Gengaz e. Heke hûn welatiyê dewleteke YE an EWR bin û hevjînê we li dewleteke YE an EWR bijî, hûn dikarin bixwazin ku ew ji aliyê bacê ve wekî ku li Almanyayê dijî were hesibandin (§ 1a Abs. 1 Nr. 2 EStG). Merc: herî kêm %90ê dahatên we herduyan bi baca Almanyayê ve girêdayî ye, an dahatên mayî ji du qatê Grundfreibetrag zêdetir nînin. Dahatên li derveyî welêt divê ji aliyê fermangeha bacê ya wir ve werin piştrastkirin (§ 1 Abs. 3 EStG). Bê serlêdan, bi gelemperî hûn di çîna I de dimînin."
    ]
   },
   "nl": {
@@ -3559,7 +3681,9 @@
     "Welke belastingklasse krijgen we na het huwelijk?",
     "In de regel krijgen jullie allebei automatisch klasse IV (§ 39e Abs. 3 EStG) – daarvoor hoeft u niets te doen. Wilt u III/V of de factormethode, vraag dat dan aan bij het Finanzamt. Echtparen mogen de klassen ook meerdere keren per jaar wijzigen (§ 39 Abs. 6 EStG).",
     "Kan ik de belastingklasse online wijzigen?",
-    "Ja, via ELSTER met het formulier „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern”."
+    "Ja, via ELSTER met het formulier „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern”.",
+    "Mijn partner woont in een ander EU-land – kan ik belastingklasse III krijgen?",
+    "Dat kan. Bent u burger van een EU- of EER-land en woont uw echtgenoot in een EU- of EER-land, dan kunt u aanvragen dat uw echtgenoot fiscaal wordt behandeld alsof hij in Duitsland woont (§ 1a Abs. 1 Nr. 2 EStG). Voorwaarde: minstens 90% van uw gezamenlijke inkomsten is in Duitsland belast, of de overige inkomsten zijn niet hoger dan tweemaal de belastingvrije voet (Grundfreibetrag). De buitenlandse belastingdienst moet de inkomsten in het buitenland bevestigen (§ 1 Abs. 3 EStG). Zonder aanvraag blijft u meestal in klasse I."
    ]
   },
   "pl": {
@@ -3573,7 +3697,9 @@
     "Jaką klasę podatkową dostajemy po ślubie?",
     "Z reguły oboje automatycznie dostajecie klasę IV (§ 39e Abs. 3 EStG) – nie musicie nic robić. Jeśli chcecie III/V lub metodę współczynnika, złóżcie wniosek w Finanzamt. Małżonkowie mogą zmieniać klasy kilka razy w roku (§ 39 Abs. 6 EStG).",
     "Czy mogę zmienić klasę podatkową online?",
-    "Tak, przez ELSTER formularzem „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern”."
+    "Tak, przez ELSTER formularzem „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern”.",
+    "Mój małżonek mieszka w innym kraju UE – czy mogę dostać klasę podatkową III?",
+    "To możliwe. Jeśli jesteś obywatelem państwa UE lub EOG, a Twój małżonek mieszka w państwie UE lub EOG, możesz złożyć wniosek, by był traktowany podatkowo tak, jakby mieszkał w Niemczech (§ 1a Abs. 1 Nr. 2 EStG). Warunek: co najmniej 90% wspólnych dochodów podlega niemieckiemu podatkowi albo pozostałe dochody nie przekraczają podwójnej kwoty wolnej (Grundfreibetrag). Dochody za granicą musi potwierdzić tamtejszy urząd skarbowy (§ 1 Abs. 3 EStG). Bez wniosku zwykle zostajesz w klasie I."
    ]
   },
   "ro": {
@@ -3587,7 +3713,9 @@
     "Ce clasă de impozitare primim după căsătorie?",
     "De regulă, amândoi primiți automat clasa IV (§ 39e Abs. 3 EStG) – nu trebuie să faceți nimic. Dacă doriți III/V sau metoda factorului, depuneți cererea la Finanzamt. Soții pot schimba clasele de mai multe ori pe an (§ 39 Abs. 6 EStG).",
     "Pot schimba clasa de impozitare online?",
-    "Da, prin ELSTER cu formularul „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern”."
+    "Da, prin ELSTER cu formularul „Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern”.",
+    "Soțul/soția mea locuiește în alt stat UE (de ex. în România) – pot primi clasa de impozitare III?",
+    "Este posibil. Dacă sunteți cetățean al unui stat UE sau SEE și soțul/soția locuiește într-un stat UE sau SEE, puteți cere să fie tratat(ă) fiscal ca și cum ar locui în Germania (§ 1a Abs. 1 Nr. 2 EStG). Condiție: cel puțin 90% din veniturile voastre comune sunt impozitate în Germania sau restul veniturilor nu depășește dublul plafonului neimpozabil (Grundfreibetrag). Veniturile din străinătate trebuie confirmate de autoritatea fiscală de acolo, de ex. ANAF (§ 1 Abs. 3 EStG). Fără această cerere rămâneți de regulă în clasa I."
    ]
   },
   "uk": {
@@ -3601,7 +3729,9 @@
     "Який податковий клас ми отримаємо після одруження?",
     "Як правило, обоє автоматично отримують клас IV (§ 39e Abs. 3 EStG) – нічого робити не потрібно. Якщо хочете III/V або метод коефіцієнта, подайте заяву до Finanzamt. Подружжя може змінювати класи кілька разів на рік (§ 39 Abs. 6 EStG).",
     "Чи можна змінити податковий клас онлайн?",
-    "Так, через ELSTER за формою «Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern»."
+    "Так, через ELSTER за формою «Antrag auf Steuerklassenwechsel bei Ehegatten/Lebenspartnern».",
+    "Мій чоловік/дружина живе в іншій країні ЄС – чи можу я отримати податковий клас III?",
+    "Це можливо. Якщо ви громадянин держави ЄС або ЄЕЗ, а ваш чоловік/дружина живе в державі ЄС або ЄЕЗ, можна подати заяву, щоб його/її оподатковували так, ніби він/вона живе в Німеччині (§ 1a Abs. 1 Nr. 2 EStG). Умова: щонайменше 90% ваших спільних доходів оподатковуються в Німеччині або решта доходів не перевищує подвійного неоподатковуваного мінімуму (Grundfreibetrag). Доходи за кордоном має підтвердити тамтешня податкова (§ 1 Abs. 3 EStG). Без заяви зазвичай лишається клас I. Увага: Україна не є членом ЄС, тож для громадян України це правило не діє."
    ]
   }
  },

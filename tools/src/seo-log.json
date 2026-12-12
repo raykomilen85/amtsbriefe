@@ -255,5 +255,74 @@
    "avg_position": 24.3
   },
   "indexing": "SC Indexierung beantragt 25.11. für die 3 geänderten URLs (alle 'Dizine eklenmesi istendi')."
+ },
+ {
+  "date": "2026-12-12",
+  "query": "jobcenter widerspruch muster / widerspruch beim jobcenter muster",
+  "page": "/vorlage/jobcenter-widerspruch-gegen-einen-bescheid.html",
+  "position": 58.5,
+  "impressions": 2,
+  "top5": [
+   "arbeitsrechte.de",
+   "arbeitslosenselbsthilfe.org",
+   "hartz4kanzlei.de",
+   "neue-grundsicherung-hilfe.de",
+   "jobcenter.guru"
+  ],
+  "top5_source": "Google (Chrome)",
+  "changes": [
+   "Titel (de): Widerspruch beim Jobcenter: Muster & Frist (kostenlos)",
+   "Tipp: Bekanntgabe am 4. Tag nach Aufgabe zur Post (§ 37 Abs. 2 SGB X), Fristende Wochenende/Feiertag -> nächster Werktag (§ 64 Abs. 3 SGG), 13 Sprachen",
+   "FAQ: keine Entscheidung -> Untätigkeitsklage nach 3 Monaten (§ 88 Abs. 2 SGG), 13 Sprachen",
+   "FAQ: Frist unverschuldet versäumt -> Wiedereinsetzung binnen 1 Monat (§ 84 Abs. 2, § 67 SGG), 13 Sprachen"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "query": "schimbare clasa de impozitare germania (Ersatzanfrage, Seite ohne eigene Anfrage in SC)",
+  "page": "/ro/vorlage/finanzamt-steuerklasse-wechseln.html",
+  "position": 7.5,
+  "impressions": 2,
+  "top5": [
+   "steuergo.de",
+   "hr-xp.com",
+   "steuergo.de",
+   "timetax.pl",
+   "intertax24.com"
+  ],
+  "top5_source": "Google (Chrome, hl=ro)",
+  "changes": [
+   "Titel (ro): Schimbarea clasei de impozitare în Germania – cerere model",
+   "FAQ: Ehepartner in anderem EU/EWR-Staat -> Klasse III auf Antrag (§ 1a Abs. 1 Nr. 2 EStG), 90 %/doppelter Grundfreibetrag, Bescheinigung ausländ. Steuerbehörde (§ 1 Abs. 3 EStG), 13 Sprachen"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "query": "ev sahibi wohnungsgeberbestätigung vermiyor (Ersatzanfrage, Seite ohne eigene Anfrage in SC)",
+  "page": "/tr/vorlage/rathaus-vermieter-gibt-keine-wohnungsgeberbestaetigung.html",
+  "position": 25.0,
+  "impressions": 1,
+  "top5": [
+   "reddit.com",
+   "akaltinglobalhukuk.de",
+   "turkiye.de",
+   "reddit.com",
+   "willkommenszentrum.berlin.de"
+  ],
+  "top5_source": "Google (Chrome, hl=tr)",
+  "changes": [
+   "Tipp: Bestätigung binnen 2 Wochen, Papier oder elektronisch an Meldebehörde (§ 19 Abs. 1 BMG), 13 Sprachen",
+   "FAQ: Wer stellt aus (Untermiete/WG: Hauptmieter, Beauftragte, Eigentümername § 19 Abs. 3, Scheinbestätigung verboten § 19 Abs. 6 BMG), 13 Sprachen",
+   "Titel nicht geändert (passt bereits zur Anfrage)"
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "note": "SC 28 Tage: 0 Klicks, 34 Impressionen, Ø Pos. 35,5; Tageswerte 1.–10.12. weiterhin 0 (seit 18.11.). Nur 13 Anfragen. Indexierung: 80 indexiert, 572 nicht (328 'Gefunden – nicht indexiert', 239 'Gecrawlt – nicht indexiert', 3 Alternative mit Canonical, 2 noindex). Manuelle Maßnahmen/Sicherheitsprobleme: keine.",
+  "totals28d": {
+   "clicks": 0,
+   "impressions": 34,
+   "avg_position": 35.5
+  }
  }
 ]

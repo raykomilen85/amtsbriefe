@@ -122,7 +122,7 @@ function render(){
   const rtl=lang==="ar"; document.documentElement.lang=lang; document.documentElement.dir=rtl?"rtl":"ltr";
   $("#h1").textContent=tr("h1"); document.title=tr("h1")+" – amtsbriefe.de"; $("#sub").textContent=tr("sub");
   $("#place").placeholder=tr("place"); $("#q").placeholder=tr("q");
-  $("#note").textContent=tr("note"); $("#foot").innerHTML=tr("foot"); $("#install").textContent=tr("install"); $("#cities").textContent=tr("cities");
+  $("#note").textContent=tr("note"); $("#foot").innerHTML=tr("foot")+' · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a>'; $("#install").textContent=tr("install"); $("#cities").textContent=tr("cities");
   $("#lang").innerHTML=D.langs.map(([k,n])=>`<option value="${k}"${k===lang?" selected":""}>${n}</option>`).join("");
   const r=resolve(placeTxt), st=$("#status");
   if(!r.id){st.className="status";st.textContent=tr("empty")}

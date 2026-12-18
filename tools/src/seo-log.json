@@ -325,5 +325,76 @@
    "avg_position": 35.5
   },
   "indexing": "SC Indexierung beantragt 12.12. (alle 'Dizine eklenmesi istendi'): vorlage/jobcenter-widerspruch-gegen-einen-bescheid, ro/vorlage/finanzamt-steuerklasse-wechseln, tr/vorlage/rathaus-vermieter-gibt-keine-wohnungsgeberbestaetigung – alle drei vorher 'Gecrawlt – zurzeit nicht indexiert'. Sitemap 12.12. erfolgreich gelesen (745 URLs). IndexNow per Push."
+ },
+ {
+  "date": "2026-12-18",
+  "query": "bafög bescheid widerspruch",
+  "page": "/vorlage/bafoeg-amt-widerspruch-gegen-bafoeg-bescheid.html",
+  "position": 46.4,
+  "impressions": 7,
+  "top5": [
+   "bva.bund.de",
+   "bafoeg-rechner.de",
+   "rechtsanwalt24.de",
+   "meinbafoeg.de",
+   "stw-thueringen.de"
+  ],
+  "top5_source": "Google (Chrome)",
+  "changes": [
+   "Titel unverändert (12.12. gesetzt, <14 Tage)",
+   "FAQ: Widerspruch nicht per einfacher E-Mail; Brief im Original, BAföG Digital (BundID + Online-Ausweis) oder zur Niederschrift (§ 70 VwGO; stw-thueringen.de)",
+   "FAQ: fehlende/falsche Rechtsbehelfsbelehrung -> Jahresfrist (§ 58 Abs. 2 VwGO)",
+   "alle 13 Sprachen"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "query": "bafög amt",
+  "page": "/uk/vorlage/bafoeg-amt-bafoeg-antrag-monat-sichern.html",
+  "position": 8.0,
+  "impressions": 1,
+  "top5": [
+   "bafög.de",
+   "luebeck.de",
+   "studentenwerk.sh",
+   "bafög.de",
+   "bafoeg-digital.de"
+  ],
+  "top5_source": "Google (Chrome, hl=uk)",
+  "changes": [
+   "Titel (uk): BAföG-Amt: як подати заяву на BAföG – зразок листа",
+   "FAQ: welches BAföG-Amt ist zuständig (Studierendenwerk am Hochschulort / Kreis-Stadt am Wohnort der Eltern / Auslandsämter; Suche auf bafoeg-digital.de; Quelle bafög.de 'BAföG-Amt finden')",
+   "alle 13 Sprachen"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "query": "630.007 (+ antrag auf zulassung zu einem integrationskurs, 15 Impr./Pos. 81,7)",
+  "page": "/vorlage/bamf-zulassung-zum-integrationskurs.html",
+  "position": 8.0,
+  "impressions": 1,
+  "top5": [
+   "bamf.de",
+   "memmingen.de",
+   "integreat-app.de",
+   "verwaltung.bund.de",
+   "scribd.com"
+  ],
+  "top5_source": "Google (Chrome)",
+  "changes": [
+   "Titel unverändert (<14 Tage)",
+   "FAQ: Unterlagen (Pass/Ausweis/Aufenthaltstitel, ggf. Arbeitsnachweis, Nachreichen über verwaltung.bund.de)",
+   "FAQ: Kursträger mit Vollmacht kann Online-Antrag stellen; Bestätigung der Teilnahmeberechtigung bzw. Ablehnungsbescheid (Quelle verwaltung.bund.de Leistung 99011002007000)",
+   "alle 13 Sprachen"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "note": "SC 28 Tage (19.11.–16.12.): 0 Klicks, 1 Impression (30.11., Pos. 54), sonst täglich 0 seit 18.11. 90 Tage: keine neuen Anfragen seit letztem Lauf. Manuelle Maßnahmen/Sicherheitsprobleme: keine. WebFetch-Freigabe unbeantwortet -> Quellen in Chrome gelesen.",
+  "totals28d": {
+   "clicks": 0,
+   "impressions": 1,
+   "avg_position": 54.0
+  }
  }
 ]

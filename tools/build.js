@@ -101,6 +101,17 @@ const TPL = (() => {
 const relTpl = (lang, key) => !REL_TPL[key] ? "" : `<h2>${esc(REL_H[lang] || REL_H.de)}</h2>
 <ul class="help">${REL_TPL[key].map(id => TPL[id]).map(x => `<li><a href="${lang === "de" ? "" : "/" + lang}/vorlage/${x.slug}.html">${esc(x.o)}: ${esc(x.t[lang] || x.t.de)}</a></li>`).join("")}</ul>
 `;
+// Neue Brief-Seiten (18.12.2026, nur tr/uk/ar vorhanden): interne Links von den passenden Hilfeseiten. Titel = <h1> der Zielseite.
+const REL_NEW = { jcb: ["jobcenter-anhoerung", "jobcenter-einladung-meldetermin", "mitwirkung-unterlagen", "erstattungsbescheid-rueckforderung"],
+  gsg: ["jobcenter-anhoerung", "mitwirkung-unterlagen", "erstattungsbescheid-rueckforderung"], sozial: ["mitwirkung-unterlagen", "erstattungsbescheid-rueckforderung", "kindergeld-familienkasse-brief"],
+  alltag: ["mahnung-inkasso", "mahnbescheid-gericht", "rundfunkbeitrag-befreiung"], familie: ["kindergeld-familienkasse-brief"], auto: ["bussgeldbescheid"], aufenthalt: ["fiktionsbescheinigung"] };
+const REL_NEW_H = { tr: "Bu konudaki mektuplar: ne yapmalıyım?", uk: "Листи на цю тему: що робити?", ar: "رسائل حول هذا الموضوع: ماذا أفعل؟" };
+const relNew = (lang, key) => {
+  const items = (REL_NEW[key] || []).map(s => { const f = path.join(__dirname, "..", lang, s + ".html");
+    if (!fs.existsSync(f)) return ""; const h = (fs.readFileSync(f, "utf8").match(/<h1>([^<]*)<\/h1>/) || [])[1];
+    return h ? `<li><a href="/${lang}/${s}.html">${h}</a></li>` : ""; }).join("");
+  return items && REL_NEW_H[lang] ? `<h2>${esc(REL_NEW_H[lang])}</h2>\n<ul class="help">${items}</ul>\n` : "";
+};
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const url = (lang, key) => `${SITE}/${lang === "de" ? "" : lang + "/"}${PAGES[key]}.html`;
 const rel = (from, lang, key) => (from === "de" ? "" : "../") + (lang === "de" ? "" : lang + "/") + PAGES[key] + ".html";
@@ -203,7 +214,7 @@ ${p.contacts ? `<h2>${esc(p.contactsTitle)}</h2>
 ${letters ? `<h2>${esc(u.letters)}</h2>
 <p class="note">${esc(u.lettersNote)}</p>
 ${letters}` : ""}
-${relTpl(lang, key)}${key === "sozial" || key === "alltag" || key === "familie" || key === "auto" || key === "integ" || key === "gsg" || key === "wegzug" || key === "jcb" || key === "kk" ? "" : `<h2>${esc(u.help)}</h2>
+${relNew(lang, key)}${relTpl(lang, key)}${key === "sozial" || key === "alltag" || key === "familie" || key === "auto" || key === "integ" || key === "gsg" || key === "wegzug" || key === "jcb" || key === "kk" ? "" : `<h2>${esc(u.help)}</h2>
 <ul class="help">${HELP.map(([n, h]) => `<li><a href="${h}" rel="noopener" target="_blank">${esc(n)} ↗</a></li>`).join("")}</ul>`}
 <p class="other"><strong>${esc(u.other)}:</strong> ${others.map(o => `<a href="${rel(lang, lang, o)}">${esc(t[o].h1)}</a>`).join(" · ")} · <a href="${root(lang)}">${esc(u.home)}</a></p>
 <p class="src"><strong>${esc(u.sources)}:</strong> ${SOURCES[key].map(([n, h]) => `<a href="https://www.gesetze-im-internet.de/${h}" rel="noopener" target="_blank">${n}</a>`).join("")}<br>${esc(u.stand)}: ${STAND_BY[key] || STAND}</p>

@@ -3,7 +3,7 @@ pl: {
   ui: { blank: "Pusty wzór", example: "Wypełniony przykład", copy: "Kopiuj tekst", copied: "Skopiowano ✓", print: "Drukuj", fill: "Pola do wypełnienia", purpose: "Do czego?", letters: "Wzory pism", lettersNote: "Pisma do niemieckich urzędów pisze się zawsze po niemiecku. Zastąp żółte pola swoimi danymi. Zachowaj kopię i dowód wysłania (list polecony, raport faksu lub e-mail).", help: "Bezpłatna pomoc", sources: "Podstawa prawna", stand: "Stan na", disclaimer: "Informacje ogólne, nie porada prawna. Niech poradnia lub adwokat sprawdzi Twoją sprawę.", home: "Wszystkie wzory pism", other: "Zobacz też", deadlines: "Terminy w skrócie" },
   aufenthalt: {
     title: "Kończy się zezwolenie na pobyt lub wiza – co robić? Przedłużenie, Fiktionsbescheinigung, sprzeciw",
-    desc: "Kończy się Twoje zezwolenie na pobyt lub wiza w Niemczech? Krok po kroku: wniosek na czas, Fiktionsbescheinigung, wysłuchanie, odmowa. Bezpłatne wzory pism w 13 językach.",
+    desc: "Kończy się Twoje zezwolenie na pobyt lub wiza w Niemczech? Krok po kroku: wniosek na czas, Fiktionsbescheinigung, wysłuchanie, odmowa. Bezpłatne wzory pism w 12 językach.",
     h1: "Kończy się zezwolenie na pobyt lub wiza – co robić?",
     intro: "Najważniejsze: złóż wniosek o przedłużenie przed upływem zezwolenia – nawet jeśli nie dostaniesz terminu. Wtedy zezwolenie obowiązuje do decyzji urzędu.",
     steps: [
@@ -33,7 +33,7 @@ pl: {
   },
   abschiebung: {
     title: "Grozi deportacja (Abschiebung) – co robić? Terminy, Duldung, komisja, bezpłatna pomoc",
-    desc: "Dostałeś wezwanie do wyjazdu lub groźbę deportacji z Niemiec? Terminy, pilne kroki, Duldung, zaświadczenie lekarskie, komisja ds. trudnych przypadków. Wzory w 13 językach.",
+    desc: "Dostałeś wezwanie do wyjazdu lub groźbę deportacji z Niemiec? Terminy, pilne kroki, Duldung, zaświadczenie lekarskie, komisja ds. trudnych przypadków. Wzory w 12 językach.",
     h1: "Grozi deportacja – co jest teraz ważne",
     intro: "Działaj od razu. Terminy są krótkie, a po upływie terminu wyjazdu data deportacji nie jest ogłaszana (§ 59 ust. 1 AufenthG). Jeszcze dziś idź do bezpłatnej poradni.",
     steps: [

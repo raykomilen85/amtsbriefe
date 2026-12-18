@@ -1,5 +1,5 @@
 const NAVL = require("./navlinks.js");
-// "Ihre Rechte" page (10 cards) in 13 languages (content: src/rechte/<lang>.json). Called from build.js.
+// "Ihre Rechte" page (10 cards) in 12 languages (content: src/rechte/<lang>.json). Called from build.js.
 const fs = require("fs");
 const path = require("path");
 module.exports = function ({ CSS, LOGO, LANGS, SITE, VORL, ABOUT_NAV, esc, root, out }) {

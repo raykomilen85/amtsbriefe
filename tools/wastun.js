@@ -1,5 +1,5 @@
 const NAVL = require("./navlinks.js");
-// "Was tun?" rule-based wizard in 13 languages (content: src/wastun/<lang>.json). Called from build.js.
+// "Was tun?" rule-based wizard in 12 languages (content: src/wastun/<lang>.json). Called from build.js.
 const fs = require("fs");
 const path = require("path");
 module.exports = function ({ CSS, LOGO, LANGS, SITE, VORL, ABOUT_NAV, esc, root, out }) {

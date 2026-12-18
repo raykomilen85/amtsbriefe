@@ -1,5 +1,5 @@
 const NAVL = require("./navlinks.js");
-// "Über uns" page in 13 languages (content: src/about/<lang>.json). Called from build.js.
+// "Über uns" page in 12 languages (content: src/about/<lang>.json). Called from build.js.
 const fs = require("fs");
 const path = require("path");
 module.exports = function ({ CSS, LOGO, LANGS, SITE, VORL, esc, root, out }) {

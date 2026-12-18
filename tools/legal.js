@@ -1,7 +1,7 @@
-// Builds impressum.html and datenschutz.html in 13 languages from tools/src/legal/<lang>.json.
+// Builds impressum.html and datenschutz.html in 12 languages from tools/src/legal/<lang>.json.
 // German is the legally binding version; the others are shown with a note. Usage: node tools/legal.js
 const fs = require("fs"), path = require("path");
-const LANGS = [["de","Deutsch"],["tr","Türkçe"],["bg","Български"],["ar","العربية"],["uk","Українська"],["pl","Polski"],["en","English"],["el","Ελληνικά"],["fr","Français"],["nl","Nederlands"],["ro","Română"],["es","Español"],["ku","Kurdî"]];
+const LANGS = [["de","Deutsch"],["tr","Türkçe"],["bg","Български"],["ar","العربية"],["uk","Українська"],["pl","Polski"],["en","English"],["el","Ελληνικά"],["fr","Français"],["nl","Nederlands"],["ro","Română"],["es","Español"]];
 const V = { ADDR: "Milen Yakimov<br>Cleverhoferweg 154<br>23611 Bad Schwartau<br>Deutschland", MAIL: "raykomilen85@gmail.com",
   GH: "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement", GC: "https://www.goatcounter.com/help/privacy" };
 const D = {}; for (const [l] of LANGS) D[l] = JSON.parse(fs.readFileSync(path.join(__dirname, "src/legal", l + ".json"), "utf8"));

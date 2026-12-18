@@ -1,5 +1,5 @@
 const NAVL = require("./navlinks.js");
-// "Die ersten 30 Tage" checklist page in 13 languages (content: src/f30/<lang>.json). Called from build.js.
+// "Die ersten 30 Tage" checklist page in 12 languages (content: src/f30/<lang>.json). Called from build.js.
 const fs = require("fs");
 const path = require("path");
 module.exports = function ({ CSS, LOGO, LANGS, SITE, VORL, ABOUT_NAV, esc, root, out }) {

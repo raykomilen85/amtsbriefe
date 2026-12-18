@@ -1,5 +1,5 @@
 const NAVL = require("./navlinks.js");
-// Builds the static help pages (Aufenthalt, Abschiebung, Sozialleistungen, Alltag, Familie & Schule, Auto/Gewerbe/Gesundheit) in 13 languages.
+// Builds the static help pages (Aufenthalt, Abschiebung, Sozialleistungen, Alltag, Familie & Schule, Auto/Gewerbe/Gesundheit) in 12 languages.
 // Usage: node build.js  -> writes into ./out
 const fs = require("fs");
 const path = require("path");
@@ -11,6 +11,7 @@ for (const l of Object.keys(SZ)) C[l].sozial = SZ[l].sozial;
 const AL = require("./src/content-alltag");
 for (const l of Object.keys(AL)) C[l].alltag = AL[l].alltag;
 Object.assign(C, require("./src/content-neu.json")); // el, fr, nl, ro, es
+delete C.ku; // Kurdisch am 18.12.2026 entfernt
 // "Familie & Schule" page: one JSON per language in src/familie/; contact URLs are language-independent.
 // Facts checked 05.11.2026: gesetze-im-internet.de (PStG §§ 18-20, 59, 62; SGB VIII §§ 8, 17, 18, 24, 59; BGB §§ 1712, 1713),
 // familienportal.de (Beistandschaft kostenlos; Kita-Suche; Anmeldung Standesamt), bra.nrw.de (§ 43 SchulG NRW).
@@ -60,7 +61,7 @@ const SITE = "https://amtsbriefe.de";
 // auf gesetze-im-internet.de geprüft: Aussagen weiterhin zutreffend. Übrige Seiten zuletzt geprüft am 12.11.2026.
 const STAND_BY = { jcb: "22.11.2026", kk: "12.12.2026", wegzug: "19.11.2026", gsg: "19.11.2026", aufenthalt: "16.11.2026", abschiebung: "25.11.2026", sozial: "16.11.2026", integ: "22.11.2026" };
 const STAND = "12.11.2026";
-const LANGS = [["de","Deutsch"],["tr","Türkçe"],["bg","Български"],["ar","العربية"],["uk","Українська"],["pl","Polski"],["en","English"],["el","Ελληνικά"],["fr","Français"],["nl","Nederlands"],["ro","Română"],["es","Español"],["ku","Kurdî"]];
+const LANGS = [["de","Deutsch"],["tr","Türkçe"],["bg","Български"],["ar","العربية"],["uk","Українська"],["pl","Polski"],["en","English"],["el","Ελληνικά"],["fr","Français"],["nl","Nederlands"],["ro","Română"],["es","Español"]];
 const STEP = { de: "Schritt für Schritt", tr: "Adım adım", bg: "Стъпка по стъпка", ar: "خطوة بخطوة", uk: "Крок за кроком", pl: "Krok po kroku", en: "Step by step", el: "Βήμα προς βήμα", fr: "Étape par étape", nl: "Stap voor stap", ro: "Pas cu pas", es: "Paso a paso", ku: "Gav bi gav" };
 const PAGES = { aufenthalt: "aufenthalt-laeuft-ab", abschiebung: "abschiebung-hilfe", sozial: "sozialleistungen-antrag", alltag: "alltag-briefvorlagen", familie: "familie-schule", auto: "auto-gewerbe-gesundheit", stelle: "zustaendige-stelle", integ: "integrationskurs", gsg: "grundsicherungsgeld", wegzug: "wegzug-ausland", jcb: "jobcenter-briefe", kk: "krankenkasse" };
 // "Zuständige Stelle finden" (tools/stelle.js) has its own template; here only its h1 is needed for the cross links.
@@ -190,7 +191,7 @@ function page(lang, key) {
 <link rel="canonical" href="${url(lang, key)}">
 ${alts}
 <meta property="og:type" content="article"><meta property="og:title" content="${esc(p.h1)}"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${url(lang, key)}"><meta property="og:site_name" content="Amtsbriefe">
-<meta property="og:image" content="https://amtsbriefe.de/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="amtsbriefe.de – Briefe an deutsche Ämter, kostenlos, in 13 Sprachen erklärt"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://amtsbriefe.de/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="amtsbriefe.de – Briefe an deutsche Ämter, kostenlos, in 12 Sprachen erklärt"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F4E8C">
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"'))}">
 <style>${CSS}</style>

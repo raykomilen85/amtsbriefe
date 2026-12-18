@@ -1,5 +1,5 @@
 const NAVL = require("./navlinks.js");
-// "Was ändert sich 2027?" page (10 cards with status) in 13 languages (content: src/a2027/<lang>.json). Called from build.js.
+// "Was ändert sich 2027?" page (10 cards with status) in 12 languages (content: src/a2027/<lang>.json). Called from build.js.
 // Geprüft 13.12.2026: MiLoV5 § 1; Bundesregierung (Minijob 633 €, Einkommensteuerreform 2027 – Kindergeld 267 € geplant, Kindergeld ohne Antrag,
 // Führerschein-Umtausch 2002–2004 bis 19.01.2027); § 10, § 175 Abs. 4 SGB V; BMG Zusatzbeitrag 2027 2,9 %; StMB Bayern/VMK 30.09.2026 (Deutschlandticket 66,80 €);
 // Tarifbestimmungen Deutschlandticket (Kündigung bis 10. zum Monatsende); DHL Group 20.10.2026 (Standardbrief 1,15 €, Vorbehalt BNetzA).

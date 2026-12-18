@@ -86,6 +86,10 @@ nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
 .tags span{font-size:13px;padding:2px 9px;border-radius:999px;background:light-dark(#f2ebe4,#2f2420)}
 .tags .free{background:#1f7a4a;color:#fff}
+.tags .shut{background:#b3261e;color:#fff}
+.card .note{color:var(--ink);font-size:14px;background:light-dark(#f6efe7,#2a201c);border-radius:8px;padding:6px 9px}
+.links{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.links a{min-height:32px;display:inline-flex;align-items:center}
 .empty{grid-column:1/-1;text-align:center;color:var(--soft);padding:30px}
 [hidden]{display:none!important}
 .live{display:inline-block;margin:0 0 14px;padding:8px 14px;border-radius:10px;background:light-dark(#e3f0f8,#12324a);color:var(--ink);font-weight:600}
@@ -146,58 +150,70 @@ const T={
   todayH:"Bugün ne yapsam?",todayL:"Havayı seç, sana uygun öneriler gelsin.",weather:"Hava nasıl?",filter:"Filtreler",surprise:"Sürpriz yap",count:n=>n+" öneri",empty:"Bu seçimle öneri yok. Bir filtreyi kaldırın.",pickT:"Bugünün önerisi",
   newH:"Lübeck'e yeni mi geldin?",newL:"İlk resmi adımlar sırasıyla.",ctaH:"Resmi bir mektup mu geldi?",ctaL:"amtsbriefe.de: ücretsiz açıklama, şablon ve Termin rehberi, 13 dilde.",
   infoH:"Pratik bilgiler",infoL:"Herkesin işine yarayacak kısa bilgiler.",
-  note:"Demo: Saatler, fiyatlar ve kurallar değişebilir; gitmeden önce resmi siteden kontrol edin.",
+  note:"Fiyat ve saatler Aralık 2026 itibarıyla kontrol edildi; değişebilir, gitmeden önce resmi siteye bakın.",
   w:{sun:"Güneşli",cloud:"Bulutlu",rain:"Yağmurlu",cold:"Soğuk"},f:{free:"Ücretsiz",kids:"Çocuklu",trave:"Sadece Travemünde"},
-  tag:{in:"Kapalı alan",out:"Açık hava",free:"Ücretsiz",kids:"Çocuklara uygun",season:"Mevsimlik"}},
+  tag:{in:"Kapalı alan",out:"Açık hava",free:"Ücretsiz",kids:"Çocuklara uygun",season:"Mevsimlik",map:"Harita",site:"Resmi site",shut:"Bugün kapalı"}},
  de:{sub:"Eine App für alle, die in Lübeck leben oder zu Besuch sind.",tabs:{bugun:"Was mache ich heute?",yeni:"Neu hier",pratik:"Praktisches"},
   todayH:"Was mache ich heute?",todayL:"Wetter wählen und passende Ideen bekommen.",weather:"Wie ist das Wetter?",filter:"Filter",surprise:"Überrasch mich",count:n=>n+" Ideen",empty:"Keine Ideen mit dieser Auswahl. Einen Filter entfernen.",pickT:"Idee für heute",
   newH:"Neu in Lübeck?",newL:"Die ersten Behördenschritte der Reihe nach.",ctaH:"Ein Behördenbrief ist gekommen?",ctaL:"amtsbriefe.de: kostenlose Erklärungen, Vorlagen und Termin-Wegweiser in 13 Sprachen.",
   infoH:"Praktisches",infoL:"Kurze Infos, die jeder brauchen kann.",
-  note:"Demo: Zeiten, Preise und Regeln können sich ändern; bitte vorher auf der offiziellen Seite prüfen.",
+  note:"Preise und Zeiten geprüft im Dezember 2026; Änderungen möglich, bitte vorher die offizielle Seite prüfen.",
   w:{sun:"Sonnig",cloud:"Bewölkt",rain:"Regen",cold:"Kalt"},f:{free:"Kostenlos",kids:"Mit Kindern",trave:"Nur Travemünde"},
-  tag:{in:"Drinnen",out:"Draußen",free:"Kostenlos",kids:"Kinderfreundlich",season:"Saisonal"}},
+  tag:{in:"Drinnen",out:"Draußen",free:"Kostenlos",kids:"Kinderfreundlich",season:"Saisonal",map:"Karte",site:"Offizielle Seite",shut:"Heute geschlossen"}},
  en:{sub:"One app for people who live in Lübeck and those visiting.",tabs:{bugun:"What to do today?",yeni:"New here",pratik:"Practical info"},
   todayH:"What should I do today?",todayL:"Pick the weather and get matching ideas.",weather:"What's the weather?",filter:"Filters",surprise:"Surprise me",count:n=>n+" ideas",empty:"No ideas for this choice. Remove a filter.",pickT:"Today's pick",
   newH:"New in Lübeck?",newL:"The first official steps, in order.",ctaH:"Got an official letter?",ctaL:"amtsbriefe.de: free explanations, templates and an appointment guide in 13 languages.",
   infoH:"Practical info",infoL:"Short info that's useful for everyone.",
-  note:"Demo: Hours, prices and rules can change; check the official site before you go.",
+  note:"Prices and hours checked December 2026; they can change, check the official site before you go.",
   w:{sun:"Sunny",cloud:"Cloudy",rain:"Rainy",cold:"Cold"},f:{free:"Free",kids:"With kids",trave:"Travemünde only"},
-  tag:{in:"Indoors",out:"Outdoors",free:"Free",kids:"Kid-friendly",season:"Seasonal"}}};
+  tag:{in:"Indoors",out:"Outdoors",free:"Free",kids:"Kid-friendly",season:"Seasonal",map:"Map",site:"Official site",shut:"Closed today"}}};
 
+// w: uygun hava · m: aylar · d: [başlangıç,bitiş] "AA-GG" · c: kapalı günler (0=Pazar,1=Pzt) · u: resmi site · i: doğrulanmış kısa not
 const A=[
- {n:"Europäisches Hansemuseum",io:"in",w:"rain cold cloud",k:1,tr:"Hansa Birliği'nin hikâyesi, sahnelenmiş odalarla.",de:"Die Geschichte der Hanse in inszenierten Räumen.",en:"The story of the Hanseatic League in staged rooms."},
- {n:"Holstentor",io:"in",w:"rain cold cloud sun",k:1,tr:"Şehrin simgesi; içinde küçük bir şehir müzesi var.",de:"Das Wahrzeichen der Stadt mit kleinem Museum.",en:"The city's landmark gate with a small museum."},
- {n:"St. Marien",io:"in",w:"rain cold cloud",tr:"Dev tuğla gotik kilise; kırık çanlar ve şeytan heykeli.",de:"Backsteingotik mit zerbrochenen Glocken und Teufelsfigur.",en:"Brick Gothic church with the broken bells and devil statue."},
- {n:"Niederegger Café",io:"in",w:"rain cold cloud",k:1,tr:"Lübeck marzipanı ve kahve molası.",de:"Marzipan und Kaffee im Stammhaus.",en:"Lübeck marzipan and a coffee break."},
- {n:"Gänge und Höfe",io:"out",w:"sun cloud",f:1,tr:"Eski şehirdeki gizli dar geçitleri ve avluları gez.",de:"Versteckte Gänge und Höfe der Altstadt entdecken.",en:"Explore the hidden lanes and courtyards of the old town."},
- {n:"Willy-Brandt-Haus",io:"in",w:"rain cold cloud",f:1,tr:"Willy Brandt'ın hayatı üzerine sergi.",de:"Ausstellung über das Leben von Willy Brandt.",en:"Exhibition on Willy Brandt's life."},
- {n:"Günter Grass-Haus",io:"in",w:"rain cold cloud",tr:"Yazar ve ressam Günter Grass'ın eserleri.",de:"Werke des Autors und Künstlers Günter Grass.",en:"Works by the writer and artist Günter Grass."},
- {n:"Stadtbibliothek Lübeck",io:"in",w:"rain cold",f:1,k:1,tr:"Sıcak bir yer, çocuk bölümü ve okuma köşeleri.",de:"Warm, mit Kinderbereich und Leseecken.",en:"Warm, with a children's area and reading corners."},
- {n:"Obertrave & Salzspeicher",io:"out",w:"sun cloud",f:1,k:1,tr:"Nehir kenarında yürüyüş ve fotoğraf için ideal.",de:"Spaziergang am Wasser, perfekt für Fotos.",en:"Riverside walk, great for photos."},
- {n:"Wallanlagen",io:"out",w:"sun cloud cold",f:1,k:1,tr:"Eski surların yerindeki yeşil yürüyüş yolu.",de:"Grüner Spazierweg auf den alten Wällen.",en:"Green walk along the old city ramparts."},
- {n:"Drägerpark",io:"out",w:"sun cloud",f:1,k:1,tr:"Oyun parkı ve çimenler, çocuklarla rahat.",de:"Spielplatz und Wiesen, entspannt mit Kindern.",en:"Playground and lawns, easy with kids."},
- {n:"Wakenitz",io:"out",w:"sun",k:1,m:[5,6,7,8,9],tr:"\"Kuzeyin Amazonu\": tekne turu veya kano.",de:"\"Amazonas des Nordens\": Bootstour oder Kanu.",en:"\"Amazon of the North\": boat tour or canoe."},
- {n:"Travemünde Strand",io:"out",t:1,w:"sun cloud cold",f:1,k:1,tr:"Baltık plajı ve uzun sahil yürüyüşü.",de:"Ostseestrand und lange Promenade.",en:"Baltic beach and long promenade."},
- {n:"Priwall Fähre",io:"out",t:1,w:"sun cloud",k:1,tr:"Kısa feribotla Priwall'a geç, sakin plaj.",de:"Mit der Fähre zum ruhigen Priwall-Strand.",en:"Short ferry to the quiet Priwall beach."},
- {n:"Viermastbark Passat",io:"in",t:1,w:"sun cloud",k:1,m:[4,5,6,7,8,9,10],tr:"Tarihi dört direkli yelkenli gemi müzesi.",de:"Historische Viermastbark als Museumsschiff.",en:"Historic four-masted sailing ship museum."},
- {n:"Skandinavienkai",io:"out",t:1,w:"sun cloud cold",f:1,k:1,tr:"Büyük feribotların giriş çıkışını izle.",de:"Große Fähren beim Ein- und Auslaufen beobachten.",en:"Watch the big ferries come and go."},
- {n:"Weihnachtsmarkt",io:"out",w:"cold cloud sun",f:1,k:1,m:[11,12],tr:"Noel pazarı: ışıklar, tezgâhlar, sıcak içecekler.",de:"Lichter, Buden und heiße Getränke.",en:"Lights, stalls and hot drinks."},
- {n:"Schiffergesellschaft",io:"in",w:"rain cold cloud",tr:"Tarihi denizci evinde akşam yemeği.",de:"Abendessen im historischen Haus der Schiffer.",en:"Dinner in the historic sailors' guild house."}
+ {n:"Europäisches Hansemuseum",q:"Europäisches Hansemuseum Lübeck",io:"in",w:"rain cold cloud",k:1,tr:"Hansa Birliği'nin hikâyesi, sahnelenmiş odalarla.",de:"Die Geschichte der Hanse in inszenierten Räumen.",en:"The story of the Hanseatic League in staged rooms."},
+ {n:"Holstentor",q:"Holstentor Lübeck",io:"in",w:"rain cold cloud sun",k:1,tr:"Şehrin simgesi; içinde küçük bir şehir müzesi var.",de:"Das Wahrzeichen der Stadt mit kleinem Museum.",en:"The city's landmark gate with a small museum."},
+ {n:"St. Marien",q:"St. Marien Lübeck",io:"in",w:"rain cold cloud",u:"https://st-marien-luebeck.de/en/visit",tr:"Dev tuğla gotik kilise; kırık çanlar ve şeytan heykeli.",de:"Backsteingotik mit zerbrochenen Glocken und Teufelsfigur.",en:"Brick Gothic church with the broken bells and devil statue.",
+  i:{tr:"Giriş yaklaşık 5 € (\"Marientaler\").",de:"Eintritt ca. 5 € (\"Marientaler\").",en:"Entry about €5 (\"Marientaler\")."}},
+ {n:"Niederegger Café",q:"Niederegger Café Breite Straße Lübeck",io:"in",w:"rain cold cloud",k:1,tr:"Lübeck marzipanı ve kahve molası.",de:"Marzipan und Kaffee im Stammhaus.",en:"Lübeck marzipan and a coffee break."},
+ {n:"Gänge und Höfe",q:"Gänge und Höfe Lübeck Altstadt",io:"out",w:"sun cloud",f:1,tr:"Eski şehirdeki gizli dar geçitleri ve avluları gez.",de:"Versteckte Gänge und Höfe der Altstadt entdecken.",en:"Explore the hidden lanes and courtyards of the old town."},
+ {n:"Willy-Brandt-Haus",q:"Willy-Brandt-Haus Königstraße 21 Lübeck",io:"in",w:"rain cold cloud",f:1,u:"https://willy-brandt.de/en/exhibitions/exhibitions/haus-lubeck/",tr:"Willy Brandt'ın hayatı üzerine sergi.",de:"Ausstellung über das Leben von Willy Brandt.",en:"Exhibition on Willy Brandt's life.",
+  i:{tr:"Giriş ücretsiz. Königstraße 21.",de:"Eintritt frei. Königstraße 21.",en:"Free entry. Königstraße 21."}},
+ {n:"Günter Grass-Haus",q:"Günter Grass-Haus Lübeck",io:"in",w:"rain cold cloud",tr:"Yazar ve ressam Günter Grass'ın eserleri; heykel bahçesi.",de:"Werke von Günter Grass, mit Skulpturengarten.",en:"Works by Günter Grass, with a sculpture garden."},
+ {n:"Museum für Natur und Umwelt",q:"Museum für Natur und Umwelt Musterbahn 8 Lübeck",io:"in",w:"rain cold cloud",k:1,c:[1],tr:"Hayvanlar, dinozor iskeletleri, doğa: çocuklar için ideal.",de:"Tiere, Fossilien und Natur – ideal für Kinder.",en:"Animals, fossils and nature – great for kids.",
+  i:{tr:"Yetişkin 6 €, çocuk 2 €, 6 yaş altı ücretsiz. Pazartesi kapalı.",de:"Erwachsene 6 €, Kinder 2 €, unter 6 frei. Montags geschlossen.",en:"Adults €6, children €2, under 6 free. Closed Mondays."}},
+ {n:"Stadtbibliothek Lübeck",q:"Stadtbibliothek Lübeck Hundestraße",io:"in",w:"rain cold",f:1,k:1,tr:"Sıcak bir yer, çocuk bölümü ve okuma köşeleri.",de:"Warm, mit Kinderbereich und Leseecken.",en:"Warm, with a children's area and reading corners."},
+ {n:"Obertrave & Salzspeicher",q:"Salzspeicher Lübeck",io:"out",w:"sun cloud",f:1,k:1,tr:"Nehir kenarında yürüyüş ve fotoğraf için ideal.",de:"Spaziergang am Wasser, perfekt für Fotos.",en:"Riverside walk, great for photos."},
+ {n:"Wallanlagen",q:"Wallanlagen Lübeck",io:"out",w:"sun cloud cold",f:1,k:1,tr:"Eski surların yerindeki yeşil yürüyüş yolu.",de:"Grüner Spazierweg auf den alten Wällen.",en:"Green walk along the old city ramparts."},
+ {n:"Drägerpark",q:"Drägerpark Lübeck",io:"out",w:"sun cloud",f:1,k:1,tr:"Oyun parkı ve çimenler, çocuklarla rahat.",de:"Spielplatz und Wiesen, entspannt mit Kindern.",en:"Playground and lawns, easy with kids."},
+ {n:"Trave-Rundfahrt (Quandt-Linie)",q:"Quandt-Linie Holstentor Terrassen Lübeck",io:"out",w:"sun cloud",k:1,u:"https://www.quandt-linie.de",tr:"Eski şehrin etrafında yaklaşık 1 saatlik tekne turu.",de:"Rund 1 Stunde mit dem Schiff um die Altstadtinsel.",en:"About 1 hour by boat around the old town island.",
+  i:{tr:"Yetişkin 17 €. 15 Mayıs–15 Eylül her yarım saatte; kışın telefonla sorun.",de:"Erwachsene 17 €. 15.5.–15.9. halbstündlich; sonst telefonisch erfragen.",en:"Adults €17. Every 30 min 15 May–15 Sep; otherwise call ahead."}},
+ {n:"Wakenitz",q:"Wakenitz Schifffahrt Quandt Moltkebrücke Lübeck",io:"out",w:"sun",k:1,m:[5,6,7,8,9],u:"https://wakenitzfahrt.de/en/home-en/",tr:"\"Kuzeyin Amazonu\": tekne turu veya kano.",de:"\"Amazonas des Nordens\": Bootstour oder Kanu.",en:"\"Amazon of the North\": boat tour or canoe.",
+  i:{tr:"Tekne seferleri pazartesi yok.",de:"Montags keine Schiffsfahrten.",en:"No boat trips on Mondays."}},
+ {n:"Travemünde Strand",q:"Travemünde Strand",io:"out",t:1,w:"sun cloud cold",f:1,k:1,tr:"Baltık plajı ve uzun sahil yürüyüşü.",de:"Ostseestrand und lange Promenade.",en:"Baltic beach and long promenade."},
+ {n:"Priwall Fähre",q:"Priwallfähre Travemünde",io:"out",t:1,w:"sun cloud",k:1,u:"https://www.swhl.de/en/mobil/abos-und-tickets/tickets/faehre/mehrfahrtenkarte",tr:"Kısa feribotla Priwall'a geç, sakin plaj.",de:"Mit der Fähre zum ruhigen Priwall-Strand.",en:"Short ferry to the quiet Priwall beach."},
+ {n:"Ostseestation Travemünde",q:"Ostseestation Travemünde Priwallpromenade 29",io:"in",t:1,w:"rain cold cloud",k:1,c:[1],u:"https://www.ostseestation-travemuende.de",tr:"Baltık balıkları akvaryumu; deniz biyologları anlatıyor.",de:"Aquarium mit Ostseefischen, Meeresbiologen erklären.",en:"Baltic fish aquarium, explained by marine biologists.",
+  i:{tr:"Yetişkin 8 €, çocuk 5 €. Pazartesi kapalı; 19–24 Aralık 2026 tatil.",de:"Erwachsene 8 €, Kinder 5 €. Montags zu; 19.–24.12.2026 Betriebsferien.",en:"Adults €8, children €5. Closed Mondays; holiday 19–24 Dec 2026."}},
+ {n:"Viermastbark Passat",q:"Viermastbark Passat Travemünde",io:"in",t:1,w:"sun cloud",k:1,m:[3,4,5,6,7,8,9,10],u:"https://www.luebeck.de/passat",tr:"Tarihi dört direkli yelkenli gemi müzesi.",de:"Historische Viermastbark als Museumsschiff.",en:"Historic four-masted sailing ship museum.",
+  i:{tr:"2027 sezonu: 20 Mart–31 Ekim, her gün.",de:"Saison 2027: 20. März–31. Oktober, täglich.",en:"2027 season: 20 March–31 October, daily."}},
+ {n:"Skandinavienkai",q:"Skandinavienkai Travemünde",io:"out",t:1,w:"sun cloud cold",f:1,k:1,tr:"Büyük feribotların giriş çıkışını izle.",de:"Große Fähren beim Ein- und Auslaufen beobachten.",en:"Watch the big ferries come and go."},
+ {n:"Weihnachtsmarkt",q:"Lübecker Weihnachtsmarkt Rathaus",io:"out",w:"cold cloud sun",f:1,k:1,d:["11-23","12-30"],u:"https://luebeck-weihnachtsmarkt.de",tr:"Noel pazarları: ışıklar, tezgâhlar, sıcak içecekler.",de:"Lichter, Buden und heiße Getränke.",en:"Lights, stalls and hot drinks.",
+  i:{tr:"23 Kasım–30 Aralık 2026; 24–25 Aralık kapalı.",de:"23.11.–30.12.2026; 24./25.12. geschlossen.",en:"23 Nov–30 Dec 2026; closed 24–25 Dec."}},
+ {n:"Schiffergesellschaft",q:"Schiffergesellschaft Lübeck Breite Straße",io:"in",w:"rain cold cloud",tr:"Tarihi denizci evinde akşam yemeği.",de:"Abendessen im historischen Haus der Schiffer.",en:"Dinner in the historic sailors' guild house."}
 ];
 
 const STEPS=[
- {tr:["Adres kaydı (Anmeldung)","Taşındıktan sonra 2 hafta içinde Bürgeramt'ta adresini kaydettir. Online randevu al."],de:["Anmeldung","Innerhalb von 2 Wochen nach dem Umzug beim Bürgeramt anmelden. Termin online buchen."],en:["Register your address","Register at the Bürgeramt within 2 weeks of moving in. Book an appointment online."]},
+ {tr:["Adres kaydı (Anmeldung)","Taşındıktan sonra 2 hafta içinde Bürgeramt'ta kaydol. Geç kalana 1.000 €'ya kadar ceza kesilebilir. Kayıt ücretsiz."],de:["Anmeldung","Innerhalb von 2 Wochen nach Einzug beim Bürgeramt anmelden. Bei Verspätung droht ein Bußgeld bis 1.000 €. Die Anmeldung ist kostenlos."],en:["Register your address","Register at the Bürgeramt within 2 weeks of moving in. Late registration can be fined up to €1,000. It's free."]},
  {tr:["Vergi numarası (Steuer-ID)","Kayıttan sonra genelde postayla kendiliğinden gelir; mektubu sakla."],de:["Steuer-ID","Kommt nach der Anmeldung meist automatisch per Post; Brief aufbewahren."],en:["Tax ID (Steuer-ID)","Usually arrives by post after registering; keep the letter."]},
- {tr:["Banka hesabı","Herkesin temel hesap (Basiskonto) açtırma hakkı var."],de:["Bankkonto","Jeder hat das Recht auf ein Basiskonto."],en:["Bank account","Everyone has the right to a basic account (Basiskonto)."]},
+ {tr:["Banka hesabı","Herkesin temel hesap (Basiskonto) hakkı var; mülteciler ve sığınmacılar dahil. Banka reddederse yazılı vermek zorunda."],de:["Bankkonto","Jeder hat Anspruch auf ein Basiskonto, auch Geflüchtete und Asylsuchende. Eine Ablehnung muss die Bank schriftlich erklären."],en:["Bank account","Everyone has the right to a basic account (Basiskonto), including refugees and asylum seekers. A bank must refuse in writing."]},
  {tr:["Sağlık sigortası","Almanya'da sigorta zorunlu; bir sigorta kasası seç."],de:["Krankenversicherung","Pflicht in Deutschland; eine Krankenkasse wählen."],en:["Health insurance","Mandatory in Germany; choose a health insurer."]},
  {tr:["Entegrasyon kursu","Hak kazandıysan BAMF, Jobcenter veya Ausländerbehörde'den belge al, kursa kaydol."],de:["Integrationskurs","Bei Berechtigung Bescheinigung von BAMF, Jobcenter oder Ausländerbehörde holen und anmelden."],en:["Integration course","If eligible, get the certificate from BAMF, Jobcenter or the immigration office and enrol."]},
  {tr:["Çocuk varsa","Kindergeld için Familienkasse'ye başvur; kreş ve okul kaydını yaptır."],de:["Mit Kindern","Kindergeld bei der Familienkasse beantragen; Kita und Schule anmelden."],en:["With children","Apply for Kindergeld at the Familienkasse; register for daycare and school."]}
 ];
 
 const INFO=[
- {nums:[["112",{tr:"İtfaiye ve ambulans",de:"Feuerwehr und Rettungsdienst",en:"Fire and ambulance"}],["110",{tr:"Polis",de:"Polizei",en:"Police"}],["116 117",{tr:"Nöbetçi doktor (acil olmayan)",de:"Ärztlicher Bereitschaftsdienst",en:"Out-of-hours doctor (non-emergency)"}]],tr:"Acil numaralar",de:"Notrufnummern",en:"Emergency numbers"},
+ {nums:[["112",{tr:"İtfaiye ve ambulans",de:"Feuerwehr und Rettungsdienst",en:"Fire and ambulance"}],["110",{tr:"Polis",de:"Polizei",en:"Police"}],["116 117",{tr:"Nöbetçi doktor: gece, hafta sonu, tatil; ücretsiz, alan kodu yok",de:"Ärztlicher Bereitschaftsdienst: nachts, am Wochenende, an Feiertagen; kostenlos, ohne Vorwahl",en:"Out-of-hours doctor: nights, weekends, holidays; free, no area code"}]],tr:"Acil numaralar",de:"Notrufnummern",en:"Emergency numbers"},
  {tr:["Şehir içi ulaşım","Otobüsler şehrin her yerine gider. lümo: uygulamadan çağrılan paylaşımlı otobüs (Lübeck ve Travemünde)."],de:["Unterwegs in der Stadt","Busse fahren überall hin. lümo: Rufbus per App (Lübeck und Travemünde)."],en:["Getting around","Buses go everywhere. lümo: on-demand shared bus booked in an app (Lübeck and Travemünde)."]},
- {tr:["Travemünde'ye nasıl gidilir?","Lübeck Hbf'den bölge treni veya otobüsle gidilir."],de:["Nach Travemünde","Mit dem Regionalzug ab Lübeck Hbf oder mit dem Bus."],en:["Getting to Travemünde","Regional train from Lübeck Hbf, or by bus."]},
+ {tr:["Travemünde'ye nasıl gidilir?","Lübeck Hbf'den RE 8 treniyle Travemünde Strand'a yaklaşık 25 dakika."],de:["Nach Travemünde","Mit dem RE 8 ab Lübeck Hbf bis Travemünde Strand, ca. 25 Minuten."],en:["Getting to Travemünde","RE 8 train from Lübeck Hbf to Travemünde Strand, about 25 minutes."]},
  {tr:["Deutschlandticket","Aylık abonelik; Almanya'daki yerel ve bölgesel ulaşımda geçerli."],de:["Deutschlandticket","Monatsabo, gültig im Nah- und Regionalverkehr in ganz Deutschland."],en:["Deutschlandticket","Monthly subscription valid on local and regional transport across Germany."]},
  {tr:["Pazar günü","Mağazaların çoğu kapalıdır; alışverişi cumartesi yap."],de:["Sonntags","Die meisten Geschäfte sind geschlossen; am Samstag einkaufen."],en:["On Sundays","Most shops are closed; shop on Saturday."]},
  {tr:["Pfand (depozito)","Şişe ve kutuları marketteki makineye ver, parayı geri al."],de:["Pfand","Flaschen und Dosen am Automaten im Supermarkt zurückgeben."],en:["Bottle deposit (Pfand)","Return bottles and cans at the supermarket machine to get money back."]}
@@ -210,8 +226,11 @@ try{Object.assign(S,JSON.parse(localStorage.getItem("lk")||"{}"))}catch(e){}
 const month=new Date().getMonth()+1;
 const VIEWS=["bugun","yeni","pratik"];
 
-const list=()=>A.filter(a=>a.w.includes(S.w)&&(!a.m||a.m.includes(month))&&(!S.f.includes("free")||a.f)&&(!S.f.includes("kids")||a.k)&&(!S.f.includes("trave")||a.t));
-const card=(a,t)=>`<h3>${esc(a.n)}</h3><p>${esc(a[S.lang])}</p><div class="tags"><span>${t.tag[a.io]}</span>${a.f?`<span class="free">${t.tag.free}</span>`:""}${a.k?`<span>${t.tag.kids}</span>`:""}${a.m?`<span>${t.tag.season}</span>`:""}</div>`;
+const now=new Date(),md=String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0"),dow=now.getDay();
+const inSeason=a=>(!a.m||a.m.includes(month))&&(!a.d||(md>=a.d[0]&&md<=a.d[1]));
+const list=()=>A.filter(a=>a.w.includes(S.w)&&inSeason(a)&&(!S.f.includes("free")||a.f)&&(!S.f.includes("kids")||a.k)&&(!S.f.includes("trave")||a.t)).sort((x,y)=>!!(x.c&&x.c.includes(dow))-!!(y.c&&y.c.includes(dow)));
+const card=(a,t)=>{const shut=a.c&&a.c.includes(dow);const map="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(a.q||a.n);
+ return `<h3>${esc(a.n)}</h3><p>${esc(a[S.lang])}</p>${a.i?`<p class="note">${esc(a.i[S.lang])}</p>`:""}<div class="tags">${shut?`<span class="shut">${t.tag.shut}</span>`:""}<span>${t.tag[a.io]}</span>${a.f?`<span class="free">${t.tag.free}</span>`:""}${a.k?`<span>${t.tag.kids}</span>`:""}${(a.m||a.d)?`<span>${t.tag.season}</span>`:""}</div><div class="links"><a href="${map}" target="_blank" rel="noopener">${t.tag.map}</a>${a.u?`<a href="${a.u}" target="_blank" rel="noopener">${t.tag.site}</a>`:""}</div>`};
 
 function view(){
   const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"bugun";

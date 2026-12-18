@@ -1,5 +1,5 @@
 // Lübeck Kolay – basit çevrimdışı önbellek
-const C = "lk-v1";
+const C = "lk-v2";
 const FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {

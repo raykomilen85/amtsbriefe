@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lübeck Kolay</title>
+<link rel="manifest" href="manifest.json">
+<link rel="canonical" href="https://amtsbriefe.de/luebeck/">
+<meta name="description" content="Lübeck Kolay: kostenlose Stadt-App für Lübeck und Travemünde – Ideen je nach Wetter, erste Behördenschritte für Neue und praktische Infos. Türkisch, Deutsch, Englisch.">
+<script data-goatcounter="https://amtsbriefede.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<meta name="theme-color" content="#b3261e">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf7f2,#16110f);--ink:light-dark(#1d1512,#f3ece6);--soft:light-dark(#6b5d55,#b9aca3);--brick:#b3261e;--sea:light-dark(#0e5a8a,#7cc4ef);--card:light-dark(#ffffff,#221a17);--line:light-dark(#e6ddd3,#3a2e29)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.1;margin:0}
+button{font:inherit;cursor:pointer}
+a{color:var(--sea)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--brick);color:#fff;padding:18px 16px 0}
+.top{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.lang{display:flex;gap:4px}
+.lang button{background:transparent;color:#fff;border:1.5px solid #ffffffaa;border-radius:8px;min-width:44px;min-height:40px;font-weight:600}
+.lang button[aria-pressed=true]{background:#fff;color:var(--brick)}
+.hero{max-width:1100px;margin:auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:end;padding-top:14px}
+.hero h1{font-size:clamp(36px,7vw,52px);font-weight:800}
+.hero p{margin:10px 0 16px;max-width:34em;color:#ffe9e4}
+.skyline{width:100%;height:auto;display:block}
+nav{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;padding:12px 16px;min-height:44px;border-radius:10px 10px 0 0}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.skyline{max-height:110px}}
+</style>
+<header>
+  <div class="top">
+    <strong>Lübeck · Travemünde</strong>
+    <div class="lang" role="group" aria-label="Dil / Sprache / Language">
+      <button data-l="tr" aria-pressed="true">TR</button>
+      <button data-l="de" aria-pressed="false">DE</button>
+      <button data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+  <div class="hero">
+    <div>
+      <h1>Lübeck Kolay</h1>
+      <p id="t-sub">Lübeck'te yaşayanlar ve gezmeye gelenler için tek uygulama.</p>
+      <p><button id="install" hidden>Telefona yükle</button></p>
+    </div>
+    <svg class="skyline" viewBox="0 0 420 150" aria-hidden="true">
+      <g fill="#7d1a14"><rect x="0" y="110" width="420" height="40"/><path d="M20 110V60l12-30 12 30v50zM300 110V50l14-40 14 40v60zM340 110V50l14-40 14 40v60z"/><rect x="380" y="80" width="40" height="30"/></g>
+      <g fill="#fff"><rect x="120" y="60" width="160" height="60" rx="2"/><path d="M120 60l20-50 20 50zM240 60l20-50 20 50z"/><rect x="160" y="22" width="80" height="38"/><path d="M180 120v-30a20 20 0 0 1 40 0v30z" fill="#b3261e"/></g>
+      <g fill="#b3261e"><rect x="130" y="75" width="10" height="14"/><rect x="260" y="75" width="10" height="14"/><rect x="175" y="33" width="8" height="12"/><rect x="196" y="33" width="8" height="12"/><rect x="217" y="33" width="8" height="12"/></g>
+      <path d="M0 132q30-10 60 0t60 0 60 0 60 0 60 0 60 0 60 0V150H0z" fill="#0e5a8a"/>
+    </svg>
+  </div>
+  <nav id="tabs"></nav>
+</header>
+
+<style>
+.wrap{max-width:1100px;margin:auto;padding:20px 16px 8px}
+.wrap>h2{font-size:clamp(24px,4vw,32px);margin-bottom:6px}
+.lead{color:var(--soft);margin:0 0 16px}
+.wrap h3.lbl{font-size:17px;margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-weight:600}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+#surprise{min-height:44px;padding:8px 20px;border-radius:10px;border:0;background:var(--sea);color:#fff;font-weight:700}
+#count{color:var(--soft);font-size:14px}
+.pick{background:var(--sea);color:#fff;border-radius:14px;padding:18px;margin-top:14px}
+.pick h3{font-size:26px;margin:4px 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;padding:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.card h3{font-size:19px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;padding:2px 9px;border-radius:999px;background:light-dark(#f2ebe4,#2f2420)}
+.tags .free{background:#1f7a4a;color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--soft);padding:30px}
+[hidden]{display:none!important}
+.live{display:inline-block;margin:0 0 14px;padding:8px 14px;border-radius:10px;background:light-dark(#e3f0f8,#12324a);color:var(--ink);font-weight:600}
+#install{min-height:44px;padding:8px 18px;border-radius:10px;border:1.5px solid #fff;background:transparent;color:#fff;font-weight:700}
+</style>
+<section class="wrap" id="v-bugun">
+  <h2 id="t-todayH">Bugün ne yapsam?</h2>
+  <p class="lead" id="t-todayL">Havayı seç, sana uygun öneriler gelsin.</p>
+  <p class="live" id="live" hidden></p>
+  <h3 class="lbl" id="t-weather">Hava nasıl?</h3>
+  <div class="chips" id="weather"></div>
+  <h3 class="lbl" id="t-filter">Filtreler</h3>
+  <div class="chips" id="filters"></div>
+  <div class="bar"><span id="count"></span><button id="surprise">Sürpriz yap</button></div>
+  <div id="pick" aria-live="polite"></div>
+  <div class="grid" id="list"></div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 64px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--brick);color:#fff;font:800 17px/34px Archivo,sans-serif;text-align:center}
+.steps h3{font-size:18px;margin-bottom:4px}
+.steps p{margin:0;color:var(--soft);font-size:15px}
+.cta{display:block;margin-top:16px;background:var(--brick);color:#fff;border-radius:14px;padding:16px;text-decoration:none}
+.cta strong{font:800 20px/1.2 Archivo,sans-serif;display:block}
+</style>
+<section class="wrap" id="v-yeni" hidden>
+  <h2 id="t-newH">Lübeck'e yeni mi geldin?</h2>
+  <p class="lead" id="t-newL">İlk resmi adımlar sırasıyla.</p>
+  <ol class="steps" id="steps"></ol>
+  <a class="cta" href="/"><strong id="t-ctaH">Resmi bir mektup mu geldi?</strong><span id="t-ctaL">amtsbriefe.de: ücretsiz açıklama, şablon ve Termin rehberi, 13 dilde.</span></a>
+</section>
+
+<style>
+.info{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.info .card h3{font-size:18px}
+.num{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.num b{font:800 26px/1 Archivo,sans-serif;color:var(--brick)}
+.num span{font-size:14px;color:var(--soft);align-self:center}
+.num div{display:flex;gap:8px;width:100%}
+</style>
+<section class="wrap" id="v-pratik" hidden>
+  <h2 id="t-infoH">Pratik bilgiler</h2>
+  <p class="lead" id="t-infoL">Herkesin işine yarayacak kısa bilgiler.</p>
+  <div class="info" id="info"></div>
+</section>
+
+<style>
+footer{max-width:1100px;margin:auto;padding:16px 16px 40px;color:var(--soft);font-size:13px}
+</style>
+<footer><span id="t-note"></span> · <a href="/">amtsbriefe.de</a></footer>
+
+<script>
+{
+const T={
+ tr:{sub:"Lübeck'te yaşayanlar ve gezmeye gelenler için tek uygulama.",tabs:{bugun:"Bugün ne yapsam?",yeni:"Yeni geldim",pratik:"Pratik bilgiler"},
+  todayH:"Bugün ne yapsam?",todayL:"Havayı seç, sana uygun öneriler gelsin.",weather:"Hava nasıl?",filter:"Filtreler",surprise:"Sürpriz yap",count:n=>n+" öneri",empty:"Bu seçimle öneri yok. Bir filtreyi kaldırın.",pickT:"Bugünün önerisi",
+  newH:"Lübeck'e yeni mi geldin?",newL:"İlk resmi adımlar sırasıyla.",ctaH:"Resmi bir mektup mu geldi?",ctaL:"amtsbriefe.de: ücretsiz açıklama, şablon ve Termin rehberi, 13 dilde.",
+  infoH:"Pratik bilgiler",infoL:"Herkesin işine yarayacak kısa bilgiler.",
+  note:"Demo: Saatler, fiyatlar ve kurallar değişebilir; gitmeden önce resmi siteden kontrol edin.",
+  w:{sun:"Güneşli",cloud:"Bulutlu",rain:"Yağmurlu",cold:"Soğuk"},f:{free:"Ücretsiz",kids:"Çocuklu",trave:"Sadece Travemünde"},
+  tag:{in:"Kapalı alan",out:"Açık hava",free:"Ücretsiz",kids:"Çocuklara uygun",season:"Mevsimlik"}},
+ de:{sub:"Eine App für alle, die in Lübeck leben oder zu Besuch sind.",tabs:{bugun:"Was mache ich heute?",yeni:"Neu hier",pratik:"Praktisches"},
+  todayH:"Was mache ich heute?",todayL:"Wetter wählen und passende Ideen bekommen.",weather:"Wie ist das Wetter?",filter:"Filter",surprise:"Überrasch mich",count:n=>n+" Ideen",empty:"Keine Ideen mit dieser Auswahl. Einen Filter entfernen.",pickT:"Idee für heute",
+  newH:"Neu in Lübeck?",newL:"Die ersten Behördenschritte der Reihe nach.",ctaH:"Ein Behördenbrief ist gekommen?",ctaL:"amtsbriefe.de: kostenlose Erklärungen, Vorlagen und Termin-Wegweiser in 13 Sprachen.",
+  infoH:"Praktisches",infoL:"Kurze Infos, die jeder brauchen kann.",
+  note:"Demo: Zeiten, Preise und Regeln können sich ändern; bitte vorher auf der offiziellen Seite prüfen.",
+  w:{sun:"Sonnig",cloud:"Bewölkt",rain:"Regen",cold:"Kalt"},f:{free:"Kostenlos",kids:"Mit Kindern",trave:"Nur Travemünde"},
+  tag:{in:"Drinnen",out:"Draußen",free:"Kostenlos",kids:"Kinderfreundlich",season:"Saisonal"}},
+ en:{sub:"One app for people who live in Lübeck and those visiting.",tabs:{bugun:"What to do today?",yeni:"New here",pratik:"Practical info"},
+  todayH:"What should I do today?",todayL:"Pick the weather and get matching ideas.",weather:"What's the weather?",filter:"Filters",surprise:"Surprise me",count:n=>n+" ideas",empty:"No ideas for this choice. Remove a filter.",pickT:"Today's pick",
+  newH:"New in Lübeck?",newL:"The first official steps, in order.",ctaH:"Got an official letter?",ctaL:"amtsbriefe.de: free explanations, templates and an appointment guide in 13 languages.",
+  infoH:"Practical info",infoL:"Short info that's useful for everyone.",
+  note:"Demo: Hours, prices and rules can change; check the official site before you go.",
+  w:{sun:"Sunny",cloud:"Cloudy",rain:"Rainy",cold:"Cold"},f:{free:"Free",kids:"With kids",trave:"Travemünde only"},
+  tag:{in:"Indoors",out:"Outdoors",free:"Free",kids:"Kid-friendly",season:"Seasonal"}}};
+
+const A=[
+ {n:"Europäisches Hansemuseum",io:"in",w:"rain cold cloud",k:1,tr:"Hansa Birliği'nin hikâyesi, sahnelenmiş odalarla.",de:"Die Geschichte der Hanse in inszenierten Räumen.",en:"The story of the Hanseatic League in staged rooms."},
+ {n:"Holstentor",io:"in",w:"rain cold cloud sun",k:1,tr:"Şehrin simgesi; içinde küçük bir şehir müzesi var.",de:"Das Wahrzeichen der Stadt mit kleinem Museum.",en:"The city's landmark gate with a small museum."},
+ {n:"St. Marien",io:"in",w:"rain cold cloud",tr:"Dev tuğla gotik kilise; kırık çanlar ve şeytan heykeli.",de:"Backsteingotik mit zerbrochenen Glocken und Teufelsfigur.",en:"Brick Gothic church with the broken bells and devil statue."},
+ {n:"Niederegger Café",io:"in",w:"rain cold cloud",k:1,tr:"Lübeck marzipanı ve kahve molası.",de:"Marzipan und Kaffee im Stammhaus.",en:"Lübeck marzipan and a coffee break."},
+ {n:"Gänge und Höfe",io:"out",w:"sun cloud",f:1,tr:"Eski şehirdeki gizli dar geçitleri ve avluları gez.",de:"Versteckte Gänge und Höfe der Altstadt entdecken.",en:"Explore the hidden lanes and courtyards of the old town."},
+ {n:"Willy-Brandt-Haus",io:"in",w:"rain cold cloud",f:1,tr:"Willy Brandt'ın hayatı üzerine sergi.",de:"Ausstellung über das Leben von Willy Brandt.",en:"Exhibition on Willy Brandt's life."},
+ {n:"Günter Grass-Haus",io:"in",w:"rain cold cloud",tr:"Yazar ve ressam Günter Grass'ın eserleri.",de:"Werke des Autors und Künstlers Günter Grass.",en:"Works by the writer and artist Günter Grass."},
+ {n:"Stadtbibliothek Lübeck",io:"in",w:"rain cold",f:1,k:1,tr:"Sıcak bir yer, çocuk bölümü ve okuma köşeleri.",de:"Warm, mit Kinderbereich und Leseecken.",en:"Warm, with a children's area and reading corners."},
+ {n:"Obertrave & Salzspeicher",io:"out",w:"sun cloud",f:1,k:1,tr:"Nehir kenarında yürüyüş ve fotoğraf için ideal.",de:"Spaziergang am Wasser, perfekt für Fotos.",en:"Riverside walk, great for photos."},
+ {n:"Wallanlagen",io:"out",w:"sun cloud cold",f:1,k:1,tr:"Eski surların yerindeki yeşil yürüyüş yolu.",de:"Grüner Spazierweg auf den alten Wällen.",en:"Green walk along the old city ramparts."},
+ {n:"Drägerpark",io:"out",w:"sun cloud",f:1,k:1,tr:"Oyun parkı ve çimenler, çocuklarla rahat.",de:"Spielplatz und Wiesen, entspannt mit Kindern.",en:"Playground and lawns, easy with kids."},
+ {n:"Wakenitz",io:"out",w:"sun",k:1,m:[5,6,7,8,9],tr:"\"Kuzeyin Amazonu\": tekne turu veya kano.",de:"\"Amazonas des Nordens\": Bootstour oder Kanu.",en:"\"Amazon of the North\": boat tour or canoe."},
+ {n:"Travemünde Strand",io:"out",t:1,w:"sun cloud cold",f:1,k:1,tr:"Baltık plajı ve uzun sahil yürüyüşü.",de:"Ostseestrand und lange Promenade.",en:"Baltic beach and long promenade."},
+ {n:"Priwall Fähre",io:"out",t:1,w:"sun cloud",k:1,tr:"Kısa feribotla Priwall'a geç, sakin plaj.",de:"Mit der Fähre zum ruhigen Priwall-Strand.",en:"Short ferry to the quiet Priwall beach."},
+ {n:"Viermastbark Passat",io:"in",t:1,w:"sun cloud",k:1,m:[4,5,6,7,8,9,10],tr:"Tarihi dört direkli yelkenli gemi müzesi.",de:"Historische Viermastbark als Museumsschiff.",en:"Historic four-masted sailing ship museum."},
+ {n:"Skandinavienkai",io:"out",t:1,w:"sun cloud cold",f:1,k:1,tr:"Büyük feribotların giriş çıkışını izle.",de:"Große Fähren beim Ein- und Auslaufen beobachten.",en:"Watch the big ferries come and go."},
+ {n:"Weihnachtsmarkt",io:"out",w:"cold cloud sun",f:1,k:1,m:[11,12],tr:"Noel pazarı: ışıklar, tezgâhlar, sıcak içecekler.",de:"Lichter, Buden und heiße Getränke.",en:"Lights, stalls and hot drinks."},
+ {n:"Schiffergesellschaft",io:"in",w:"rain cold cloud",tr:"Tarihi denizci evinde akşam yemeği.",de:"Abendessen im historischen Haus der Schiffer.",en:"Dinner in the historic sailors' guild house."}
+];
+
+const STEPS=[
+ {tr:["Adres kaydı (Anmeldung)","Taşındıktan sonra 2 hafta içinde Bürgeramt'ta adresini kaydettir. Online randevu al."],de:["Anmeldung","Innerhalb von 2 Wochen nach dem Umzug beim Bürgeramt anmelden. Termin online buchen."],en:["Register your address","Register at the Bürgeramt within 2 weeks of moving in. Book an appointment online."]},
+ {tr:["Vergi numarası (Steuer-ID)","Kayıttan sonra genelde postayla kendiliğinden gelir; mektubu sakla."],de:["Steuer-ID","Kommt nach der Anmeldung meist automatisch per Post; Brief aufbewahren."],en:["Tax ID (Steuer-ID)","Usually arrives by post after registering; keep the letter."]},
+ {tr:["Banka hesabı","Herkesin temel hesap (Basiskonto) açtırma hakkı var."],de:["Bankkonto","Jeder hat das Recht auf ein Basiskonto."],en:["Bank account","Everyone has the right to a basic account (Basiskonto)."]},
+ {tr:["Sağlık sigortası","Almanya'da sigorta zorunlu; bir sigorta kasası seç."],de:["Krankenversicherung","Pflicht in Deutschland; eine Krankenkasse wählen."],en:["Health insurance","Mandatory in Germany; choose a health insurer."]},
+ {tr:["Entegrasyon kursu","Hak kazandıysan BAMF, Jobcenter veya Ausländerbehörde'den belge al, kursa kaydol."],de:["Integrationskurs","Bei Berechtigung Bescheinigung von BAMF, Jobcenter oder Ausländerbehörde holen und anmelden."],en:["Integration course","If eligible, get the certificate from BAMF, Jobcenter or the immigration office and enrol."]},
+ {tr:["Çocuk varsa","Kindergeld için Familienkasse'ye başvur; kreş ve okul kaydını yaptır."],de:["Mit Kindern","Kindergeld bei der Familienkasse beantragen; Kita und Schule anmelden."],en:["With children","Apply for Kindergeld at the Familienkasse; register for daycare and school."]}
+];
+
+const INFO=[
+ {nums:[["112",{tr:"İtfaiye ve ambulans",de:"Feuerwehr und Rettungsdienst",en:"Fire and ambulance"}],["110",{tr:"Polis",de:"Polizei",en:"Police"}],["116 117",{tr:"Nöbetçi doktor (acil olmayan)",de:"Ärztlicher Bereitschaftsdienst",en:"Out-of-hours doctor (non-emergency)"}]],tr:"Acil numaralar",de:"Notrufnummern",en:"Emergency numbers"},
+ {tr:["Şehir içi ulaşım","Otobüsler şehrin her yerine gider. lümo: uygulamadan çağrılan paylaşımlı otobüs (Lübeck ve Travemünde)."],de:["Unterwegs in der Stadt","Busse fahren überall hin. lümo: Rufbus per App (Lübeck und Travemünde)."],en:["Getting around","Buses go everywhere. lümo: on-demand shared bus booked in an app (Lübeck and Travemünde)."]},
+ {tr:["Travemünde'ye nasıl gidilir?","Lübeck Hbf'den bölge treni veya otobüsle gidilir."],de:["Nach Travemünde","Mit dem Regionalzug ab Lübeck Hbf oder mit dem Bus."],en:["Getting to Travemünde","Regional train from Lübeck Hbf, or by bus."]},
+ {tr:["Deutschlandticket","Aylık abonelik; Almanya'daki yerel ve bölgesel ulaşımda geçerli."],de:["Deutschlandticket","Monatsabo, gültig im Nah- und Regionalverkehr in ganz Deutschland."],en:["Deutschlandticket","Monthly subscription valid on local and regional transport across Germany."]},
+ {tr:["Pazar günü","Mağazaların çoğu kapalıdır; alışverişi cumartesi yap."],de:["Sonntags","Die meisten Geschäfte sind geschlossen; am Samstag einkaufen."],en:["On Sundays","Most shops are closed; shop on Saturday."]},
+ {tr:["Pfand (depozito)","Şişe ve kutuları marketteki makineye ver, parayı geri al."],de:["Pfand","Flaschen und Dosen am Automaten im Supermarkt zurückgeben."],en:["Bottle deposit (Pfand)","Return bottles and cans at the supermarket machine to get money back."]}
+];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+let S={lang:"tr",w:"cloud",f:[]};
+try{Object.assign(S,JSON.parse(localStorage.getItem("lk")||"{}"))}catch(e){}
+const month=new Date().getMonth()+1;
+const VIEWS=["bugun","yeni","pratik"];
+
+const list=()=>A.filter(a=>a.w.includes(S.w)&&(!a.m||a.m.includes(month))&&(!S.f.includes("free")||a.f)&&(!S.f.includes("kids")||a.k)&&(!S.f.includes("trave")||a.t));
+const card=(a,t)=>`<h3>${esc(a.n)}</h3><p>${esc(a[S.lang])}</p><div class="tags"><span>${t.tag[a.io]}</span>${a.f?`<span class="free">${t.tag.free}</span>`:""}${a.k?`<span>${t.tag.kids}</span>`:""}${a.m?`<span>${t.tag.season}</span>`:""}</div>`;
+
+function view(){
+  const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"bugun";
+  VIEWS.forEach(x=>$("v-"+x).hidden=x!==v);
+  document.querySelectorAll("nav a").forEach(a=>a.dataset.v===v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+}
+function render(){
+  const t=T[S.lang],L=S.lang;document.documentElement.lang=L;
+  for(const k of["sub","todayH","todayL","weather","filter","newH","newL","ctaH","ctaL","infoH","infoL","note"])$("t-"+k).textContent=t[k];
+  $("surprise").textContent=t.surprise;
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+  $("tabs").innerHTML=VIEWS.map(v=>`<a href="#${v}" data-v="${v}">${t.tabs[v]}</a>`).join("");
+  $("weather").innerHTML=Object.keys(t.w).map(k=>`<button data-w="${k}" aria-pressed="${S.w===k}">${t.w[k]}</button>`).join("");
+  $("filters").innerHTML=Object.keys(t.f).map(k=>`<button data-f="${k}" aria-pressed="${S.f.includes(k)}">${t.f[k]}</button>`).join("");
+  const R=list();
+  $("count").textContent=t.count(R.length);
+  $("list").innerHTML=R.length?R.map(a=>`<article class="card">${card(a,t)}</article>`).join(""):`<p class="empty">${t.empty}</p>`;
+  $("steps").innerHTML=STEPS.map(s=>`<li><h3>${s[L][0]}</h3><p>${s[L][1]}</p></li>`).join("");
+  $("info").innerHTML=INFO.map(i=>i.nums
+    ?`<article class="card"><h3>${i[L]}</h3><div class="num">${i.nums.map(([n,d])=>`<div><b>${n}</b><span>${d[L]}</span></div>`).join("")}</div></article>`
+    :`<article class="card"><h3>${i[L][0]}</h3><p>${i[L][1]}</p></article>`).join("");
+  view();
+  try{localStorage.setItem("lk",JSON.stringify(S))}catch(e){}
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.l)S.lang=b.dataset.l;
+  else if(b.dataset.w)S.w=b.dataset.w;
+  else if(b.dataset.f){const f=b.dataset.f;S.f=S.f.includes(f)?S.f.filter(x=>x!==f):[...S.f,f]}
+  else if(b.id==="surprise"){const R=list(),t=T[S.lang];if(R.length){const a=R[Math.floor(Math.random()*R.length)];$("pick").innerHTML=`<div class="pick"><small>${t.pickT}</small><h3>${esc(a.n)}</h3><p style="margin:0">${esc(a[S.lang])}</p></div>`}return}
+  else return;
+  $("pick").innerHTML="";render();
+});
+addEventListener("hashchange",view);
+
+// Canlı hava durumu (Open-Meteo, ücretsiz, anahtar gerekmez)
+const LIVE={tr:(t,w)=>`Şu an Lübeck: ${t}°C, ${w} (otomatik seçildi)`,de:(t,w)=>`Jetzt in Lübeck: ${t}°C, ${w} (automatisch gewählt)`,en:(t,w)=>`Now in Lübeck: ${t}°C, ${w} (picked automatically)`};
+const INST={tr:"Telefona yükle",de:"Auf dem Handy installieren",en:"Install on phone"};
+let wx=null;
+function showLive(){if(!wx)return;$("live").hidden=false;$("live").textContent=LIVE[S.lang](wx.t,T[S.lang].w[wx.w].toLowerCase());$("install").textContent=INST[S.lang]}
+fetch("https://api.open-meteo.com/v1/forecast?latitude=53.8655&longitude=10.6866&current=temperature_2m,weather_code&timezone=Europe%2FBerlin")
+ .then(r=>r.json()).then(d=>{
+  const t=Math.round(d.current.temperature_2m),c=d.current.weather_code;
+  const w=(c>=51)?"rain":(t<=5)?"cold":(c<=1)?"sun":"cloud";
+  wx={t,w};S.w=w;render();showLive();
+ }).catch(()=>{});
+const _render=render;render=function(){_render();showLive()};
+
+// Telefona yükleme (PWA)
+let ask=null;
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();ask=e;$("install").hidden=false;$("install").textContent=INST[S.lang]});
+$("install").addEventListener("click",()=>{if(ask){ask.prompt();ask=null;$("install").hidden=true}});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+addEventListener("claude:export",e=>e.detail.setRows("#list",list().map(a=>({Name:a.n,Info:a[S.lang]}))));
+render();
+}
+</script>
+</body>
+</html>

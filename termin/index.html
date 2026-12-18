@@ -91,8 +91,11 @@ const L = {
   hlTermin:{u:"https://www.luebeck.de/termine",tr:"Lübeck online termin (Bürgerservice, Kfz, Führerschein, Ausländerbehörde)",de:"Lübeck Online-Terminbuchung"},
   hlInfo:{u:"https://www.luebeck.de/de/buergerservice/termine-online/termine-online",tr:"Lübeck termin açıklama sayfası",de:"Infos zur Terminbuchung Lübeck"},
   bs:{u:"https://www.bad-schwartau.de/Rathaus-%C3%84mter/B%C3%BCrgerb%C3%BCro/",tr:"Bürgerbüro Bad Schwartau · Tel. 0451 2000-0",de:"Bürgerbüro Bad Schwartau · Tel. 0451 2000-0"},
-  oh:{u:"https://www.kreis-oh.de",tr:"Kreis Ostholstein (Kfz, Führerschein)",de:"Kreis Ostholstein (Kfz, Führerschein)"},
-  ohAbh:{u:"https://www.kreis-oh.de/Ausl%C3%A4nderbeh%C3%B6rde",tr:"Ausländerbehörde Ostholstein (Eutin) · Tel. 04521 788-360",de:"Ausländerbehörde Ostholstein (Eutin) · Tel. 04521 788-360"},
+  oh:{u:"https://www.kreis-oh.de/B%C3%BCrger-Kreis-Verwaltung/B%C3%BCrgerservice/Termine-online-buchen/",tr:"Kreis Ostholstein online termin (Zulassung, Führerschein, Zuwanderungsbehörde)",de:"Kreis Ostholstein Online-Terminbuchung"},
+  ohKfz:{u:"https://www.kreis-oh.de/B%C3%BCrger-Kreis-Verwaltung/Auto-Verkehr/Kfz-Zulassung-OH-/",tr:"Kfz-Zulassung Ostholstein bilgi",de:"Kfz-Zulassung Ostholstein"},
+  ohFs:{u:"https://www.kreis-oh.de/B%C3%BCrger-Kreis-Verwaltung/Auto-Verkehr/F%C3%BChrerscheinstelle/",tr:"Führerscheinstelle Ostholstein bilgi",de:"Führerscheinstelle Ostholstein"},
+  ohEin:{u:"https://www.kreis-oh.de/B%C3%BCrger-Kreis-Verwaltung/Sicherheit-Ordnung/Zuwanderung/Einb%C3%BCrgerung/",tr:"Einbürgerung Ostholstein",de:"Einbürgerung Ostholstein"},
+  ohAbh:{u:"https://www.kreis-oh.de/B%C3%BCrger-Kreis-Verwaltung/B%C3%BCrgerservice/Termine-online-buchen/",tr:"Zuwanderungsbehörde Ostholstein online termin · Tel. 04521 788-360",de:"Zuwanderungsbehörde Ostholstein Termin · Tel. 04521 788-360"},
   hhService:{u:"https://www.hamburg.de/service",tr:"Hamburg Service (hizmetler) · Tel. 115",de:"Hamburg Service · Tel. 115"},
   hhLbv:{u:"https://www.lbv-termine.de/",tr:"LBV Hamburg online termin (Führerschein, Kfz)",de:"LBV Hamburg Terminbuchung"},
   hhLbvInfo:{u:"https://www.hamburg.de/verkehr/lbv",tr:"LBV Hamburg bilgi sayfası",de:"LBV Hamburg Infos"},
@@ -139,12 +142,13 @@ const S = [
   what:{tr:"Yabancı ehliyeti Alman ehliyetine çevirmek, kaybolan ehliyet, eski ehliyet değişimi.",de:"Ausländischen Führerschein umschreiben, Ersatz, Pflichtumtausch."},
   docs:{tr:["Kimlik/pasaport","Mevcut ehliyet (+ yabancıysa yeminli tercüme)","Biyometrik fotoğraf","Göz testi ve ilk yardım belgesi (çevirmede genelde)"],de:["Ausweis/Pass","Führerschein (+ ggf. Übersetzung)","Passfoto","ggf. Sehtest, Erste-Hilfe-Nachweis"]},
   how:{tr:"Türk ehliyeti AB dışı ehliyettir: Almanya'ya yerleştikten sonra 6 ay kullanılabilir, sonra çevrilmesi gerekir (bilgi: genel kural, resmi sayfadan kontrol et).",de:"Nicht-EU-Führerschein: grundsätzlich 6 Monate gültig, danach umschreiben (bitte offiziell prüfen)."},
-  links:city([L.hlTermin],[L.oh],[L.hhLbv,L.hhLbvInfo],[L.beLabo,L.beTermin])},
+  links:city([L.hlTermin],[L.oh,L.ohFs],[L.hhLbv,L.hhLbvInfo],[L.beLabo,L.beTermin])},
  {id:"kfz",ico:"🔖",tr:"Araç kaydı (Kfz-Zulassung)",de:"Kfz-Zulassung",kw:"araba plaka kennzeichen ummeldung abmeldung zulassung araç",
   what:{tr:"Araba kaydı, plaka, adres değişikliği, aracı trafikten çekme.",de:"Zulassung, Kennzeichen, Ummeldung, Außerbetriebsetzung."},
   docs:{tr:["Kimlik + Anmeldung","Ruhsat Teil I ve II","eVB sigorta numarası","TÜV (HU) belgesi","Vergi için SEPA (banka) yetkisi"],de:["Ausweis + Meldebescheinigung","Zulassungsbescheinigung I + II","eVB-Nummer","HU-Nachweis","SEPA-Mandat Kfz-Steuer"]},
   how:{tr:"Bir çok işlem online (i-Kfz) yapılabiliyor; olmazsa termin al.",de:"Vieles online (i-Kfz), sonst Termin."},
-  links:city([L.hlTermin],[L.oh],[L.hhLbv],[L.beLabo])},
+  links:city([L.hlTermin],[L.oh,L.ohKfz],[L.hhLbv],[L.beLabo]),
+  tip:{ostholstein:{tr:"Ostholstein ipucu: Zulassungsstelle'de sonraki 3 gün için yeni terminler hafta içi 12:00–12:30 arası açılıyor.",de:"Tipp Ostholstein: Neue Zulassungstermine für die nächsten 3 Öffnungstage werden Mo–Fr zwischen 12:00 und 12:30 Uhr freigegeben."}}},
  {id:"kindergeld",ico:"👶",tr:"Kindergeld (çocuk parası)",de:"Kindergeld",kw:"çocuk parası familienkasse kindergeld",
   what:{tr:"Her çocuk için aylık devlet ödemesi. Başvuru ücretsizdir.",de:"Monatliche Leistung pro Kind. Antrag kostenlos."},
   docs:{tr:["Senin ve çocuğun vergi numarası (Steuer-ID)","Banka bilgileri (IBAN)","Çocuğun doğum belgesi"],de:["Steuer-ID Eltern + Kind","Bankverbindung (IBAN)","Geburtsurkunde"]},
@@ -195,7 +199,7 @@ const S = [
   what:{tr:"Alman vatandaşlığına başvurmak. Şartlar: oturma süresi, dil seviyesi, vatandaşlık testi vb.",de:"Deutsche Staatsangehörigkeit beantragen."},
   docs:{tr:["Pasaport, oturum izni","Dil belgesi (genelde B1)","Einbürgerungstest sonucu","Gelir belgeleri"],de:["Pass, Aufenthaltstitel","Sprachnachweis (meist B1)","Einbürgerungstest","Einkommensnachweise"]},
   how:{tr:"Önce danışmanlık termini al. Ostholstein'da vatandaşlık birimi Ausländerbehörde'ye bağlı (Eutin).",de:"Erst Beratungstermin. In Ostholstein bei der Ausländerbehörde (Eutin)."},
-  links:city([L.hlTermin],[L.ohAbh],[L.hhService],[L.beLea])}
+  links:city([L.hlTermin],[L.ohEin,L.ohAbh],[L.hhService],[L.beLea])}
 ];
 
 /* ---------- Uygulama ---------- */

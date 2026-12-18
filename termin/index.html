@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Termin Rehberi – Almanya'da hangi termin nereden alınır?</title>
+<meta name="description" content="Almanya'da Anmeldung, Ausländerbehörde, Führerschein, Kindergeld, doktor ve diğer terminler: nereye gidilir, nasıl termin alınır, hangi belgeler gerekir. Türkçe ve Almanca, ücretsiz.">
+<meta name="theme-color" content="#b3261e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--red:#b3261e;--bg:#f6f5f2;--card:#fff;--ink:#1d1b19;--mute:#6b6560;--line:#e4e0da;--warn:#8a5a00;--warnbg:#fff4dc}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--red);color:#fff;padding:16px 16px 14px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:20px;line-height:1.2}
+header p{margin:2px 0 10px;font-size:13px;opacity:.9}
+.row{display:flex;gap:8px}
+select,input{font:inherit;padding:10px 12px;border-radius:10px;border:0;width:100%;background:#fff;color:var(--ink)}
+.lang{flex:0 0 auto;width:auto;font-weight:600;background:#fff;color:var(--red);border:0;border-radius:10px;padding:0 14px;cursor:pointer}
+main{max-width:720px;margin:0 auto;padding:12px}
+.note{font-size:13px;color:var(--mute);margin:4px 4px 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.card>button{all:unset;display:flex;align-items:center;gap:12px;width:100%;padding:14px;cursor:pointer;box-sizing:border-box}
+.ico{font-size:24px;width:32px;text-align:center}
+.t{font-weight:650}
+.s{font-size:13px;color:var(--mute)}
+.chev{margin-left:auto;color:var(--mute);transition:transform .2s}
+.open .chev{transform:rotate(90deg)}
+.body{display:none;padding:0 14px 14px;border-top:1px solid var(--line)}
+.open .body{display:block}
+h3{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--red);margin:14px 0 6px}
+ul{margin:0;padding-left:20px}
+li{margin:2px 0}
+a.btn{display:block;text-decoration:none;background:var(--red);color:#fff;padding:11px 14px;border-radius:10px;margin:6px 0;font-weight:600}
+a.btn small{display:block;font-weight:400;opacity:.85;font-size:12px;word-break:break-all}
+a.btn.alt{background:#fff;color:var(--red);border:1.5px solid var(--red)}
+.badge{display:inline-block;font-size:11px;background:var(--warnbg);color:var(--warn);border-radius:6px;padding:1px 6px;margin-left:6px;font-weight:600}
+.tip{background:var(--warnbg);color:var(--warn);border-radius:10px;padding:10px 12px;font-size:14px;margin-top:10px}
+.empty{text-align:center;color:var(--mute);padding:30px}
+footer{max-width:720px;margin:0 auto;padding:8px 16px 40px;font-size:12px;color:var(--mute)}
+footer a{color:var(--red)}
+#install{display:none;margin:0 0 12px;width:100%;font:inherit;font-weight:600;padding:12px;border-radius:12px;border:1.5px dashed var(--red);background:#fff;color:var(--red);cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="h1"></h1>
+  <p id="sub"></p>
+  <div class="row">
+    <select id="city" aria-label="Şehir"></select>
+    <button class="lang" id="lang">DE</button>
+  </div>
+  <div class="row" style="margin-top:8px"><input id="q" type="search" autocomplete="off"></div>
+</header>
+<main>
+  <button id="install"></button>
+  <p class="note" id="note"></p>
+  <div id="list"></div>
+</main>
+<footer id="foot"></footer>
+
+<script>
+/* ---------- Metinler ---------- */
+const UI = {
+  tr:{h1:"Termin Rehberi",sub:"Hangi termin nereden alınır? Ücretsiz · kayıt yok",q:"Ara: Anmeldung, Kindergeld, doktor…",city:"Şehrini seç",
+      note:"Bilgiler 18.12.2026'da resmi kaynaklardan derlendi. Kurallar değişebilir: başvurmadan önce resmi sayfayı mutlaka kontrol et. Bu uygulama resmi değildir ve hukuki danışmanlık vermez.",
+      what:"Ne için?",docs:"Genelde gereken belgeler",how:"Termin nasıl alınır?",links:"Resmi linkler",unv:"adresi kontrol et",
+      none:"Sonuç yok. Başka bir kelime dene.",install:"📲 Telefona uygulama olarak ekle",
+      iosHint:"iPhone: Paylaş ⬆️ → \"Ana Ekrana Ekle\"",
+      foot:'Hazırlayan: <a href="https://amtsbriefe.de">amtsbriefe.de</a> – resmi yazıları anlamana yardım eden ücretsiz site. Kişisel veri toplanmaz, çerez kullanılmaz.'},
+  de:{h1:"Termin-Wegweiser",sub:"Welcher Termin wo? Kostenlos · ohne Anmeldung",q:"Suche: Anmeldung, Kindergeld, Arzt…",city:"Stadt wählen",
+      note:"Stand: 18.12.2026, aus offiziellen Quellen zusammengestellt. Regeln können sich ändern – bitte vorher die offizielle Seite prüfen. Kein offizielles Angebot, keine Rechtsberatung.",
+      what:"Wofür?",docs:"Meist benötigte Unterlagen",how:"So bekommen Sie einen Termin",links:"Offizielle Links",unv:"Adresse prüfen",
+      none:"Keine Treffer. Anderes Wort versuchen.",install:"📲 Als App installieren",
+      iosHint:"iPhone: Teilen ⬆️ → \"Zum Home-Bildschirm\"",
+      foot:'Von <a href="https://amtsbriefe.de">amtsbriefe.de</a> – kostenlose Hilfe bei Behördenbriefen. Keine personenbezogenen Daten, keine Cookies.'}
+};
+
+const CITIES = [
+  {id:"luebeck",tr:"Lübeck",de:"Lübeck"},
+  {id:"ostholstein",tr:"Bad Schwartau / Kreis Ostholstein",de:"Bad Schwartau / Kreis Ostholstein"},
+  {id:"hamburg",tr:"Hamburg",de:"Hamburg"},
+  {id:"berlin",tr:"Berlin",de:"Berlin"},
+  {id:"other",tr:"Başka şehir (genel bilgi)",de:"Andere Stadt (allgemein)"}
+];
+
+/* ---------- Resmi linkler (ok:false = alan adı doğrulanmadı) ---------- */
+const L = {
+  hlTermin:{u:"https://www.luebeck.de/termine",tr:"Lübeck online termin (Bürgerservice, Kfz, Führerschein, Ausländerbehörde)",de:"Lübeck Online-Terminbuchung"},
+  hlInfo:{u:"https://www.luebeck.de/de/buergerservice/termine-online/termine-online",tr:"Lübeck termin açıklama sayfası",de:"Infos zur Terminbuchung Lübeck"},
+  bs:{u:"https://www.bad-schwartau.de/Rathaus-%C3%84mter/B%C3%BCrgerb%C3%BCro/",tr:"Bürgerbüro Bad Schwartau · Tel. 0451 2000-0",de:"Bürgerbüro Bad Schwartau · Tel. 0451 2000-0"},
+  oh:{u:"https://www.kreis-oh.de",tr:"Kreis Ostholstein (Kfz, Führerschein)",de:"Kreis Ostholstein (Kfz, Führerschein)"},
+  ohAbh:{u:"https://www.kreis-oh.de/Ausl%C3%A4nderbeh%C3%B6rde",tr:"Ausländerbehörde Ostholstein (Eutin) · Tel. 04521 788-360",de:"Ausländerbehörde Ostholstein (Eutin) · Tel. 04521 788-360"},
+  hhService:{u:"https://www.hamburg.de/service",tr:"Hamburg Service (hizmetler) · Tel. 115",de:"Hamburg Service · Tel. 115"},
+  hhLbv:{u:"https://www.lbv-termine.de/",tr:"LBV Hamburg online termin (Führerschein, Kfz)",de:"LBV Hamburg Terminbuchung"},
+  hhLbvInfo:{u:"https://www.hamburg.de/verkehr/lbv",tr:"LBV Hamburg bilgi sayfası",de:"LBV Hamburg Infos"},
+  hhAbh:{u:"https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/hamburgservice/standorte-auslaenderangelegenheiten-589946",tr:"Hamburg yabancılar işleri birimleri",de:"Hamburg Standorte Ausländerangelegenheiten"},
+  beTermin:{u:"https://service.berlin.de/terminvereinbarung/",tr:"Berlin online termin (tüm şehir)",de:"Berlin Online-Terminbuchung"},
+  beLabo:{u:"https://www.berlin.de/labo",tr:"LABO Berlin (Führerschein, Kfz)",de:"LABO Berlin (Führerschein, Kfz)"},
+  beLea:{u:"https://www.berlin.de/einwanderung/",tr:"Landesamt für Einwanderung Berlin (\"Termin vereinbaren\" menüsü)",de:"Landesamt für Einwanderung Berlin"},
+  fk:{u:"https://www.arbeitsagentur.de/familie-und-kinder",tr:"Familienkasse (Kindergeld) · Tel. 0800 4 5555 30 (ücretsiz)",de:"Familienkasse · Tel. 0800 4 5555 30 (kostenfrei)"},
+  fkOnline:{u:"https://www.arbeitsagentur.de/familie-und-kinder/eservices-fuer-familien",tr:"Familienkasse online işlemler",de:"eServices der Familienkasse"},
+  kiz:{u:"https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen/kinderzuschlag-anspruch-hoehe-dauer",tr:"Kinderzuschlag: bilgi + online başvuru",de:"Kinderzuschlag: Infos + Online-Antrag"},
+  eg:{u:"https://familienportal.de/familienportal/rechner-antraege/elterngeld-online-beantragen-127692",tr:"Elterngeld online başvuru (Familienportal)",de:"Elterngeld online beantragen"},
+  egSH:{u:"https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/LASG/Aufgaben/KinderUndEltern/kinderElternAnsprechpartner_node",tr:"Schleswig-Holstein Elterngeld birimleri (Lübeck dahil)",de:"Elterngeldstellen Schleswig-Holstein"},
+  aaHL:{u:"https://www.arbeitsagentur.de/vor-ort/luebeck",tr:"Agentur für Arbeit Lübeck (online termin)",de:"Agentur für Arbeit Lübeck"},
+  aaOH:{u:"https://www.arbeitsagentur.de/vor-ort/luebeck/eutin",tr:"Agentur für Arbeit Eutin",de:"Agentur für Arbeit Eutin"},
+  aa:{u:"https://www.arbeitsagentur.de",tr:"Agentur für Arbeit (şehrindeki birimi sitede ara)",de:"Agentur für Arbeit"},
+  jcHL:{u:"https://www.jobcenter-luebeck.de",tr:"Jobcenter Lübeck · Tel. 0451 588-633",de:"Jobcenter Lübeck · Tel. 0451 588-633",ok:false},
+  jc:{u:"https://www.arbeitsagentur.de/grundsicherung",tr:"Bürgergeld online (jobcenter.digital)",de:"Bürgergeld online (jobcenter.digital)"},
+  k116:{u:"https://116117-termine.de",tr:"116117 Terminservice (online, ücretsiz) · Tel. 116117",de:"116117 Terminservice · Tel. 116117"},
+  k116i:{u:"https://www.116117.de",tr:"116117 – nöbetçi doktor ve bilgi",de:"116117 – Bereitschaftsdienst"},
+  bund:{u:"https://verwaltung.bund.de",tr:"Bundesportal (resmi idari hizmetler)",de:"Bundesportal (Verwaltungsleistungen)"},
+  doc:{u:"https://www.doctolib.de",tr:"Doctolib (özel termin platformu)",de:"Doctolib"}
+};
+const city = (hl,oh,hh,be,other)=>({luebeck:hl,ostholstein:oh,hamburg:hh,berlin:be,other:other||[L.bund]});
+
+/* ---------- Hizmetler ---------- */
+const S = [
+ {id:"anmeldung",ico:"🏠",tr:"Anmeldung (adres kaydı)",de:"Anmeldung (Wohnsitz)",kw:"ummeldung adres taşınma meldebescheinigung wohnung",
+  what:{tr:"Yeni eve taşınınca adresini kaydettirmek. Taşındıktan sonra 2 hafta içinde yapılmalı.",de:"Wohnsitz an-/ummelden, innerhalb von 2 Wochen nach Einzug."},
+  docs:{tr:["Kimlik veya pasaport (aile için herkesinki)","Wohnungsgeberbestätigung (ev sahibinden imzalı belge)","Çocuk varsa doğum belgesi, evliysen evlilik belgesi"],de:["Ausweis oder Pass (aller Personen)","Wohnungsgeberbestätigung","ggf. Geburts-/Heiratsurkunde"]},
+  how:{tr:"Bürgerbüro / Bürgeramt'tan online termin al. Berlin'de bazı durumlarda adres kaydı tamamen online yapılabiliyor.",de:"Online-Termin beim Bürgerbüro/Bürgeramt. In Berlin teils komplett online möglich."},
+  links:city([L.hlTermin,L.hlInfo],[L.bs],[L.hhService],[L.beTermin,L.beLabo]),
+  tip:{luebeck:{tr:"Lübeck ipucu: Hafta içi sabah 8:30'a kadar online takvime bak, kısa vadeli boş terminler o saatte açılıyor.",de:"Tipp Lübeck: werktags bis 8:30 Uhr in den Online-Kalender schauen – dann werden kurzfristige Termine freigeschaltet."}}},
+ {id:"ausweis",ico:"🪪",tr:"Kimlik / Pasaport (Alman vatandaşları)",de:"Personalausweis / Reisepass",kw:"perso pass reisepass personalausweis kimlik",
+  what:{tr:"Alman kimliği veya pasaportu çıkarmak/yenilemek. Türk pasaportu için Türk konsolosluğu yetkilidir.",de:"Deutschen Ausweis/Pass beantragen oder verlängern."},
+  docs:{tr:["Eski kimlik/pasaport","Biyometrik vesikalık fotoğraf","Gerekirse doğum/evlilik belgesi"],de:["Alter Ausweis/Pass","Biometrisches Passfoto","ggf. Urkunden"]},
+  how:{tr:"Bürgerbüro'dan online termin.",de:"Online-Termin beim Bürgerbüro."},
+  links:city([L.hlTermin],[L.bs],[L.hhService],[L.beTermin])},
+ {id:"abh",ico:"🛂",tr:"Ausländerbehörde (oturum izni)",de:"Ausländerbehörde (Aufenthaltstitel)",kw:"aufenthalt oturum vize visum niederlassung fiktionsbescheinigung yabancılar",
+  what:{tr:"Oturum izni almak, uzatmak, Niederlassungserlaubnis, adres veya pasaport değişikliği bildirmek.",de:"Aufenthaltstitel beantragen/verlängern, Niederlassungserlaubnis, Änderungen."},
+  docs:{tr:["Geçerli pasaport","Biyometrik fotoğraf","Anmeldung belgesi","Gelir belgeleri, kira sözleşmesi, sağlık sigortası (duruma göre)"],de:["Gültiger Pass","Biometrisches Foto","Meldebescheinigung","je nach Fall: Einkommen, Mietvertrag, Krankenversicherung"]},
+  how:{tr:"Süresi bitmeden çok önce başvur. Çoğu yerde termin şart; bazı yerlerde önce online form doldurulur, sonra sana termin verilir.",de:"Rechtzeitig vor Ablauf beantragen. Meist nur mit Termin, teils über Online-Formular."},
+  links:city([L.hlTermin],[L.ohAbh],[L.hhAbh],[L.beLea])},
+ {id:"fuehrerschein",ico:"🚗",tr:"Führerschein (ehliyet)",de:"Führerschein",kw:"ehliyet umschreibung fahrerlaubnis türk ehliyeti çevirme umtausch",
+  what:{tr:"Yabancı ehliyeti Alman ehliyetine çevirmek, kaybolan ehliyet, eski ehliyet değişimi.",de:"Ausländischen Führerschein umschreiben, Ersatz, Pflichtumtausch."},
+  docs:{tr:["Kimlik/pasaport","Mevcut ehliyet (+ yabancıysa yeminli tercüme)","Biyometrik fotoğraf","Göz testi ve ilk yardım belgesi (çevirmede genelde)"],de:["Ausweis/Pass","Führerschein (+ ggf. Übersetzung)","Passfoto","ggf. Sehtest, Erste-Hilfe-Nachweis"]},
+  how:{tr:"Türk ehliyeti AB dışı ehliyettir: Almanya'ya yerleştikten sonra 6 ay kullanılabilir, sonra çevrilmesi gerekir (bilgi: genel kural, resmi sayfadan kontrol et).",de:"Nicht-EU-Führerschein: grundsätzlich 6 Monate gültig, danach umschreiben (bitte offiziell prüfen)."},
+  links:city([L.hlTermin],[L.oh],[L.hhLbv,L.hhLbvInfo],[L.beLabo,L.beTermin])},
+ {id:"kfz",ico:"🔖",tr:"Araç kaydı (Kfz-Zulassung)",de:"Kfz-Zulassung",kw:"araba plaka kennzeichen ummeldung abmeldung zulassung araç",
+  what:{tr:"Araba kaydı, plaka, adres değişikliği, aracı trafikten çekme.",de:"Zulassung, Kennzeichen, Ummeldung, Außerbetriebsetzung."},
+  docs:{tr:["Kimlik + Anmeldung","Ruhsat Teil I ve II","eVB sigorta numarası","TÜV (HU) belgesi","Vergi için SEPA (banka) yetkisi"],de:["Ausweis + Meldebescheinigung","Zulassungsbescheinigung I + II","eVB-Nummer","HU-Nachweis","SEPA-Mandat Kfz-Steuer"]},
+  how:{tr:"Bir çok işlem online (i-Kfz) yapılabiliyor; olmazsa termin al.",de:"Vieles online (i-Kfz), sonst Termin."},
+  links:city([L.hlTermin],[L.oh],[L.hhLbv],[L.beLabo])},
+ {id:"kindergeld",ico:"👶",tr:"Kindergeld (çocuk parası)",de:"Kindergeld",kw:"çocuk parası familienkasse kindergeld",
+  what:{tr:"Her çocuk için aylık devlet ödemesi. Başvuru ücretsizdir.",de:"Monatliche Leistung pro Kind. Antrag kostenlos."},
+  docs:{tr:["Senin ve çocuğun vergi numarası (Steuer-ID)","Banka bilgileri (IBAN)","Çocuğun doğum belgesi"],de:["Steuer-ID Eltern + Kind","Bankverbindung (IBAN)","Geburtsurkunde"]},
+  how:{tr:"Termin gerekmez: Familienkasse'ye online başvur. Soru için ücretsiz hat 0800 4 5555 30. Para karşılığı başvuru yapan sitelere ödeme yapma, başvuru her zaman ücretsiz.",de:"Kein Termin nötig: online bei der Familienkasse. Hotline 0800 4 5555 30. Anträge sind immer kostenlos."},
+  links:city([L.fk,L.fkOnline],[L.fk,L.fkOnline],[L.fk,L.fkOnline],[L.fk,L.fkOnline],[L.fk,L.fkOnline])},
+ {id:"kiz",ico:"➕",tr:"Kinderzuschlag (KiZ)",de:"Kinderzuschlag (KiZ)",kw:"kiz ek çocuk parası düşük gelir bildung teilhabe",
+  what:{tr:"Geliri aileye yetmeyen ebeveynlere Kindergeld'e ek ödeme. 6 ay için verilir, sonra yeniden başvurulur.",de:"Zusatz zum Kindergeld bei kleinem Einkommen, für 6 Monate, danach neu beantragen."},
+  docs:{tr:["Son 6 ayın gelir belgeleri","Kira/ev masrafları","Kindergeld numarası","Banka bilgileri"],de:["Einkommensnachweise (6 Monate)","Wohnkosten","Kindergeldnummer","Bankverbindung"]},
+  how:{tr:"Online başvuru. Familienkasse soruları görüntülü görüşmeyle de cevaplıyor (termin online veya 0800 4 5555 30).",de:"Online-Antrag. Videoberatung per Termin möglich."},
+  links:city([L.kiz],[L.kiz],[L.kiz],[L.kiz],[L.kiz]),
+  tip:{all:{tr:"KiZ alıyorsan Kita ücretinden muafiyet ve Bildung und Teilhabe (okul yemeği, kulüp) desteği de isteyebilirsin.",de:"Mit KiZ: Befreiung von Kitagebühren und Bildung und Teilhabe beantragen."}}},
+ {id:"elterngeld",ico:"🍼",tr:"Elterngeld (ebeveyn parası)",de:"Elterngeld",kw:"doğum bebek elternzeit elterngeld",
+  what:{tr:"Bebek doğduktan sonra çalışmayan/az çalışan ebeveyne ödeme. Geriye en fazla 3 ay ödenir: geciktirme.",de:"Leistung nach der Geburt; rückwirkend nur max. 3 Monate."},
+  docs:{tr:["Doğum belgesi (Elterngeld için)","Son 12 ayın maaş bordroları","Vergi numarası, banka bilgileri"],de:["Geburtsurkunde","Einkommensnachweise 12 Monate","Steuer-ID, Bankverbindung"]},
+  how:{tr:"Eyaletin Elterngeldstelle'sine başvur. Online form doldurup çıktıyı imzalayıp postalaman gerekebilir.",de:"Antrag bei der Elterngeldstelle des Landes, oft online ausfüllen, ausdrucken, unterschreiben."},
+  links:city([L.eg,L.egSH],[L.eg,L.egSH],[L.eg],[L.eg],[L.eg])},
+ {id:"jobcenter",ico:"🧾",tr:"Jobcenter (Bürgergeld)",de:"Jobcenter (Bürgergeld)",kw:"bürgergeld sosyal yardım hartz grundsicherung jobcenter",
+  what:{tr:"Bürgergeld/temel güvence başvurusu, devam başvurusu, değişiklik bildirimi.",de:"Bürgergeld beantragen, Weiterbewilligung, Änderungen."},
+  docs:{tr:["Kimlik/pasaport, oturum izni","Kira sözleşmesi ve masraflar","Son aylara ait banka dökümleri","Gelir belgeleri"],de:["Ausweis, Aufenthaltstitel","Mietvertrag","Kontoauszüge","Einkommensnachweise"]},
+  how:{tr:"Çoğu işlem online yapılabilir; görüşme için Jobcenter'ı arayıp termin al.",de:"Vieles online; Beratungstermin telefonisch."},
+  links:city([L.jcHL,L.jc],[L.jc],[L.jc],[L.jc],[L.jc])},
+ {id:"arbeitsagentur",ico:"💼",tr:"Agentur für Arbeit (iş kaybı)",de:"Agentur für Arbeit",kw:"işsizlik arbeitslos alg1 arbeitslosengeld kündigung iş arama",
+  what:{tr:"İşten çıkış veya sözleşme bitişi öncesi iş arayan kaydı (3 ay önce), işsizlik kaydı, ALG I.",de:"Arbeitsuchend melden (3 Monate vorher), arbeitslos melden, ALG I."},
+  docs:{tr:["Kimlik/pasaport","İş sözleşmesi / fesih yazısı","Vergi numarası, banka bilgileri"],de:["Ausweis","Arbeitsvertrag/Kündigung","Steuer-ID, IBAN"]},
+  how:{tr:"Lübeck'te yüz yüze görüşme sadece terminle; acil durum (aynı gün işsizlik kaydı) terminsiz. Online termin al.",de:"Vorsprache in Lübeck nur mit Termin; dringende Fälle ohne Termin."},
+  links:city([L.aaHL],[L.aaOH,L.aaHL],[L.aa],[L.aa],[L.aa])},
+ {id:"arzt",ico:"🩺",tr:"Doktor / uzman doktor termini",de:"Arzttermin / Facharzt",kw:"doktor hastane arzt facharzt 116117 doctolib hausarzt uzman",
+  what:{tr:"Aile doktoru ya da uzman doktor termini bulmak. Acil durumda: 112.",de:"Haus- oder Facharzttermin. Notfall: 112."},
+  docs:{tr:["Sağlık sigortası kartı","Sevk (Überweisung) – bazı uzmanlar için","Dringend ise doktorun verdiği Vermittlungscode"],de:["Versichertenkarte","ggf. Überweisung","ggf. Vermittlungscode"]},
+  how:{tr:"Yasal sigortalıysan 116117 Terminservice ücretsiz termin buluyor (telefon veya online). Doktorun 'acil' kodu verdiyse daha hızlı termin alırsın. Ayrıca Doctolib gibi platformlara da bak.",de:"Gesetzlich Versicherte: 116117 Terminservice (Telefon/online). Mit Vermittlungscode schneller. Zusätzlich Doctolib & Co."},
+  links:city([L.k116,L.k116i,L.doc],[L.k116,L.k116i,L.doc],[L.k116,L.k116i,L.doc],[L.k116,L.k116i,L.doc],[L.k116,L.k116i,L.doc])},
+ {id:"kinderarzt",ico:"🧸",tr:"Çocuk doktoru / U-muayeneleri",de:"Kinderarzt / U-Untersuchungen",kw:"çocuk doktoru u-untersuchung aşı impfung kinderarzt",
+  what:{tr:"Çocuk doktoru bulmak, U1–U9 kontrolleri ve aşılar. U-muayene defterini (gelbes Heft) sakla; Kita ve okul isteyebilir.",de:"Kinderarzt finden, U-Untersuchungen, Impfungen."},
+  docs:{tr:["Çocuğun sigorta kartı","Sarı U-defteri","Aşı kartı"],de:["Versichertenkarte","U-Heft","Impfpass"]},
+  how:{tr:"Yeni hasta almayan çocuk doktorları çok. 116117'yi ara veya online dene; sigortan (ör. TK) da doktor aramada yardım ediyor.",de:"116117 oder Krankenkasse fragen."},
+  links:city([L.k116,L.doc],[L.k116,L.doc],[L.k116,L.doc],[L.k116,L.doc],[L.k116,L.doc])},
+ {id:"kita",ico:"🎒",tr:"Kita (kreş) yeri",de:"Kita-Platz",kw:"kreş kindergarten kita krippe anaokulu",
+  what:{tr:"1 yaşından itibaren Kita yeri hakkı var. Erken başvur: bekleme listeleri uzun.",de:"Rechtsanspruch ab 1 Jahr. Früh anmelden."},
+  docs:{tr:["Anmeldung belgesi","Çocuğun doğum belgesi","Aşı belgesi (kızamık)","Gelir belgesi (ücret indirimi için)"],de:["Meldebescheinigung","Geburtsurkunde","Masernschutz-Nachweis","ggf. Einkommensnachweis"]},
+  how:{tr:"Şehrinin Kita portalından veya doğrudan Kita'lardan başvur. Yer bulamazsan Jugendamt'a yazılı bildir.",de:"Über das städtische Kita-Portal oder direkt. Ohne Platz: Jugendamt schriftlich informieren."},
+  links:city([L.hlInfo],[L.bs],[L.hhService],[L.beTermin])},
+ {id:"standesamt",ico:"💍",tr:"Standesamt (nikâh, doğum, belge)",de:"Standesamt",kw:"evlilik nikah doğum belgesi geburtsurkunde heirat ölüm urkunde",
+  what:{tr:"Doğum kaydı, nikâh başvurusu, doğum/evlilik belgesi almak, yurtdışı nikâhı tanıtmak.",de:"Geburt beurkunden, Eheschließung anmelden, Urkunden."},
+  docs:{tr:["Kimlik/pasaport","Doğum belgeleri (çok dilli/tercümeli)","Bekârlık belgesi (nikâh için)"],de:["Ausweis/Pass","Geburtsurkunden","Ehefähigkeitszeugnis"]},
+  how:{tr:"Belgeleri çoğu zaman online istersin; nikâh başvurusu için termin al. Yabancı belgelerde yeminli tercüme veya apostil istenebilir.",de:"Urkunden oft online; Termin für Eheanmeldung."},
+  links:city([L.hlInfo],[L.bs],[L.hhService],[L.beTermin])},
+ {id:"einbuergerung",ico:"🇩🇪",tr:"Einbürgerung (vatandaşlık)",de:"Einbürgerung",kw:"vatandaşlık staatsangehörigkeit einbürgerungstest pasaport alman",
+  what:{tr:"Alman vatandaşlığına başvurmak. Şartlar: oturma süresi, dil seviyesi, vatandaşlık testi vb.",de:"Deutsche Staatsangehörigkeit beantragen."},
+  docs:{tr:["Pasaport, oturum izni","Dil belgesi (genelde B1)","Einbürgerungstest sonucu","Gelir belgeleri"],de:["Pass, Aufenthaltstitel","Sprachnachweis (meist B1)","Einbürgerungstest","Einkommensnachweise"]},
+  how:{tr:"Önce danışmanlık termini al. Ostholstein'da vatandaşlık birimi Ausländerbehörde'ye bağlı (Eutin).",de:"Erst Beratungstermin. In Ostholstein bei der Ausländerbehörde (Eutin)."},
+  links:city([L.hlTermin],[L.ohAbh],[L.hhService],[L.beLea])}
+];
+
+/* ---------- Uygulama ---------- */
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let lang=store.get("lang","tr"), cityId=store.get("city","luebeck");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
+
+function render(){
+  const u=UI[lang];
+  document.documentElement.lang=lang;
+  $("#h1").textContent=u.h1; $("#sub").textContent=u.sub; $("#q").placeholder=u.q;
+  $("#note").textContent=u.note; $("#foot").innerHTML=u.foot; $("#install").textContent=u.install;
+  $("#lang").textContent=lang==="tr"?"DE":"TR";
+  $("#city").innerHTML=CITIES.map(c=>`<option value="${c.id}"${c.id===cityId?" selected":""}>${esc(c[lang])}</option>`).join("");
+  const q=norm($("#q").value.trim());
+  const items=S.filter(s=>!q||norm(s.tr+" "+s.de+" "+s.kw+" "+s.what.tr+" "+s.what.de).includes(q));
+  if(!items.length){$("#list").innerHTML=`<div class="empty">${u.none}</div>`;return}
+  $("#list").innerHTML=items.map(s=>{
+    const links=(s.links[cityId]&&s.links[cityId].length?s.links[cityId]:s.links.other.length?s.links.other:[]);
+    const tip=s.tip&&(s.tip[cityId]||s.tip.all);
+    return `<div class="card" id="c-${s.id}">
+      <button aria-expanded="false"><span class="ico">${s.ico}</span><span><div class="t">${esc(s[lang])}</div><div class="s">${esc(s.what[lang])}</div></span><span class="chev">›</span></button>
+      <div class="body">
+        <h3>${u.docs}</h3><ul>${s.docs[lang].map(d=>`<li>${esc(d)}</li>`).join("")}</ul>
+        <h3>${u.how}</h3><p style="margin:0">${esc(s.how[lang])}</p>
+        ${links.length?`<h3>${u.links}</h3>`+links.map((l,i)=>`<a class="btn${i?" alt":""}" href="${l.u}" target="_blank" rel="noopener">${esc(l[lang])}${l.ok===false?`<span class="badge">${u.unv}</span>`:""}<small>${esc(l.u.replace(/^https?:\/\//,""))}</small></a>`).join(""):""}
+        ${tip?`<div class="tip">💡 ${esc(tip[lang])}</div>`:""}
+      </div></div>`}).join("");
+  document.querySelectorAll(".card>button").forEach(b=>b.onclick=()=>{const c=b.parentElement;c.classList.toggle("open");b.setAttribute("aria-expanded",c.classList.contains("open"))});
+}
+$("#lang").onclick=()=>{lang=lang==="tr"?"de":"tr";store.set("lang",lang);render()};
+$("#city").onchange=e=>{cityId=e.target.value;store.set("city",cityId);render()};
+$("#q").oninput=render;
+
+/* Kurulum düğmesi */
+let deferred=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;$("#install").style.display="block"});
+$("#install").onclick=async()=>{ if(deferred){deferred.prompt();deferred=null;$("#install").style.display="none"} else alert(UI[lang].iosHint)};
+const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent), standalone=window.matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+if(isIOS&&!standalone)$("#install").style.display="block";
+
+if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+render();
+</script>
+</body>
+</html>

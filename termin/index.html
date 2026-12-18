@@ -223,7 +223,7 @@ function render(){
       <div class="body">
         <h3>${u.docs}</h3><ul>${s.docs[lang].map(d=>`<li>${esc(d)}</li>`).join("")}</ul>
         <h3>${u.how}</h3><p style="margin:0">${esc(s.how[lang])}</p>
-        ${links.length?`<h3>${u.links}</h3>`+links.map((l,i)=>`<a class="btn${i?" alt":""}" href="${l.u}" target="_blank" rel="noopener">${esc(l[lang])}${l.ok===false?`<span class="badge">${u.unv}</span>`:""}<small>${esc(l.u.replace(/^https?:\/\//,""))}</small></a>`).join(""):""}
+        ${links.length?`<h3>${u.links}</h3>`+links.map((l,i)=>`<a class="btn${i?" alt":""}" href="${l.u}" target="_blank" rel="noopener">${esc(l[lang])}${l.ok===false?`<span class="badge">${u.unv}</span>`:""}<small>${esc((()=>{try{return decodeURI(l.u)}catch(e){return l.u}})().replace(/^https?:\/\//,""))}</small></a>`).join(""):""}
         ${tip?`<div class="tip">💡 ${esc(tip[lang])}</div>`:""}
       </div></div>`}).join("");
   document.querySelectorAll(".card>button").forEach(b=>b.onclick=()=>{const c=b.parentElement;c.classList.toggle("open");b.setAttribute("aria-expanded",c.classList.contains("open"))});

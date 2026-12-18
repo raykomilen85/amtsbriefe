@@ -80,9 +80,15 @@ function letterText(l) {
   return lines.join("\n");
 }
 
+// SEO (18.12.2026, Milens Entscheidung): Einzelne Briefvorlagen sind in allen Sprachen fast gleich (Brief immer Deutsch).
+// Nur de + tr werden indexiert; die anderen Sprachversionen bleiben für Besucher erreichbar, aber mit noindex, ohne hreflang und ohne Sitemap-Eintrag.
+const IDX_LANGS = ["de", "tr"];
+const isLetter = rel => rel.startsWith("/vorlage/");
+const altLangs = rel => isLetter(rel) ? IDX_LANGS : LANGS;
 function page({ lg, rel, title, desc, h1, crumbs, body, ld }) {
   const S = I[lg], dir = lg === "ar" ? "rtl" : "ltr", url = pre(lg) + rel;
-  const alts = LANGS.map(x => `<link rel="alternate" hreflang="${x}" href="${SITE}${pre(x)}${rel}">`).join("\n") +
+  const noidx = isLetter(rel) && !IDX_LANGS.includes(lg);
+  const alts = noidx ? '<meta name="robots" content="noindex,follow">' : altLangs(rel).map(x => `<link rel="alternate" hreflang="${x}" href="${SITE}${pre(x)}${rel}">`).join("\n") +
     `\n<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;
   const nav = LANGS.map(x => `<a href="${pre(x)}${rel}" hreflang="${x}"${x === lg ? ' aria-current="page"' : ""}>${esc(I[x].name)}</a>`).join("");
   return `<!doctype html>
@@ -224,9 +230,10 @@ ${help.length ? `<h2>${esc(S.help)}</h2><ul class="grid">${help.map(([p, n]) => 
 const smPath = path.join(ROOT, "sitemap.xml");
 let sm = fs.readFileSync(smPath, "utf8").replace(/<url><loc>https:\/\/amtsbriefe\.de\/(?:[a-z]{2}\/)?(?:vorlage\/[^<]+|vorlagen\.html)<\/loc>[\s\S]*?<\/url>\n?/g, "");
 const alt = u => { const rel = u.slice(SITE.length).replace(/^\/[a-z]{2}(?=\/)/, "");
-  return LANGS.map(x => `<xhtml:link rel="alternate" hreflang="${x}" href="${SITE}${pre(x)}${rel}"/>`).join("") +
+  return altLangs(rel).map(x => `<xhtml:link rel="alternate" hreflang="${x}" href="${SITE}${pre(x)}${rel}"/>`).join("") +
     `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${rel}"/>`; };
-sm = sm.replace("</urlset>", urls.map(u => `<url><loc>${u}</loc><lastmod>${LASTMOD[u] || STAND}</lastmod>${alt(u)}</url>`).join("\n") + "\n</urlset>");
+const idxUrls = urls.filter(u => { const m = u.slice(SITE.length).match(/^\/([a-z]{2})(\/vorlage\/.*)$/); return !m || IDX_LANGS.includes(m[1]); });
+sm = sm.replace("</urlset>", idxUrls.map(u => `<url><loc>${u}</loc><lastmod>${LASTMOD[u] || STAND}</lastmod>${alt(u)}</url>`).join("\n") + "\n</urlset>");
 fs.writeFileSync(smPath, sm);
-fs.writeFileSync(path.join(__dirname, "vorlagen-urls.txt"), urls.join("\n") + "\n");
-console.log(`${items.length} Vorlagen × ${LANGS.length} Sprachen + Übersichten = ${urls.length} Seiten`);
+fs.writeFileSync(path.join(__dirname, "vorlagen-urls.txt"), idxUrls.join("\n") + "\n");
+console.log(`${items.length} Vorlagen × ${LANGS.length} Sprachen + Übersichten = ${urls.length} Seiten (davon ${idxUrls.length} indexierbar)`);

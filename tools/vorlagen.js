@@ -81,8 +81,8 @@ function letterText(l) {
 }
 
 // SEO (18.12.2026, Milens Entscheidung): Einzelne Briefvorlagen sind in allen Sprachen fast gleich (Brief immer Deutsch).
-// Nur de + tr werden indexiert; die anderen Sprachversionen bleiben für Besucher erreichbar, aber mit noindex, ohne hreflang und ohne Sitemap-Eintrag.
-const IDX_LANGS = ["de", "tr"];
+// Nur de + tr + en (19.12.2026: Zielgruppe alle Ausländer, en hatte Impressionen) werden indexiert; die anderen Sprachversionen bleiben für Besucher erreichbar, aber mit noindex, ohne hreflang und ohne Sitemap-Eintrag.
+const IDX_LANGS = ["de", "tr", "en"];
 const isLetter = rel => rel.startsWith("/vorlage/");
 const altLangs = rel => isLetter(rel) ? IDX_LANGS : LANGS;
 function page({ lg, rel, title, desc, h1, crumbs, body, ld }) {

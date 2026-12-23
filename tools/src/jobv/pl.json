@@ -1,0 +1,35 @@
+{
+ "title": "Utrata pracy: zgłoszenie jako poszukujący pracy i bezrobotny, zasiłek, okres karencji",
+ "desc": "Straciłeś pracę lub dostałeś wypowiedzenie? Zgłoś się jako poszukujący pracy, zgłoś się jako bezrobotny, zasiłek dla bezrobotnych, unikaj okresu karencji, kasa chorych, pobyt. 12 języków.",
+ "h1": "Utrata pracy – co teraz? Agencja Pracy, zasiłek dla bezrobotnych i terminy",
+ "intro": "Ważne: od razu zgłoś się jako poszukujący pracy (arbeitsuchend melden) w Agencji Pracy (Agentur für Arbeit) – najpóźniej 3 dni po tym, jak dowiesz się o końcu pracy. Za późne zgłoszenie może oznaczać okres karencji (Sperrzeit). W pierwszym dniu bez pracy musisz dodatkowo zgłosić się jako bezrobotny (arbeitslos melden). Obie rzeczy możesz zrobić online lub osobiście.",
+ "nav": "Utrata pracy",
+ "steps": [
+  ["Dostałeś wypowiedzenie? Najpierw sprawdź", "Wypowiedzenie musi być na piśmie, na papierze i podpisane. E-mail lub wiadomość WhatsApp nie wystarczy (§ 623 BGB). Jeśli uważasz, że wypowiedzenie jest niezgodne z prawem, musisz w ciągu 3 tygodni od jego otrzymania złożyć pozew do sądu pracy (Arbeitsgericht) (§ 4 KSchG). Szybko poproś o poradę, na przykład w związku zawodowym albo u adwokatki od prawa pracy. Nie podpisuj umowy o rozwiązaniu stosunku pracy (Aufhebungsvertrag) bez porady – może ona prowadzić do okresu karencji."],
+  ["Od razu zgłoś się jako poszukujący pracy", "Musisz zgłosić się jako poszukujący pracy w Agencji Pracy najpóźniej 3 miesiące przed końcem pracy. Jeśli dowiesz się o tym później, masz tylko 3 dni (§ 38 Abs. 1 SGB III). Dotyczy to także sytuacji, gdy składasz pozew przeciwko wypowiedzeniu albo pracodawca obiecuje dalszą pracę. Kto zgłosi się za późno, dostaje okres karencji 1 tygodnia (§ 159 Abs. 1 Nr. 9 und Abs. 6 SGB III). Wzór poniżej."],
+  ["Zgłoś się jako bezrobotny", "W pierwszym dniu bez pracy musisz dodatkowo zgłosić się jako bezrobotny – online w portalu Federalnej Agencji Pracy albo osobiście w swojej Agencji Pracy (§ 141 Abs. 1 SGB III). Możesz to zrobić już do 3 miesięcy wcześniej. Bez tego zgłoszenia nie ma zasiłku dla bezrobotnych (Arbeitslosengeld) (§ 137 SGB III)."],
+  ["Złóż wniosek o zasiłek dla bezrobotnych", "Zasiłek dla bezrobotnych dostajesz zwykle wtedy, gdy w ostatnich 30 miesiącach pracowałeś co najmniej 12 miesięcy z obowiązkowym ubezpieczeniem (§§ 142, 143 SGB III). Wynosi on 60 % ryczałtowo obliczonego wynagrodzenia netto, z dzieckiem 67 % (§ 149 SGB III). Okres wypłaty zależy od tego, jak długo byłeś ubezpieczony, i od twojego wieku: na przykład 6 miesięcy po 12 miesiącach pracy, 12 miesięcy po 24 miesiącach pracy; od 50 lat może być dłużej, najwyżej 24 miesiące (§ 147 SGB III)."],
+  ["Przygotuj dokumenty", "Agencja potrzebuje zaświadczenia o zatrudnieniu (Arbeitsbescheinigung) od twojego pracodawcy. Pracodawca musi potwierdzić w nim wszystkie ważne dane, na przykład początek, koniec i powód zakończenia pracy oraz twoje wynagrodzenie (§ 312 SGB III). Zapytaj pracodawcę, czy wysłał je do Agencji. Przygotuj też wypowiedzenie lub umowę o pracę, dowód osobisty lub dokument pobytowy, numer podatkowy (Steuer-ID) i dane konta bankowego (IBAN)."],
+  ["Unikaj okresu karencji", "Jeśli sam wypowiesz pracę albo podpiszesz umowę o rozwiązaniu stosunku pracy bez ważnego powodu, zasiłek dla bezrobotnych zwykle jest wstrzymany na 12 tygodni (§ 159 Abs. 1 Nr. 1 und Abs. 3 SGB III). Ważny powód musisz sam wyjaśnić i udowodnić (§ 159 Abs. 1 SGB III). Opuszczony termin kosztuje 1 tydzień, odrzucona oferta pracy 3, 6 lub 12 tygodni (§ 159 Abs. 4 und 6 SGB III). Od decyzji o okresie karencji możesz w ciągu miesiąca złożyć sprzeciw (Widerspruch) (§ 84 SGG). Wzór poniżej."],
+  ["Terminy i zmiany", "Przychodź na każdy termin w Agencji. Jeśli nie możesz przyjść, odwołaj wcześniej i podaj powód. O nowej pracy musisz od razu poinformować Agencję (§ 38 Abs. 3 SGB III); w przeciwnym razie twoje zgłoszenie jako bezrobotny może stracić ważność (§ 141 Abs. 3 SGB III). Wzory poniżej."],
+  ["Ubezpieczenie zdrowotne", "Z zasiłkiem dla bezrobotnych nadal masz ustawowe ubezpieczenie zdrowotne (§ 5 Abs. 1 Nr. 2 SGB V). Jeśli nie dostajesz zasiłku dla bezrobotnych i nie masz nowej pracy, twoje ubezpieczenie zwykle trwa dalej jako dobrowolne członkostwo (§ 188 Abs. 4 SGB V). Składki płacisz wtedy zazwyczaj sam. Zapytaj swoją kasę chorych (Krankenkasse), czy możliwe jest ubezpieczenie rodzinne przez współmałżonka."],
+  ["Brakuje pieniędzy? Zabezpieczenie podstawowe", "Jeśli zasiłek dla bezrobotnych nie wystarcza na życie albo go nie dostajesz, możesz złożyć wniosek w Jobcenter o świadczenie zabezpieczenia podstawowego (Grundsicherungsgeld) (dawniej Bürgergeld) – także jako dodatek do zasiłku dla bezrobotnych. Złóż wniosek wcześnie: działa on wstecz od pierwszego dnia miesiąca (§ 37 SGB II)."],
+  ["Dokument pobytowy i obywatele UE", "Jeśli masz zezwolenie na pobyt w celu pracy (na przykład jako specjalista), musisz w ciągu 2 tygodni poinformować urząd ds. cudzoziemców (Ausländerbehörde), że praca kończy się przed czasem (§ 82 Abs. 6 AufenthG). Z Niebieską Kartą UE (Blaue Karte EU) w pierwszych 12 miesiącach zgłaszasz każdą zmianę pracodawcy (§ 82 Abs. 1 AufenthG). Co to oznacza dla twojego dokumentu, zapytaj w urzędzie ds. cudzoziemców. Obywatele UE zachowują prawo pobytu przy niedobrowolnym bezrobociu potwierdzonym przez Agencję po ponad 1 roku pracy; po mniej niż 1 roku na 6 miesięcy (§ 2 Abs. 3 FreizügG/EU)."]
+ ],
+ "deadlines": [
+  ["Zgłoszenie jako poszukujący pracy", "najpóźniej 3 miesiące przed końcem; jeśli dowiesz się później: w ciągu 3 dni (§ 38 Abs. 1 SGB III)"],
+  ["Zgłoszenie jako bezrobotny", "najpóźniej w pierwszym dniu bez pracy, online lub osobiście (§ 141 SGB III)"],
+  ["Pozew przeciwko wypowiedzeniu", "3 tygodnie od otrzymania wypowiedzenia (§ 4 KSchG)"],
+  ["Poinformować urząd ds. cudzoziemców (zezwolenie na pobyt w celu pracy)", "w ciągu 2 tygodni (§ 82 Abs. 6 AufenthG)"],
+  ["Okres karencji", "własne wypowiedzenie: zwykle 12 tygodni; opuszczony termin lub za późne zgłoszenie: 1 tydzień (§ 159 SGB III)"],
+  ["Zasiłek dla bezrobotnych", "60 % ryczałtowo obliczonego wynagrodzenia netto, z dzieckiem 67 % (§ 149 SGB III)"],
+  ["Sprzeciw od decyzji", "1 miesiąc od doręczenia (§ 84 SGG)"]
+ ],
+ "contactsTitle": "Urzędy i bezpłatna pomoc",
+ "contacts": [
+  ["Bundesagentur für Arbeit – Federalna Agencja Pracy", "Zgłoszenie jako poszukujący pracy i bezrobotny, wniosek o zasiłek dla bezrobotnych online", "arbeitsagentur.de"],
+  ["Jobcenter – Grundsicherungsgeld", "Gdy brakuje pieniędzy albo nie ma zasiłku dla bezrobotnych", "arbeitsagentur.de/grundsicherung"],
+  ["Migrationsberatung (MBE / JMD) – poradnia dla migrantów", "Bezpłatna pomoc przy listach i wnioskach", "bamf-navi.bamf.de"]
+ ],
+ "letters": {}
+}

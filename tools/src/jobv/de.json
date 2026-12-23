@@ -1,0 +1,35 @@
+{
+ "title": "Job verloren: arbeitsuchend und arbeitslos melden, Arbeitslosengeld, Sperrzeit",
+ "desc": "Arbeit verloren oder Kündigung bekommen? Arbeitsuchend melden, arbeitslos melden, Arbeitslosengeld, Sperrzeit vermeiden, Krankenkasse, Aufenthalt. 12 Sprachen.",
+ "h1": "Job verloren – was jetzt? Arbeitsagentur, Arbeitslosengeld und Fristen",
+ "intro": "Wichtig: Melden Sie sich sofort bei der Agentur für Arbeit arbeitsuchend – spätestens 3 Tage, nachdem Sie vom Ende Ihrer Arbeit erfahren haben. Zu spät kann eine Sperrzeit bedeuten. Am ersten Tag ohne Arbeit müssen Sie sich zusätzlich arbeitslos melden. Beides geht online oder persönlich.",
+ "nav": "Job verloren",
+ "steps": [
+  ["Kündigung bekommen? Erst prüfen", "Eine Kündigung muss schriftlich auf Papier und unterschrieben sein. Eine E-Mail oder WhatsApp-Nachricht reicht nicht (§ 623 BGB). Wenn Sie die Kündigung für falsch halten, müssen Sie innerhalb von 3 Wochen nach Zugang Klage beim Arbeitsgericht erheben (§ 4 KSchG). Lassen Sie sich schnell beraten, zum Beispiel bei einer Gewerkschaft oder bei einer Anwältin für Arbeitsrecht. Unterschreiben Sie keinen Aufhebungsvertrag ohne Beratung – er kann zu einer Sperrzeit führen."],
+  ["Sofort arbeitsuchend melden", "Sie müssen sich spätestens 3 Monate vor dem Ende der Arbeit bei der Agentur für Arbeit arbeitsuchend melden. Erfahren Sie es später, haben Sie nur 3 Tage Zeit (§ 38 Abs. 1 SGB III). Das gilt auch, wenn Sie gegen die Kündigung klagen oder der Arbeitgeber eine Weiterarbeit in Aussicht stellt. Wer sich zu spät meldet, bekommt eine Sperrzeit von 1 Woche (§ 159 Abs. 1 Nr. 9 und Abs. 6 SGB III). Vorlage unten."],
+  ["Arbeitslos melden", "Am ersten Tag ohne Arbeit müssen Sie sich zusätzlich arbeitslos melden – online im Portal der Bundesagentur für Arbeit oder persönlich bei Ihrer Agentur für Arbeit (§ 141 Abs. 1 SGB III). Das geht schon bis zu 3 Monate vorher. Ohne diese Meldung gibt es kein Arbeitslosengeld (§ 137 SGB III)."],
+  ["Arbeitslosengeld beantragen", "Arbeitslosengeld bekommen Sie in der Regel, wenn Sie in den letzten 30 Monaten mindestens 12 Monate versicherungspflichtig gearbeitet haben (§§ 142, 143 SGB III). Es beträgt 60 % des pauschalierten Nettolohns, mit Kind 67 % (§ 149 SGB III). Die Dauer hängt davon ab, wie lange Sie versichert waren, und von Ihrem Alter: zum Beispiel 6 Monate nach 12 Monaten Arbeit, 12 Monate nach 24 Monaten Arbeit; ab 50 Jahren kann es länger sein, höchstens 24 Monate (§ 147 SGB III)."],
+  ["Unterlagen bereithalten", "Die Agentur braucht die Arbeitsbescheinigung Ihres Arbeitgebers. Der Arbeitgeber muss darin alle wichtigen Angaben bestätigen, zum Beispiel Beginn, Ende und Grund der Beendigung und Ihren Lohn (§ 312 SGB III). Fragen Sie Ihren Arbeitgeber, ob er sie an die Agentur geschickt hat. Halten Sie außerdem Kündigung oder Arbeitsvertrag, Ausweis oder Aufenthaltstitel, Steuer-ID und Ihre Bankverbindung (IBAN) bereit."],
+  ["Sperrzeit vermeiden", "Kündigen Sie selbst oder unterschreiben Sie einen Aufhebungsvertrag ohne wichtigen Grund, ruht das Arbeitslosengeld meist 12 Wochen (§ 159 Abs. 1 Nr. 1 und Abs. 3 SGB III). Einen wichtigen Grund müssen Sie selbst erklären und belegen (§ 159 Abs. 1 SGB III). Ein verpasster Termin kostet 1 Woche, ein abgelehntes Jobangebot 3, 6 oder 12 Wochen (§ 159 Abs. 4 und 6 SGB III). Gegen einen Sperrzeit-Bescheid können Sie innerhalb eines Monats Widerspruch einlegen (§ 84 SGG). Vorlage unten."],
+  ["Termine und Änderungen", "Gehen Sie zu jedem Termin der Agentur. Können Sie nicht kommen, sagen Sie vorher ab und nennen Sie den Grund. Einen neuen Job müssen Sie der Agentur sofort mitteilen (§ 38 Abs. 3 SGB III); sonst kann Ihre Arbeitslosmeldung ihre Wirkung verlieren (§ 141 Abs. 3 SGB III). Vorlagen unten."],
+  ["Krankenversicherung", "Mit Arbeitslosengeld sind Sie weiter gesetzlich krankenversichert (§ 5 Abs. 1 Nr. 2 SGB V). Bekommen Sie kein Arbeitslosengeld und haben keine neue Arbeit, läuft Ihre Versicherung meist als freiwillige Mitgliedschaft weiter (§ 188 Abs. 4 SGB V). Die Beiträge zahlen Sie dann in der Regel selbst. Fragen Sie Ihre Krankenkasse, ob eine Familienversicherung über Ihren Ehepartner möglich ist."],
+  ["Geld reicht nicht? Grundsicherungsgeld", "Reicht das Arbeitslosengeld nicht zum Leben oder bekommen Sie keins, können Sie beim Jobcenter Grundsicherungsgeld (früher Bürgergeld) beantragen – auch zusätzlich zum Arbeitslosengeld. Stellen Sie den Antrag früh: Er wirkt auf den Ersten des Monats zurück (§ 37 SGB II)."],
+  ["Aufenthaltstitel und EU-Bürger", "Haben Sie eine Aufenthaltserlaubnis für eine Arbeit (zum Beispiel als Fachkraft), müssen Sie der Ausländerbehörde innerhalb von 2 Wochen mitteilen, dass die Arbeit vorzeitig endet (§ 82 Abs. 6 AufenthG). Mit Blauer Karte EU melden Sie in den ersten 12 Monaten jeden Arbeitgeberwechsel (§ 82 Abs. 1 AufenthG). Was das für Ihren Titel bedeutet, fragen Sie bei der Ausländerbehörde. EU-Bürger behalten ihr Aufenthaltsrecht bei unfreiwilliger, von der Agentur bestätigter Arbeitslosigkeit nach mehr als 1 Jahr Arbeit; nach weniger als 1 Jahr für 6 Monate (§ 2 Abs. 3 FreizügG/EU)."]
+ ],
+ "deadlines": [
+  ["Arbeitsuchend melden", "spätestens 3 Monate vor dem Ende; erfahren Sie es später: innerhalb von 3 Tagen (§ 38 Abs. 1 SGB III)"],
+  ["Arbeitslos melden", "spätestens am ersten Tag ohne Arbeit, online oder persönlich (§ 141 SGB III)"],
+  ["Klage gegen die Kündigung", "3 Wochen nach Zugang der Kündigung (§ 4 KSchG)"],
+  ["Ausländerbehörde informieren (Aufenthaltserlaubnis für Arbeit)", "innerhalb von 2 Wochen (§ 82 Abs. 6 AufenthG)"],
+  ["Sperrzeit", "selbst gekündigt: meist 12 Wochen; Termin verpasst oder zu spät gemeldet: 1 Woche (§ 159 SGB III)"],
+  ["Arbeitslosengeld", "60 % des pauschalierten Nettolohns, mit Kind 67 % (§ 149 SGB III)"],
+  ["Widerspruch gegen einen Bescheid", "1 Monat ab Bekanntgabe (§ 84 SGG)"]
+ ],
+ "contactsTitle": "Offizielle Stellen und kostenlose Hilfe",
+ "contacts": [
+  ["Bundesagentur für Arbeit", "Arbeitsuchend und arbeitslos melden, Arbeitslosengeld online beantragen", "arbeitsagentur.de"],
+  ["Jobcenter – Grundsicherungsgeld", "Wenn das Geld nicht reicht oder es kein Arbeitslosengeld gibt", "arbeitsagentur.de/grundsicherung"],
+  ["Migrationsberatung (MBE / JMD)", "Kostenlose Hilfe bei Briefen und Anträgen", "bamf-navi.bamf.de"]
+ ],
+ "letters": {}
+}

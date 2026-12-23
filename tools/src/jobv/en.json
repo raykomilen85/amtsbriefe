@@ -1,0 +1,98 @@
+{
+ "title": "Lost your job: register as job-seeking and unemployed, unemployment benefit, Sperrzeit",
+ "desc": "Lost your job or got a dismissal notice? Register as job-seeking, register as unemployed, unemployment benefit, avoid a Sperrzeit, health insurance, residence. 12 languages.",
+ "h1": "Lost your job – what now? Employment agency, unemployment benefit and deadlines",
+ "intro": "Important: Register as job-seeking (arbeitsuchend melden) with the employment agency (Agentur für Arbeit) right away – at the latest 3 days after you learn that your job will end. Registering too late can mean a benefit block period (Sperrzeit). On your first day without work, you must also register as unemployed (arbeitslos melden). You can do both online or in person.",
+ "nav": "Lost your job",
+ "steps": [
+  [
+   "Got a dismissal? Check it first",
+   "A dismissal (Kündigung) must be in writing, on paper and signed. An email or WhatsApp message is not enough (§ 623 BGB). If you think the dismissal is wrong, you must file a claim at the labour court (Arbeitsgericht) within 3 weeks after you receive it (§ 4 KSchG). Get advice quickly, for example from a trade union or a lawyer for labour law. Do not sign a termination agreement (Aufhebungsvertrag) without advice – it can lead to a Sperrzeit."
+  ],
+  [
+   "Register as job-seeking right away",
+   "You must register as job-seeking with the employment agency at the latest 3 months before your job ends. If you learn about it later, you have only 3 days (§ 38 Abs. 1 SGB III). This also applies if you go to court against the dismissal or if your employer says you may be able to keep working. If you register too late, you get a Sperrzeit of 1 week (§ 159 Abs. 1 Nr. 9 und Abs. 6 SGB III). Template below."
+  ],
+  [
+   "Register as unemployed",
+   "On your first day without work, you must also register as unemployed – online in the portal of the Federal Employment Agency (Bundesagentur für Arbeit) or in person at your employment agency (§ 141 Abs. 1 SGB III). You can do this up to 3 months in advance. Without this registration, there is no unemployment benefit (Arbeitslosengeld) (§ 137 SGB III)."
+  ],
+  [
+   "Apply for unemployment benefit",
+   "You usually get unemployment benefit if you worked with compulsory insurance for at least 12 months in the last 30 months (§§ 142, 143 SGB III). It is 60 % of your standardised net wage, with a child 67 % (§ 149 SGB III). How long you get it depends on how long you were insured and on your age: for example 6 months after 12 months of work, 12 months after 24 months of work; from age 50 it can be longer, at most 24 months (§ 147 SGB III)."
+  ],
+  [
+   "Have your documents ready",
+   "The agency needs the employment certificate (Arbeitsbescheinigung) from your employer. In it, the employer must confirm all important details, for example the start, end and reason for the end of the job, and your wage (§ 312 SGB III). Ask your employer if they sent it to the agency. Also have ready: your dismissal letter or employment contract, ID or residence permit, tax ID (Steuer-ID) and your bank details (IBAN)."
+  ],
+  [
+   "Avoid a Sperrzeit",
+   "If you quit yourself or sign a termination agreement without an important reason, unemployment benefit usually stops for 12 weeks (§ 159 Abs. 1 Nr. 1 und Abs. 3 SGB III). You must explain and prove the important reason yourself (§ 159 Abs. 1 SGB III). A missed appointment costs 1 week, a rejected job offer 3, 6 or 12 weeks (§ 159 Abs. 4 und 6 SGB III). You can file an objection (Widerspruch) against a Sperrzeit decision within one month (§ 84 SGG). Template below."
+  ],
+  [
+   "Appointments and changes",
+   "Go to every appointment at the agency. If you cannot come, cancel beforehand and give the reason. You must tell the agency about a new job right away (§ 38 Abs. 3 SGB III); otherwise your unemployment registration can lose its effect (§ 141 Abs. 3 SGB III). Templates below."
+  ],
+  [
+   "Health insurance",
+   "With unemployment benefit, you stay in statutory health insurance (§ 5 Abs. 1 Nr. 2 SGB V). If you get no unemployment benefit and have no new job, your insurance usually continues as a voluntary membership (§ 188 Abs. 4 SGB V). You then usually pay the contributions yourself. Ask your health insurance fund (Krankenkasse) if family insurance through your spouse is possible."
+  ],
+  [
+   "Not enough money? Basic income support",
+   "If unemployment benefit is not enough to live on or you get none, you can apply at the Jobcenter for basic income support (Grundsicherungsgeld, formerly Bürgergeld) – also in addition to unemployment benefit. Apply early: the application counts back to the first day of the month (§ 37 SGB II)."
+  ],
+  [
+   "Residence permit and EU citizens",
+   "If you have a residence permit for work (for example as a skilled worker), you must tell the foreigners' office (Ausländerbehörde) within 2 weeks that your job is ending early (§ 82 Abs. 6 AufenthG). With an EU Blue Card (Blaue Karte EU), you report every change of employer in the first 12 months (§ 82 Abs. 1 AufenthG). Ask the foreigners' office what this means for your permit. EU citizens keep their right of residence if they become unemployed involuntarily, confirmed by the agency, after more than 1 year of work; after less than 1 year, for 6 months (§ 2 Abs. 3 FreizügG/EU)."
+  ]
+ ],
+ "deadlines": [
+  [
+   "Register as job-seeking",
+   "at the latest 3 months before the end; if you learn about it later: within 3 days (§ 38 Abs. 1 SGB III)"
+  ],
+  [
+   "Register as unemployed",
+   "at the latest on your first day without work, online or in person (§ 141 SGB III)"
+  ],
+  [
+   "Claim against the dismissal",
+   "3 weeks after you receive the dismissal (§ 4 KSchG)"
+  ],
+  [
+   "Inform the foreigners' office (residence permit for work)",
+   "within 2 weeks (§ 82 Abs. 6 AufenthG)"
+  ],
+  [
+   "Sperrzeit",
+   "you quit yourself: usually 12 weeks; missed appointment or registered too late: 1 week (§ 159 SGB III)"
+  ],
+  [
+   "Unemployment benefit",
+   "60 % of your standardised net wage, with a child 67 % (§ 149 SGB III)"
+  ],
+  [
+   "Objection (Widerspruch) against a decision",
+   "1 month from notification (§ 84 SGG)"
+  ]
+ ],
+ "contactsTitle": "Official offices and free help",
+ "contacts": [
+  [
+   "Bundesagentur für Arbeit",
+   "Register as job-seeking and unemployed, apply for unemployment benefit online",
+   "arbeitsagentur.de"
+  ],
+  [
+   "Jobcenter – Grundsicherungsgeld (basic income support)",
+   "If the money is not enough or there is no unemployment benefit",
+   "arbeitsagentur.de/grundsicherung"
+  ],
+  [
+   "Migrationsberatung (MBE / JMD)",
+   "Free help with letters and applications",
+   "bamf-navi.bamf.de"
+  ]
+ ],
+ "letters": {}
+}

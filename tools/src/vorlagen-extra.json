@@ -1760,7 +1760,13 @@
    ],
    "faq": [
     "Kostet die Familienversicherung etwas?",
-    "Nein, sie ist beitragsfrei. Für Ehepartner ist für die Zukunft (frühestens 2028) ein Beitrag im Gespräch – beschlossen ist das noch nicht."
+    "Nein, sie ist beitragsfrei. Für Ehepartner ist für die Zukunft (frühestens 2028) ein Beitrag im Gespräch – beschlossen ist das noch nicht.",
+    "Wer kann in die Familienversicherung?",
+    "Ehepartner, eingetragene Lebenspartner und Kinder. Sie müssen in Deutschland wohnen, dürfen nicht selbst pflicht- oder freiwillig versichert sein, nicht hauptberuflich selbständig sein und nicht mehr als die Einkommensgrenze verdienen (§ 10 Abs. 1 SGB V).",
+    "Können Stiefkinder, Enkel oder Pflegekinder mitversichert werden?",
+    "Ja. Stiefkinder und Enkel zählen dazu, wenn Sie sie überwiegend unterhalten oder in Ihren Haushalt aufgenommen haben. Auch Pflegekinder können mitversichert werden (§ 10 Abs. 4 SGB V).",
+    "Was muss ich der Krankenkasse später melden?",
+    "Alle Änderungen bei den mitversicherten Personen, zum Beispiel neue Arbeit, höheres Einkommen, Trennung oder das Ende der Ausbildung. Die Meldung ist Pflicht des Mitglieds (§ 10 Abs. 6 SGB V)."
    ]
   },
   "tr": {
@@ -1772,7 +1778,13 @@
    ],
    "faq": [
     "Aile sigortası ücretli mi?",
-    "Hayır, primsizdir. Eşler için ileride (en erken 2028) prim konuşuluyor – henüz karar verilmedi."
+    "Hayır, primsizdir. Eşler için ileride (en erken 2028) prim konuşuluyor – henüz karar verilmedi.",
+    "Aile sigortasına kimler girebilir?",
+    "Eş, kayıtlı hayat arkadaşı ve çocuklar. Almanya'da oturmaları, kendilerinin zorunlu veya gönüllü sigortalı olmaması, ana iş olarak serbest çalışmamaları ve gelir sınırını aşmamaları gerekir (§ 10 Abs. 1 SGB V).",
+    "Üvey çocuk, torun veya koruyucu aile çocuğu sigortalanabilir mi?",
+    "Evet. Üvey çocuklar ve torunlar, geçimlerini büyük ölçüde siz sağlıyorsanız veya evinize aldıysanız dahildir. Koruyucu aile çocukları da sigortalanabilir (§ 10 Abs. 4 SGB V).",
+    "Sonradan Krankenkasse'ye neyi bildirmeliyim?",
+    "Aile sigortasındaki kişilerle ilgili her değişikliği: örneğin yeni iş, daha yüksek gelir, ayrılık veya eğitimin bitmesi. Bildirmek asıl sigortalının görevidir (§ 10 Abs. 6 SGB V)."
    ]
   },
   "en": {
@@ -1784,7 +1796,13 @@
    ],
    "faq": [
     "Does family insurance cost anything?",
-    "No, it is free. A contribution for spouses is being discussed for the future (2028 at the earliest) – nothing has been decided yet."
+    "No, it is free. A contribution for spouses is being discussed for the future (2028 at the earliest) – nothing has been decided yet.",
+    "Who can join the family insurance?",
+    "Spouses, registered civil partners and children. They must live in Germany, must not have their own compulsory or voluntary insurance, must not be mainly self-employed and must not earn more than the income limit (§ 10(1) SGB V).",
+    "Can stepchildren, grandchildren or foster children be covered?",
+    "Yes. Stepchildren and grandchildren count if you mainly support them or have taken them into your household. Foster children can be covered too (§ 10(4) SGB V).",
+    "What do I have to report to the insurer later?",
+    "Any change for the people covered, for example a new job, higher income, separation or the end of training. Reporting is the duty of the main insured member (§ 10(6) SGB V)."
    ]
   },
   "ar": {
@@ -4325,7 +4343,13 @@
     "Muss ich zahlen, wenn ich vom Jobcenter geschickt werde?",
     "Wer Grundsicherungsgeld bekommt und vom Jobcenter verpflichtet wird, ist in der Regel automatisch befreit. Prüfen Sie Ihre Teilnahmeberechtigung.",
     "Ich arbeite, verdiene aber wenig – kann ich befreit werden?",
-    "Ja, wenn Ihr Bruttolohn höchstens 33 % der Beitragsbemessungsgrenze der Rentenversicherung beträgt (§ 9 Abs. 2 IntV) – 2026 sind das rund 2.788,50 € im Monat, mit Kindern mehr. Legen Sie Lohnabrechnung oder Arbeitsvertrag bei. Auch ein Bescheid über Wohngeld, BAföG oder Kinderzuschlag kann als Nachweis dienen."
+    "Ja, wenn Ihr Bruttolohn höchstens 33 % der Beitragsbemessungsgrenze der Rentenversicherung beträgt (§ 9 Abs. 2 IntV) – 2026 sind das rund 2.788,50 € im Monat, mit Kindern mehr. Legen Sie Lohnabrechnung oder Arbeitsvertrag bei. Auch ein Bescheid über Wohngeld, BAföG oder Kinderzuschlag kann als Nachweis dienen.",
+    "Wer kann vom Kostenbeitrag befreit werden?",
+    "Auf Antrag: wer Grundsicherungsgeld, Hilfe zum Lebensunterhalt, Asylbewerberleistungen oder Arbeitslosengeld bekommt, und Beschäftigte mit niedrigem Lohn. In besonderen Härtefällen ist eine Befreiung ebenfalls möglich (§ 9 Abs. 2 IntV). Den aktuellen Bescheid oder Nachweis immer beilegen.",
+    "Wie hoch ist die Lohngrenze mit Kindern?",
+    "Die Grenze steigt mit einem Kind um 10 % und mit zwei oder mehr Kindern um 20 % (§ 9 Abs. 2 IntV).",
+    "Muss ich zahlen, wenn ich Stunden verpasse oder abbreche?",
+    "Ja, wenn Sie nicht befreit sind. Der Beitrag ist für den ganzen Kursabschnitt fällig, auch bei Fehlstunden oder Abbruch (§ 9 Abs. 4 IntV)."
    ]
   },
   "tr": {
@@ -4339,7 +4363,13 @@
     "Jobcenter tarafından gönderildiysem ödemem gerekir mi?",
     "Grundsicherungsgeld alan ve Jobcenter tarafından zorunlu tutulan genellikle otomatik olarak muaftır. Katılım belgenizi kontrol edin.",
     "Çalışıyorum ama az kazanıyorum – muaf olabilir miyim?",
-    "Evet, brüt maaşınız emeklilik sigortası prim tavanının (Beitragsbemessungsgrenze) en fazla %33'ü ise (§ 9 Abs. 2 IntV) – 2026'da bu ayda yaklaşık 2.788,50 €'dur, çocuklarla daha fazla. Maaş bordrosu veya iş sözleşmesi ekleyin. Wohngeld, BAföG veya Kinderzuschlag kararı da kanıt olarak kullanılabilir."
+    "Evet, brüt maaşınız emeklilik sigortası prim tavanının (Beitragsbemessungsgrenze) en fazla %33'ü ise (§ 9 Abs. 2 IntV) – 2026'da bu ayda yaklaşık 2.788,50 €'dur, çocuklarla daha fazla. Maaş bordrosu veya iş sözleşmesi ekleyin. Wohngeld, BAföG veya Kinderzuschlag kararı da kanıt olarak kullanılabilir.",
+    "Kurs ücretinden kimler muaf olabilir?",
+    "Başvuruyla: Grundsicherungsgeld, geçim yardımı (Hilfe zum Lebensunterhalt), sığınmacı yardımı veya Arbeitslosengeld alanlar ve düşük ücretli çalışanlar. Özel mağduriyet durumlarında da muafiyet mümkündür (§ 9 Abs. 2 IntV). Güncel kararı veya belgeyi mutlaka ekleyin.",
+    "Çocuk varsa maaş sınırı ne kadar artar?",
+    "Sınır bir çocukla %10, iki veya daha fazla çocukla %20 artar (§ 9 Abs. 2 IntV).",
+    "Derse gelmezsem veya kursu bırakırsam ücret öder miyim?",
+    "Muaf değilseniz evet. Devamsızlıkta veya bırakmada da ücret, kursun o bölümünün tamamı için ödenir (§ 9 Abs. 4 IntV)."
    ]
   },
   "en": {
@@ -4353,7 +4383,13 @@
     "Do I have to pay if the Jobcenter sends me?",
     "People on Grundsicherungsgeld who are obliged by the Jobcenter are usually exempt automatically. Check your entitlement letter.",
     "I work but earn little – can I be exempted?",
-    "Yes, if your gross pay is no more than 33% of the pension insurance contribution ceiling (§ 9 (2) IntV) – in 2026 that is about €2,788.50 a month, more with children. Enclose a payslip or employment contract. A notice of housing benefit (Wohngeld), BAföG or child supplement (Kinderzuschlag) can also serve as proof."
+    "Yes, if your gross pay is no more than 33% of the pension insurance contribution ceiling (§ 9 (2) IntV) – in 2026 that is about €2,788.50 a month, more with children. Enclose a payslip or employment contract. A notice of housing benefit (Wohngeld), BAföG or child supplement (Kinderzuschlag) can also serve as proof.",
+    "Who can be exempted from the course fee?",
+    "On application: people receiving Grundsicherungsgeld, subsistence assistance (Hilfe zum Lebensunterhalt), asylum seekers' benefits or unemployment benefit, and employees on low pay. An exemption is also possible in cases of particular hardship (§ 9(2) IntV). Always enclose your current notice or proof.",
+    "How much higher is the pay limit with children?",
+    "The limit rises by 10% with one child and by 20% with two or more children (§ 9(2) IntV).",
+    "Do I have to pay if I miss lessons or drop out?",
+    "Yes, unless you are exempt. The fee is due for the whole course section, even if you miss lessons or drop out (§ 9(4) IntV)."
    ]
   },
   "ar": {
@@ -4493,7 +4529,13 @@
     "Чи треба платити, якщо мене направив джобцентр?",
     "Отримувачі Grundsicherungsgeld, яких зобов'язав джобцентр, зазвичай звільнені автоматично. Перевірте свій дозвіл на участь.",
     "Я працюю, але заробляю мало – чи можна отримати звільнення?",
-    "Так, якщо ваша зарплата брутто не перевищує 33 % граничної суми внесків до пенсійного страхування (§ 9 Abs. 2 IntV) – у 2026 році це близько 2 788,50 € на місяць, з дітьми більше. Додайте розрахунковий лист або трудовий договір. Доказом може бути й рішення про Wohngeld, BAföG чи Kinderzuschlag."
+    "Так, якщо ваша зарплата брутто не перевищує 33 % граничної суми внесків до пенсійного страхування (§ 9 Abs. 2 IntV) – у 2026 році це близько 2 788,50 € на місяць, з дітьми більше. Додайте розрахунковий лист або трудовий договір. Доказом може бути й рішення про Wohngeld, BAföG чи Kinderzuschlag.",
+    "Кого можуть звільнити від внеску за курс?",
+    "За заявою: отримувачів Grundsicherungsgeld, допомоги на прожиття (Hilfe zum Lebensunterhalt), виплат для шукачів притулку або Arbeitslosengeld, а також працівників із низькою зарплатою. Звільнення можливе й в особливо складних випадках (§ 9 Abs. 2 IntV). Завжди додавайте чинне рішення або підтвердження.",
+    "Наскільки вища межа зарплати, якщо є діти?",
+    "З однією дитиною межа зростає на 10 %, з двома або більше – на 20 % (§ 9 Abs. 2 IntV).",
+    "Чи треба платити, якщо я пропускаю заняття або кидаю курс?",
+    "Так, якщо вас не звільнено. Внесок сплачується за весь модуль курсу, навіть якщо ви пропустили заняття або припинили навчання (§ 9 Abs. 4 IntV)."
    ]
   }
  },
@@ -5665,7 +5707,13 @@
    ],
    "faq": [
     "Darf ich ins Ausland reisen, während die Verlängerung läuft?",
-    "Mit einer Fiktionsbescheinigung nach § 81 Abs. 4 AufenthG ist die Wiedereinreise meist möglich, aber nicht in jedem Fall. Fragen Sie vor der Reise die Ausländerbehörde."
+    "Mit einer Fiktionsbescheinigung nach § 81 Abs. 4 AufenthG ist die Wiedereinreise meist möglich, aber nicht in jedem Fall. Fragen Sie vor der Reise die Ausländerbehörde.",
+    "Mein Aufenthaltstitel ist abgelaufen, aber der Antrag läuft noch – bin ich legal hier?",
+    "Ja, wenn Sie die Verlängerung vor dem Ablaufdatum beantragt haben. Dann gilt Ihr bisheriger Titel weiter, bis die Ausländerbehörde entscheidet (§ 81 Abs. 4 AufenthG). Ausnahme: Für ein Schengen-Visum gilt das nicht.",
+    "Was ist eine Fiktionsbescheinigung?",
+    "Eine Bescheinigung der Ausländerbehörde darüber, dass Ihr Antrag diese Wirkung hat (§ 81 Abs. 5 AufenthG). Zeigen Sie sie zum Beispiel Arbeitgeber, Jobcenter oder Krankenkasse. Haben Sie keine bekommen, bitten Sie schriftlich darum.",
+    "Was passiert, wenn ich den Antrag zu spät stelle?",
+    "Dann gilt Ihr alter Titel nicht automatisch weiter. Die Behörde kann das aber anordnen, um eine unbillige Härte zu vermeiden (§ 81 Abs. 4 AufenthG). Stellen Sie den Antrag sofort, erklären Sie den Grund für die Verspätung und holen Sie sich Beratung, zum Beispiel bei der Migrationsberatung."
    ]
   },
   "tr": {
@@ -5677,7 +5725,13 @@
    ],
    "faq": [
     "Uzatma sürerken yurt dışına çıkabilir miyim?",
-    "§ 81 Abs. 4 AufenthG'ye göre Fiktionsbescheinigung ile tekrar giriş genellikle mümkündür ama her durumda değil. Seyahatten önce yabancılar dairesine sorun."
+    "§ 81 Abs. 4 AufenthG'ye göre Fiktionsbescheinigung ile tekrar giriş genellikle mümkündür ama her durumda değil. Seyahatten önce yabancılar dairesine sorun.",
+    "Oturum iznimin süresi doldu ama başvurum sürüyor – yasal olarak burada mıyım?",
+    "Evet, uzatma başvurusunu bitiş tarihinden önce yaptıysanız. O zaman eski izniniz, yabancılar dairesi karar verene kadar geçerli sayılır (§ 81 Abs. 4 AufenthG). İstisna: Schengen vizesi için bu geçerli değildir.",
+    "Fiktionsbescheinigung nedir?",
+    "Yabancılar dairesinin, başvurunuzun bu etkiyi doğurduğunu gösteren belgesidir (§ 81 Abs. 5 AufenthG). Örneğin işverene, Jobcenter'a veya Krankenkasse'ye gösterirsiniz. Verilmediyse yazılı olarak isteyin.",
+    "Başvuruyu geç yaparsam ne olur?",
+    "O zaman eski izniniz kendiliğinden devam etmez. Ancak daire, haksız bir mağduriyeti önlemek için devamına karar verebilir (§ 81 Abs. 4 AufenthG). Hemen başvurun, gecikmenin nedenini açıklayın ve örneğin Migrationsberatung'dan ücretsiz danışmanlık alın."
    ]
   },
   "en": {
@@ -5689,7 +5743,13 @@
    ],
    "faq": [
     "May I travel abroad while the extension is pending?",
-    "With a Fiktionsbescheinigung under § 81(4) AufenthG re-entry is usually possible, but not in every case. Ask the immigration office before travelling."
+    "With a Fiktionsbescheinigung under § 81(4) AufenthG re-entry is usually possible, but not in every case. Ask the immigration office before travelling.",
+    "My residence permit has expired but my application is pending – am I here legally?",
+    "Yes, if you applied for the extension before the expiry date. Your old permit then continues to apply until the immigration office decides (§ 81(4) AufenthG). Exception: this does not apply to a Schengen visa.",
+    "What is a Fiktionsbescheinigung?",
+    "A certificate from the immigration office confirming that your application has this effect (§ 81(5) AufenthG). Show it to your employer, the Jobcenter or your health insurer, for example. If you did not get one, ask for it in writing.",
+    "What happens if I apply too late?",
+    "Then your old permit does not continue automatically. The office can order that it does in order to avoid undue hardship (§ 81(4) AufenthG). Apply immediately, explain the reason for the delay and get advice, for example from the free migration advice service (Migrationsberatung)."
    ]
   },
   "ar": {

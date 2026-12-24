@@ -268,3 +268,4 @@ require("./erste30.js")({ CSS, LOGO, LANGS, SITE, VORL, ABOUT_NAV, esc, root, ou
 require("./rechte.js")({ CSS, LOGO, LANGS, SITE, VORL, ABOUT_NAV, esc, root, out });
 require("./aend2027.js")({ CSS, LOGO, LANGS, SITE, VORL, ABOUT_NAV, esc, root, out });
 require("./wastun.js")({ CSS, LOGO, LANGS, SITE, VORL, ABOUT_NAV, esc, root, out });
+require("./idx.js").apply(out); // noindex/hreflang/Sitemap, siehe idx.js

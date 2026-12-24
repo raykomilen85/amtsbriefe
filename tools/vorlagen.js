@@ -80,16 +80,14 @@ function letterText(l) {
   return lines.join("\n");
 }
 
-// SEO (18.12.2026, Milens Entscheidung): Einzelne Briefvorlagen sind in allen Sprachen fast gleich (Brief immer Deutsch).
-// Nur de + tr + en (19.12.2026: Zielgruppe alle Ausländer, en hatte Impressionen) werden indexiert; die anderen Sprachversionen bleiben für Besucher erreichbar, aber mit noindex, ohne hreflang und ohne Sitemap-Eintrag.
-const IDX_LANGS = ["de", "tr", "en"];
-const isLetter = rel => rel.startsWith("/vorlage/");
-const altLangs = rel => isLetter(rel) ? IDX_LANGS : LANGS;
+// SEO: Welche Vorlagen/Sprachen Google indexieren darf, steht in tools/idx.js (24.12.2026).
+const { isOpen, isOpenUrl } = require("./idx.js");
+const altLangs = rel => LANGS.filter(x => isOpen(x, rel));
 function page({ lg, rel, title, desc, h1, crumbs, body, ld }) {
   const S = I[lg], dir = lg === "ar" ? "rtl" : "ltr", url = pre(lg) + rel;
-  const noidx = isLetter(rel) && !IDX_LANGS.includes(lg);
+  const noidx = !isOpen(lg, rel);
   const alts = noidx ? '<meta name="robots" content="noindex,follow">' : altLangs(rel).map(x => `<link rel="alternate" hreflang="${x}" href="${SITE}${pre(x)}${rel}">`).join("\n") +
-    `\n<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;
+    (isOpen("de", rel) ? `\n<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">` : "");
   const nav = LANGS.map(x => `<a href="${pre(x)}${rel}" hreflang="${x}"${x === lg ? ' aria-current="page"' : ""}>${esc(I[x].name)}</a>`).join("");
   return `<!doctype html>
 <html lang="${lg}" dir="${dir}">
@@ -142,6 +140,11 @@ function writeIfChanged(file, html, url) {
     const old = fs.readFileSync(file, "utf8"), m = old.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/) || old.match(/(\d{2})\.(\d{2})\.(\d{4})<\/p>\s*<\/main>/);
     const oldD = m ? (m.length === 4 ? `${m[3]}-${m[2]}-${m[1]}` : m[1]) : null;
     if (oldD && norm(old, oldD) === norm(html, STAND)) { LASTMOD[url] = oldD; return; }
+    // Nur noindex/hreflang geändert: schreiben, aber altes Datum behalten.
+    const bare = x => x.replace(/<link rel="alternate"[^>]*>\n?|<meta name="robots"[^>]*>\n?/g, "");
+    if (oldD && norm(bare(old), oldD) === norm(bare(html), STAND)) {
+      fs.writeFileSync(file, html.split(STAND).join(oldD).split(STAND_DE).join(oldD.split("-").reverse().join("."))); LASTMOD[url] = oldD; return;
+    }
     if (old === html) { LASTMOD[url] = OLD_LM[url] || STAND; return; }
   }
   fs.writeFileSync(file, html); LASTMOD[url] = STAND;
@@ -231,8 +234,8 @@ const smPath = path.join(ROOT, "sitemap.xml");
 let sm = fs.readFileSync(smPath, "utf8").replace(/<url><loc>https:\/\/amtsbriefe\.de\/(?:[a-z]{2}\/)?(?:vorlage\/[^<]+|vorlagen\.html)<\/loc>[\s\S]*?<\/url>\n?/g, "");
 const alt = u => { const rel = u.slice(SITE.length).replace(/^\/[a-z]{2}(?=\/)/, "");
   return altLangs(rel).map(x => `<xhtml:link rel="alternate" hreflang="${x}" href="${SITE}${pre(x)}${rel}"/>`).join("") +
-    `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${rel}"/>`; };
-const idxUrls = urls.filter(u => { const m = u.slice(SITE.length).match(/^\/([a-z]{2})(\/vorlage\/.*)$/); return !m || IDX_LANGS.includes(m[1]); });
+    (isOpen("de", rel) ? `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${rel}"/>` : ""); };
+const idxUrls = urls.filter(isOpenUrl);
 sm = sm.replace("</urlset>", idxUrls.map(u => `<url><loc>${u}</loc><lastmod>${LASTMOD[u] || STAND}</lastmod>${alt(u)}</url>`).join("\n") + "\n</urlset>");
 fs.writeFileSync(smPath, sm);
 fs.writeFileSync(path.join(__dirname, "vorlagen-urls.txt"), idxUrls.join("\n") + "\n");

@@ -3,10 +3,11 @@ const NAVL = require("./navlinks.js");
 // Geprüft 13.12.2026: MiLoV5 § 1; Bundesregierung (Minijob 633 €, Einkommensteuerreform 2027 – Kindergeld 267 € geplant, Kindergeld ohne Antrag,
 // Führerschein-Umtausch 2002–2004 bis 19.01.2027); § 10, § 175 Abs. 4 SGB V; BMG Zusatzbeitrag 2027 2,9 %; StMB Bayern/VMK 30.09.2026 (Deutschlandticket 66,80 €);
 // Tarifbestimmungen Deutschlandticket (Kündigung bis 10. zum Monatsende); DHL Group 20.10.2026 (Standardbrief 1,15 €, Vorbehalt BNetzA).
+// 24.12.2026: Kindergeld – Bundestag hat Reform 2026 nicht beschlossen, Januar weiter 259 €; Porto 1,15 € am 18.12.2026 vorläufig genehmigt (BNetzA).
 const fs = require("fs");
 const path = require("path");
 module.exports = function ({ CSS, LOGO, LANGS, SITE, VORL, ABOUT_NAV, esc, root, out }) {
-  const SLUG = "aenderungen-2027", STAND = "13.12.2026";
+  const SLUG = "aenderungen-2027", STAND = "24.12.2026";
   const G = "https://www.gesetze-im-internet.de/";
   // per card: [source label, url], help link [type, target]
   const META = [
@@ -16,7 +17,7 @@ module.exports = function ({ CSS, LOGO, LANGS, SITE, VORL, ABOUT_NAV, esc, root,
     [["Bundesregierung: Einkommensteuerreform 2027", "https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192"], ["p", "sozialleistungen-antrag"]],
     [["Bundesregierung: Kindergeld ohne Antrag", "https://www.bundesregierung.de/breg-de/aktuelles/kindergeld-ohne-antrag-2412916"], ["p", "familie-schule"]],
     [["Verkehrsministerkonferenz (StMB Bayern)", "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php"], ["v", "verkehrsunternehmen-deutschlandticket-kuendigen"]],
-    [["Deutsche Post (DHL Group)", "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html"], ["p", "vorlagen"]],
+    [["Bundesnetzagentur: Porto 2027", "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html"], ["p", "vorlagen"]],
     [["§ 175 SGB V", G + "sgb_5/__175.html"], ["v", "krankenkasse-sonderkuendigung-wegen-zusatzbeitrag"]],
     [["§ 20 SGB II", G + "sgb_2/__20.html"], ["p", "grundsicherungsgeld"]],
     [["Bundesregierung: Führerschein-Umtausch", "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/faq-fuehrerschein-umtausch-1842574"], ["v", "fuehrerscheinstelle-termin-anfragen"]]];
